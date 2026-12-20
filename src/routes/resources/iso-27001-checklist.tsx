@@ -18,7 +18,7 @@ export const Route = createFileRoute("/resources/iso-27001-checklist")({
             headline: "ISO 27001 Certification Checklist UK | Dastute Guide",
             description: "Step-by-step ISO 27001 certification checklist for UK businesses: ISMS implementation, Annex A controls, and the Stage 1 and Stage 2 audits.",
             datePublished: "2026-04-16T02:10:54.545Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/iso-27001-checklist",
           })
         ),
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/resources/iso-27001-checklist")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

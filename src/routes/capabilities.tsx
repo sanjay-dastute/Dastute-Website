@@ -1,27 +1,16 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd, buildFaqJsonLd } from "@/lib/seo";
+import { buildStandardPageHead, buildBreadcrumbJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { FaqSection } from "@/components/FaqSection";
 import { FAQS } from "@/lib/faqs";
 
 export const Route = createFileRoute("/capabilities")({
   head: () => ({
-    meta: [
-      { title: "Capabilities - Dastute Technologies" },
-      {
-        name: "description",
-        content:
-          "Explore Dastute Technologies' specialist capabilities across Managed IT, Cloud, Cyber Security, Software Engineering, Blockchain, Brand and Marketing.",
-      },
-      { property: "og:title", content: "Capabilities - Dastute Technologies" },
-      {
-        property: "og:description",
-        content:
-          "Global IT consultancy capabilities with senior-led delivery in UK, India and Singapore.",
-      },
-      { property: "og:url", content: "https://dastute.co.uk/capabilities" },
-    ],
-    links: [{ rel: "canonical", href: "https://dastute.co.uk/capabilities" }],
+    ...buildStandardPageHead({
+      path: "/capabilities",
+      title: "IT Consulting, Cloud & Software Capabilities | Dastute",
+      description: "Explore Dastute Technologies' specialist capabilities across Managed IT, Cloud, Cyber Security, Software Engineering, Blockchain, Brand and Marketing.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

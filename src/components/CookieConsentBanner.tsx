@@ -29,11 +29,11 @@ export function CookieConsentBanner() {
   };
 
   return (
-    <div className="fixed bottom-4 left-4 right-4 z-50 mx-auto max-w-4xl border border-border bg-background/95 backdrop-blur-sm p-4 md:p-5 shadow-lg">
+    <div className="fixed bottom-4 left-4 right-4 z-50 rounded-2xl max-w-md ml-auto border border-border bg-background/95 backdrop-blur-sm p-4 md:p-5 shadow-lg">
       <p className="text-sm leading-relaxed text-muted-foreground">
         We use essential cookies for site operation and optional analytics
         cookies to improve performance. You can accept or reject optional
-        cookies. Read more in our Cookie Policy.
+        cookies. Read our <a className="underline" href="/cookie-policy">Cookie Policy</a>.
       </p>
       <div className="mt-4 flex flex-col sm:flex-row gap-3 sm:justify-end">
         <button

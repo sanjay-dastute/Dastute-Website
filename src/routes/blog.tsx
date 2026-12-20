@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { useEffect, useRef } from "react";
 import { ArrowUpRight } from "lucide-react";
-import { ArticleStack, FeaturedGuides, TopicMarquee } from "@/components/BlogSections";
+import { ArticleStack, FeaturedGuides, TopicLinks, TOPICS } from "@/components/BlogSections";
 import { CountUp, Magnetic, SplitWords } from "@/components/motion";
 import {
   buildBreadcrumbJsonLd,
@@ -109,7 +109,7 @@ function BlogPage() {
             {/* Quick stats */}
             <div className="mt-10 grid max-w-md grid-cols-3 gap-4">
               {[
-                { label: "Topics Covered", value: <><CountUp to={12} />+</> },
+                { label: "Topics Covered", value: <CountUp to={TOPICS.length} /> },
                 { label: "Expert Authors", value: <><CountUp to={8} />+</> },
                 { label: "Published Weekly", value: <>New</> },
               ].map((stat) => (
@@ -131,7 +131,7 @@ function BlogPage() {
         <p className="max-w-7xl mx-auto px-6 mb-5 font-mono text-[10px] uppercase tracking-widest text-slate-500 font-bold">
           TOPICS
         </p>
-        <TopicMarquee />
+        <TopicLinks />
       </section>
 
       {/* Featured guides */}

@@ -167,7 +167,7 @@ function Page() {
               One Codebase. Native-Quality UX. Both Stores. React Native & Flutter Specialists.
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Most business apps don't need separate iOS and Android codebases. React Native and Flutter share 80–90% of code across both platforms - delivering near-native performance and a single team managing a single codebase. Dastute's cross-platform engineers build hybrid apps that users can't distinguish from native, at a fraction of the cost and time-to-market.
+              Most business apps don't need separate iOS and Android codebases. React Native and Flutter share 80-90% of code across both platforms - delivering near-native performance and a single team managing a single codebase. Dastute's cross-platform engineers build hybrid apps that users can't distinguish from native, at a fraction of the cost and time-to-market.
             </p>
           </div>
 
@@ -266,10 +266,10 @@ function Page() {
                   <span className="text-xs font-bold uppercase tracking-widest text-violet-600 mb-2 block">Popular</span>
                   <h3 className="text-2xl font-bold text-slate-900 mb-4">Cross-Platform: React Native & Flutter</h3>
                   <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-                    Deliver high-quality apps on both iOS and Android from a single codebase with React Native (JS/TS) or Flutter (Dart) - achieving 70–80% cost savings versus dual native development without sacrificing native-quality UX. Ideal for startups, MVPs, and enterprise tools where feature parity across platforms is critical.
+                    Deliver high-quality apps on both iOS and Android from a single codebase with React Native (JS/TS) or Flutter (Dart) - achieving 70-80% cost savings versus dual native development without sacrificing native-quality UX. Ideal for startups, MVPs, and enterprise tools where feature parity across platforms is critical.
                   </p>
                   <ul className="space-y-2 text-sm text-slate-700">
-                    <li className="flex items-center gap-2"><Icon name="fa-check" className="text-violet-500" /> 70–80% cost vs dual native</li>
+                    <li className="flex items-center gap-2"><Icon name="fa-check" className="text-violet-500" /> 70-80% cost vs dual native</li>
                     <li className="flex items-center gap-2"><Icon name="fa-check" className="text-violet-500" /> Near-native performance</li>
                   </ul>
                 </div>

@@ -18,7 +18,7 @@ export const Route = createFileRoute("/resources/in-house-it-vs-managed-services
             headline: "In-house IT vs Managed Services UK | 2026 Comparison Guide",
             description: "Compare the true costs, security benefits, and scalability of in-house IT vs managed IT services to make the right choice for your UK business.",
             datePublished: "2026-04-02T08:43:38.181Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/in-house-it-vs-managed-services",
           })
         ),
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/resources/in-house-it-vs-managed-services
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

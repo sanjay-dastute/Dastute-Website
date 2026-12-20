@@ -121,7 +121,7 @@ function Page() {
               to="/contact"
               className="btn-gradient inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold"
             >
-              Book an IT Audit
+              Request an IT Audit
             </Link>
             <a
               href="#capabilities"
@@ -312,7 +312,7 @@ function Page() {
               to="/contact"
               className="btn-gradient inline-flex items-center justify-center rounded-full px-8 py-4 text-sm font-bold uppercase tracking-widest"
             >
-              Book a Consultation
+              Request a Consultation
             </Link>
             <Link
               to="/technology"

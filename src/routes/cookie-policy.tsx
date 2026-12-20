@@ -1,20 +1,14 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd } from "@/lib/seo";
+import { buildStandardPageHead, buildBreadcrumbJsonLd } from "@/lib/seo";
 
 export const Route = createFileRoute("/cookie-policy")({
   head: () => ({
-    meta: [
-      { title: "Cookie Policy - Dastute Technologies" },
-      {
-        name: "description",
-        content:
-          "Cookie Policy for Dastute Technologies Limited. Information about the cookies we use and how to manage your preferences.",
-      },
-      { property: "og:title", content: "Cookie Policy - Dastute Technologies" },
-      { property: "og:url", content: "https://dastute.co.uk/cookie-policy" },
-    ],
-    links: [{ rel: "canonical", href: "https://dastute.co.uk/cookie-policy" }],
+    ...buildStandardPageHead({
+      path: "/cookie-policy",
+      title: "Cookie Policy - Dastute Technologies",
+      description: "Cookie Policy for Dastute Technologies Limited. Information about the cookies we use and how to manage your preferences.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

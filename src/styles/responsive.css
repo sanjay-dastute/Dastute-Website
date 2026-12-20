@@ -2,13 +2,21 @@
 
 /* Better spacing for mobile devices */
 @media (max-width: 640px) {
+  @layer base {
+    button,
+    [role="button"] {
+      padding: 0.5rem;
+    }
+    a {
+      padding: 4px;
+    }
+  }
   /* Ensure proper touch targets */
   button,
   a,
   [role="button"] {
     min-height: 44px;
     min-width: 44px;
-    padding: 0.5rem;
   }
 
   /* Better form field sizing */
@@ -26,7 +34,6 @@
   /* Better link sizing */
   a {
     -webkit-tap-highlight-color: transparent;
-    padding: 4px;
   }
 
   /* Fix text wrapping */
@@ -51,7 +58,8 @@
   }
 
   /* Reduce excessive padding on mobile */
-  [class*="px-"] {
+  main > section[class*="px-"],
+  main > section > div[class*="max-w-"][class*="px-"] {
     padding-left: clamp(1rem, 5vw, 1.5rem);
     padding-right: clamp(1rem, 5vw, 1.5rem);
   }
@@ -99,7 +107,6 @@ table {
 
   table td,
   table th {
-    padding: 0.5rem;
   }
 }
 

@@ -570,11 +570,11 @@ function Page() {
           </div>
           
           <div className="flex flex-wrap justify-center gap-6 text-sm font-mono text-slate-400 bg-white/5 py-4 rounded-xl border border-white/10">
-            <span>Penetration Test: 1–4 weeks</span>
+            <span>Penetration Test: 1-4 weeks</span>
             <span className="hidden md:inline">|</span>
-            <span>Red Team: 4–12 weeks</span>
+            <span>Red Team: 4-12 weeks</span>
             <span className="hidden md:inline">|</span>
-            <span>Purple Team: 2–6 weeks</span>
+            <span>Purple Team: 2-6 weeks</span>
           </div>
         </div>
       </section>
@@ -588,7 +588,7 @@ function Page() {
             Ready to Test Your Defences?
           </h2>
           <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-            Book a free Red Team scoping call or a Blue Team readiness assessment and find out where your real exposure lies.
+            Request a free Red Team scoping call or a Blue Team readiness assessment and find out where your real exposure lies.
           </p>
           <Link
             to="/contact"

@@ -196,7 +196,7 @@ export const SCOPE = [
 export const LAUNCH_PLAN = [
   { when: "Week 1", title: "Discover & set up", text: "Brand study, competitor research, account access, pixel and tracking set-up." },
   { when: "Week 2", title: "Plan & create", text: "Strategy, content calendar, first batch of creatives and reels for approval." },
-  { when: "Weeks 3–4", title: "Launch & test", text: "Content goes live; ads launch with small test budgets on 2–3 creatives." },
+  { when: "Weeks 3-4", title: "Launch & test", text: "Content goes live; ads launch with small test budgets on 2-3 creatives." },
   { when: "Month 2", title: "Optimise & scale", text: "Shift budget to winning ads, refine audiences, add retargeting." },
   { when: "Monthly", title: "Report & improve", text: "Performance report, review call and next month's plan." },
 ];
@@ -215,7 +215,7 @@ export const PLANS = [
 
 /** Plan comparison rows: [feature, starter, growth, premium]. true = included, false = not included. */
 export const PLAN_ROWS: [string, string | boolean, string | boolean, string | boolean][] = [
-  ["Social media management", "2 platforms", "3–4 platforms", "All platforms"],
+  ["Social media management", "2 platforms", "3-4 platforms", "All platforms"],
   ["Creative posts & stories / month", "12", "20", "30+"],
   ["Reels / videos / month", "4", "8", "12+"],
   ["Meta Ads management", true, true, true],
@@ -233,9 +233,9 @@ export const PLAN_NOTE =
   "Fees cover our services only. Paid promotion (ad spend) on Meta, Google and other platforms is paid by the client directly and is not included. Taxes as applicable. Final price depends on the scope agreed for your project.";
 
 export const AD_BUDGET = [
-  { goal: "Brand awareness", detail: "& reach", budget: { in: "₹5,000 – ₹10,000", intl: "£50 – £100" } },
-  { goal: "Lead generation", detail: "(forms, WhatsApp)", budget: { in: "₹10,000 – ₹25,000", intl: "£100 – £250" } },
-  { goal: "Google Search", detail: "(calls, bookings)", budget: { in: "₹10,000 – ₹30,000", intl: "£100 – £300" } },
+  { goal: "Brand awareness", detail: "& reach", budget: { in: "₹5,000 - ₹10,000", intl: "£50 - £100" } },
+  { goal: "Lead generation", detail: "(forms, WhatsApp)", budget: { in: "₹10,000 - ₹25,000", intl: "£100 - £250" } },
+  { goal: "Google Search", detail: "(calls, bookings)", budget: { in: "₹10,000 - ₹30,000", intl: "£100 - £300" } },
   { goal: "Full-funnel", detail: "(Meta + Google)", budget: { in: "₹25,000+", intl: "£250+" } },
 ];
 

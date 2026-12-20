@@ -1,212 +1,122 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
-import { Magnetic, SplitWords } from "@/components/motion";
-import { ProductFaq } from "@/components/ProductSections";
-import { CostChart, PricingCta, PricingModels, VersusBlock } from "@/components/PricingSections";
-import { AdBudget, PlansTable, ScopeClarity, TermsGrid } from "@/components/MarketingProgramme";
+import { buildStandardPageHead, buildFaqJsonLd } from "@/lib/seo";
+import { FaqSection } from "@/components/FaqSection";
+import {
+  AdBudget,
+  PlansTable,
+  ScopeClarity,
+  TermsGrid,
+} from "@/components/MarketingProgramme";
+
+const questions = [
+  {
+    question: "How much does managed IT cost?",
+    answer:
+      "Dastute quotes for your team, equipment and support hours. To compare annual costs, multiply the monthly charge by 12, add setup and project costs, then check whether VAT and licences are included.",
+  },
+  {
+    question: "Which costs should I ask about separately?",
+    answer:
+      "Check whether the quote includes hardware, software licences, onsite visits, out-of-hours incidents, backup storage and onboarding. Ask for each exclusion in writing.",
+  },
+  {
+    question: "What contract terms should I compare?",
+    answer:
+      "Check the minimum term, renewal date, cancellation notice, support hours and response targets. Ask how the bill changes when a colleague joins or leaves.",
+  },
+];
 
 export const Route = createFileRoute("/pricing")({
   head: () => ({
-    meta: [
-      { title: "Managed IT Services Pricing UK & Cost Guide | Dastute" },
-      {
-        name: "description",
-        content:
-          "Discover how much managed IT support costs in the UK. Transparent pricing models (per-user, per-device) with no hidden fees from Dastute Technologies.",
-      },
-      { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
-      { name: "geo.region", content: "GB" },
-      { name: "geo.placename", content: "United Kingdom" },
-      { name: "theme-color", content: "#1a56db" },
-      {
-        property: "og:title",
-        content: "Managed IT Services Pricing UK & Cost Guide | Dastute",
-      },
-      {
-        property: "og:description",
-        content:
-          "Discover how much managed IT support costs in the UK. Transparent pricing models (per-user, per-device) with no hidden fees from Dastute Technologies.",
-      },
-      { property: "og:type", content: "website" },
-      {
-        property: "og:url",
-        content: "https://dastute.co.uk/pricing",
-      },
-      { property: "og:site_name", content: "Dastute Technologies Limited" },
-      {
-        property: "og:image",
-        content: "https://dastute.co.uk/images/og-pricing.jpg",
-      },
-      { property: "og:locale", content: "en_GB" },
-      { name: "twitter:card", content: "summary_large_image" },
-      {
-        name: "twitter:title",
-        content: "Managed IT Services Pricing UK & Cost Guide | Dastute",
-      },
-      {
-        name: "twitter:description",
-        content:
-          "Discover how much managed IT support costs in the UK. Transparent pricing models (per-user, per-device) with no hidden fees from Dastute Technologies.",
-      },
-      { name: "twitter:site", content: "@DastuteTech" },
-      {
-        name: "twitter:image",
-        content: "https://dastute.co.uk/images/og-pricing.jpg",
-      },
-    ],
-    links: [
-      { rel: "canonical", href: "https://dastute.co.uk/pricing" },
-    ],
+    ...buildStandardPageHead({
+      path: "/pricing",
+      title: "Managed IT Pricing & UK Support Cost Guide | Dastute",
+      description:
+        "Compare per-user and per-device IT support costs, work through a sample monthly budget and request a tailored UK quote. View digital marketing plans.",
+    }),
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify(
-          buildServiceJsonLd({
-            name: "Managed IT Pricing",
-            description: "Transparent and predictable managed IT services pricing in the UK. Discover flexible plans tailored for small to enterprise businesses.",
-            path: "/pricing",
-          }),
-        ),
+        children: JSON.stringify(buildFaqJsonLd("/pricing#faq", questions)),
       },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify(
-          buildBreadcrumbJsonLd([
-            { name: "Home", path: "/" },
-            { name: "Pricing", path: "/pricing" },
-          ]),
-        ),
-      },
-      {
-        type: "application/ld+json",
-        children: JSON.stringify(
-          buildFaqJsonLd("/pricing", [
-            {
-              question: "How much does managed IT support cost in the UK?",
-              answer: "We offer the best pricing in the market compared to other IT companies. Because every business is unique, we calculate our pricing entirely according to your specific project requirements, timeline, and complexity, ensuring you never pay for services you don't need.",
-            },
-            {
-              question: "Is per-user or per-device pricing better?",
-              answer: "Per-user pricing is generally better for modern businesses where employees use multiple devices (laptop, phone, tablet). Per-device pricing may suit environments like manufacturing floors or retail where multiple shifts share a single workstation.",
-            },
-            {
-              question: "Do you lock clients into long-term contracts?",
-              answer: "We believe in earning your business every month. While we offer 1-year and 3-year agreements for predictable discounts, we also offer flexible terms with clear out-clauses if our service levels drop.",
-            }
-          ])
-        ),
-      }
     ],
   }),
   component: Page,
 });
 
-const PRICING_FAQ = [
-  {
-    question: "How much does managed IT support cost in the UK?",
-    answer:
-      "We offer the best pricing in the market compared to other companies. We calculate our pricing exactly according to your project requirements, scope, and timeline rather than using rigid fixed numbers. This ensures you receive enterprise-grade service, led by professionals with over 15 years of proven industry experience, at an unbeatable value.",
-  },
-  {
-    question: "Is per-user or per-device pricing better?",
-    answer:
-      "Per-user pricing is generally better for modern businesses where employees use multiple devices (laptop, phone, tablet). Per-device pricing may suit environments like manufacturing floors or retail where multiple shifts share a single workstation.",
-  },
-  {
-    question: "Do you lock clients into long-term contracts?",
-    answer:
-      "We believe in earning your business every month. While we offer 1-year and 3-year agreements for predictable discounts, we also offer flexible terms with clear out-clauses if our service levels drop.",
-  },
-  {
-    question: "Are onboarding fees extra?",
-    answer:
-      "There is typically a one-time onboarding fee equal to one month of service. This covers the comprehensive environment audit, deployment of security agents, documentation creation, and initial alignment to our standards.",
-  },
-];
-
 function Page() {
   return (
     <SiteLayout>
-      {/* Hero */}
-      <section className="section-hero-dark">
-        <div className="relative px-6 py-24 md:py-28 max-w-7xl mx-auto grid gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
-          <div className="text-center md:text-left">
-            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-400 block mb-6">
-              / Transparent Pricing
-            </span>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight leading-[1.02] text-balance max-w-5xl text-white">
-              <SplitWords text="Managed IT Services Pricing UK:" />{" "}
-              <SplitWords className="text-gradient-primary" text="Predictable & Transparent" delay={0.3} />
-            </h1>
-            <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed md:mr-auto md:ml-0 mx-auto">
-              Find out exactly how much managed IT support costs. No hidden fees, no surprise bills. Just straightforward models tailored to how your business operates.
+      <div className="ds-home">
+        <section className="ds-feature">
+          <div className="ds-wrap ds-block">
+            <p className="ds-kicker">UK pricing guide</p>
+            <h1>What will IT support cost?</h1>
+            <p>
+              We quote for the people, devices and hours you need covered. Tell
+              us how your team works and which systems you rely on.
             </p>
-            <div className="mt-10 flex flex-wrap gap-3 justify-center md:justify-start">
-              <Magnetic>
-                <Link
-                  to="/project-estimator"
-                  className="btn-gradient inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold"
-                >
-                  Get Custom Estimate
-                </Link>
-              </Magnetic>
-              <a
-                href="#pricing-models"
-                className="btn-glass inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold"
-              >
-                View Pricing Models
-              </a>
+            <div className="ds-actions">
+              <Link className="ds-button" to="/project-estimator">
+                Request an estimate ↗
+              </Link>
+              <a href="#pricing-models">Compare models ↓</a>
             </div>
           </div>
-          <div className="px-4 sm:px-8">
-            <CostChart />
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing models */}
-      <section id="pricing-models" className="section-gradient border-b border-border">
-        <div className="max-w-7xl mx-auto p-6 py-16 md:py-24">
-          <div className="mb-12 max-w-3xl">
-            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-600 block mb-4">
-              / Pricing Models
-            </span>
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6">
-              Our Pricing Models
-            </h2>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              We don't believe in one-size-fits-all, but we do believe in simplicity and delivering the best value. Our team is led by experts with a minimum of 15 years of industry-proven track record, ensuring top-tier service. Depending on your workforce structure, we align our pricing to either your user count or your device count - custom calculated for your project requirements and timeline.
+        </section>
+        <section id="pricing-models" className="ds-wrap ds-block ds-split">
+          <div>
+            <p className="ds-kicker">Budget example</p>
+            <h2>25 people. 40 devices.</h2>
+            <p className="text-lg text-slate-600">
+              These figures illustrate the calculation only. They are
+              hypothetical rates before VAT, licences and setup costs. Ask us
+              for a quote for your business.
             </p>
           </div>
-          <PricingModels />
-        </div>
-      </section>
-
-      {/* Comparison */}
-      <section className="bg-background border-b border-border">
-        <div className="max-w-7xl mx-auto p-6 py-16 md:py-24">
-          <div className="mx-auto max-w-3xl text-center">
-            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-600 block mb-4">
-              / Value Comparison
-            </span>
-            <h2 className="text-3xl md:text-5xl font-bold tracking-tight text-slate-900 mb-6">
-              Managed Services vs. In-House IT
-            </h2>
-            <p className="text-lg text-muted-foreground leading-relaxed">
-              Why building an internal team from scratch is often a hidden expense trap.
-            </p>
+          <div className="space-y-8 text-lg">
+            <div>
+              <h3>Per user</h3>
+              <p>
+                25 people × £40 = <strong>£1,000 a month</strong>
+              </p>
+              <p className="text-slate-600 mt-2">
+                Useful when colleagues use several devices. Check how many
+                devices each user can register.
+              </p>
+            </div>
+            <div>
+              <h3>Per device</h3>
+              <p>
+                40 devices × £30 = <strong>£1,200 a month</strong>
+              </p>
+              <p className="text-slate-600 mt-2">
+                Consider this for shared workstations. With just 15 shared
+                devices, the same example rate would come to £450 a month.
+              </p>
+            </div>
+            <div>
+              <h3>Fixed project</h3>
+              <p>
+                For a migration or application build, compare deliverables,
+                milestones, acceptance tests and the cost of changes.
+              </p>
+            </div>
           </div>
-          <VersusBlock />
-        </div>
-      </section>
-
+        </section>
+      </div>
+      <div id="faq">
+        <FaqSection items={questions} title="Comparing IT quotes" />
+      </div>
       {/* Digital marketing plans (£ / ₹ by visitor region) */}
       <section className="section-gradient border-y border-border px-6 py-20 md:py-24">
         <div className="max-w-7xl mx-auto">
           <PlansTable heading="Digital marketing plans" />
-          <Link to="/marketing" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700">
+          <Link
+            to="/marketing"
+            className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700"
+          >
             See the full marketing programme <span aria-hidden>→</span>
           </Link>
         </div>
@@ -225,17 +135,6 @@ function Page() {
       <section className="px-6 py-20 md:py-24 max-w-7xl mx-auto">
         <TermsGrid />
       </section>
-
-      {/* FAQ */}
-      <section id="faq" className="px-6 py-20 sm:py-24 max-w-7xl mx-auto">
-        <ProductFaq
-          items={PRICING_FAQ}
-          title="Pricing FAQs"
-          intro="Common questions about our IT support costs. Need a number for your business? We'll build one with you."
-        />
-      </section>
-
-      <PricingCta />
     </SiteLayout>
   );
 }

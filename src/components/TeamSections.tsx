@@ -6,7 +6,7 @@ interface Member {
   role: string;
   practice: string;
   bio: string;
-  /** Optional headshot path, e.g. /images/team/sanjay-kr.webp. Falls back to initials. */
+  /** Optional headshot path, e.g. /images/team/portrait.webp. Falls back to initials. */
   photo?: string;
 }
 

@@ -18,7 +18,7 @@ export const Route = createFileRoute("/resources/cyber-essentials-guide")({
             headline: "Cyber Essentials Certification Guide UK | Dastute",
             description: "A complete guide to achieving NCSC Cyber Essentials and Cyber Essentials Plus certification in the UK, including costs, preparation steps, and requirements.",
             datePublished: "2026-02-20T04:21:49.090Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/cyber-essentials-guide",
           })
         ),
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/resources/cyber-essentials-guide")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

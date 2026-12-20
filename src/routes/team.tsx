@@ -7,7 +7,7 @@ import { Magnetic, SplitWords } from "@/components/motion";
 
 const TEAM_MEMBERS = [
   {
-    name: "SANJAY KR",
+    name: "S K R",
     role: "Founder & CEO",
     practice: "Leadership",
     bio: "President of Dastute overseeing all business operations. Entrepreneur, Founder of Kira-Tech Labs, Founder of Dastute Switcher Technologies LLP. Member at Google Developer Groups, ASME and active Software Developer.",

@@ -17,7 +17,7 @@ export const Route = createFileRoute("/resources/penetration-testing-explained")
             headline: "What Is Penetration Testing? UK Business Guide | Dastute",
             description: "Penetration testing explained simply. Learn the difference between vulnerability scanning and pen testing, and understand black box vs white box methodologies.",
             datePublished: "2026-05-13T13:05:27.272Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/penetration-testing-explained",
           })
         ),
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/resources/penetration-testing-explained")
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

@@ -281,7 +281,7 @@ function Page() {
             <div className="glass-card-strong p-8 rounded-3xl accent-top-rose">
               <h3 className="text-2xl font-bold text-slate-900 mb-4">FinOps & Cost Optimisation</h3>
               <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-                Cloud spend without governance spirals out of control. Our FinOps practice combines rightsizing analysis, reserved instance planning, Spot/Savings Plan strategies, and tagging governance to reduce cloud bills by 25–40% - with monthly visibility dashboards.
+                Cloud spend without governance spirals out of control. Our FinOps practice combines rightsizing analysis, reserved instance planning, Spot/Savings Plan strategies, and tagging governance to reduce cloud bills by 25-40% - with monthly visibility dashboards.
               </p>
               <ul className="space-y-2 text-sm text-slate-700">
                 <li className="flex items-center gap-2"><Icon name="fa-check" className="text-rose-500" /> Rightsizing & reserved instances</li>

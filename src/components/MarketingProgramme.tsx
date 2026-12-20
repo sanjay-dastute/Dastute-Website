@@ -227,7 +227,7 @@ export function LaunchPlan() {
         <div>
           <p className="text-xl font-bold text-white">Go live within 2 weeks of kick-off</p>
           <p className="mt-1 text-sm text-slate-300">
-            Once access and brand assets are shared, your first content and campaigns launch in Week 2–3.
+            Once access and brand assets are shared, your first content and campaigns launch in Week 2-3.
           </p>
         </div>
         <span className="mp-pill">Monthly report every cycle</span>

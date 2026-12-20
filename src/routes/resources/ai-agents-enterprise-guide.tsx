@@ -18,7 +18,7 @@ export const Route = createFileRoute("/resources/ai-agents-enterprise-guide")({
             headline: "What are AI Agents in Business? | Enterprise AI Guide",
             description: "Discover how autonomous AI agents are replacing simple chatbots. Learn about LLM orchestration, secure enterprise data boundaries, and top business use cases.",
             datePublished: "2026-01-10T00:00:00.000Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/ai-agents-enterprise-guide",
           })
         ),
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/resources/ai-agents-enterprise-guide")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

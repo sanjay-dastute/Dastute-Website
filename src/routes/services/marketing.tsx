@@ -400,7 +400,7 @@ function Page() {
               From discovery to full-funnel optimisation - transparent, structured, and results-driven.
             </p>
             <div className="mt-4 inline-flex px-4 py-2 bg-blue-50 text-blue-700 text-sm font-semibold rounded-full">
-              Onboarding to first campaign live: 2–3 weeks
+              Onboarding to first campaign live: 2-3 weeks
             </div>
           </div>
 

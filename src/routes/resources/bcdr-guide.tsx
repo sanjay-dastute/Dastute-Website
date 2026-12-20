@@ -22,7 +22,7 @@ export const Route = createFileRoute("/resources/bcdr-guide")({
             description: "Learn the difference between simple backups and a true BCDR strategy. Explore a real-world server failure scenario and instantaneous failover.",
             datePublished: "2026-06-11T16:22:14+01:00",
             dateModified: "2026-10-28T00:00:00+00:00",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/bcdr-guide",
           }),
         ),
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/resources/bcdr-guide")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           }),

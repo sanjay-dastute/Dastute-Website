@@ -7,7 +7,9 @@ import { fileURLToPath, pathToFileURL } from "url";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const ROUTES = [
+  "/",
   "/about",
+  "/blog",
   "/capabilities",
   "/careers",
   "/careers-apply",
@@ -86,6 +88,9 @@ async function prerender() {
         continue;
       }
 
+      if (/[\u2013\u2014]|&(?:ndash|mdash|#8211|#8212);/.test(html)) {
+        throw new Error("Unsupported dash in page content");
+      }
       const outPath =
         route === "/"
           ? join(OUT_DIR, "index.html")
@@ -106,13 +111,18 @@ async function prerender() {
     const sitemapReq = new Request(`${ORIGIN}/sitemap.xml`, { method: "GET" });
     const sitemapRes = await handler.fetch(sitemapReq, {}, {});
     const xml = addLastmod(await sitemapRes.text());
+    for (const [, url] of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+      if (!ROUTES.includes(new URL(url).pathname)) throw new Error("Missing prerender route " + url);
+    }
     await writeFile(join(OUT_DIR, "sitemap.xml"), xml, "utf-8");
     console.log(`  ✓ /sitemap.xml`);
     success++;
   } catch (err) {
+    failed++;
     console.error(`  ✗ /sitemap.xml: ${err.message}`);
   }
 
+  if (failed) process.exitCode = 1;
   console.log(`\n✅ Prerendered ${success} pages (${failed} failed)`);
 }
 

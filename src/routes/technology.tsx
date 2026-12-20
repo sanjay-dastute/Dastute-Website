@@ -1,7 +1,9 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { Magnetic, SplitWords } from "@/components/motion";
-import { HexExplorer, TechHoneycomb } from "@/components/TechSections";
+import { ModuleShowcase } from "@/components/ModuleShowcase";
+import { Magnetic } from "@/components/motion";
+import { OfferingMap } from "@/components/OfferingMap";
+import { TECH_ICONS } from "@/components/TechSections";
 import {
   buildBreadcrumbJsonLd,
   buildServiceListJsonLd,
@@ -25,28 +27,13 @@ export const Route = createFileRoute("/technology")({
       {
         type: "application/ld+json",
         children: JSON.stringify(
-          buildServiceListJsonLd("/technology", [
-            {
-              name: "Managed IT Services",
-              description:
-                "End-to-end management of business IT infrastructure and support.",
-            },
-            {
-              name: "Cyber Security",
-              description:
-                "Security auditing, SOC/SIEM operations and response planning.",
-            },
-            {
-              name: "Cloud Services",
-              description:
-                "Cloud migration, optimization, and managed operations.",
-            },
-            {
-              name: "Web & App Development",
-              description:
-                "Custom engineering for web, app, and enterprise systems.",
-            },
-          ]),
+          buildServiceListJsonLd(
+            "/technology",
+            SERVICES.map((service) => ({
+              name: service.title,
+              description: service.summary,
+            })),
+          ),
         ),
       },
       {
@@ -62,8 +49,6 @@ export const Route = createFileRoute("/technology")({
   }),
   component: TechnologyPage,
 });
-
-
 
 const SERVICES = [
   {
@@ -230,44 +215,45 @@ function TechnologyPage() {
       <section className="section-hero-dark">
         <div className="relative px-6 py-24 md:py-28 max-w-7xl mx-auto grid gap-12 lg:grid-cols-[1fr_1fr] lg:items-center">
           <div>
-            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-400 block mb-6">
-              / Technology Practice
-            </span>
-            <h1 className="text-5xl md:text-6xl font-bold tracking-tight leading-[1] text-balance max-w-4xl text-white">
-              <SplitWords text="Managed IT Services, security" />
-              <br />
-              <SplitWords className="text-gradient-primary" text="and software - simplified." delay={0.3} />
+            <span className="ds-kicker">Technology services</span>
+            <h1 className="ds-title">
+              <em>IT services</em> for your business
             </h1>
-            <p className="mt-8 max-w-xl text-slate-300 text-lg">
-              Ten core disciplines covering the entire technology lifecycle, from
-              local office helpdesk to audited on-chain smart contracts.
+            <p className="ds-intro">
+              From managing laptops to developing software, explore ten
+              disciplines and see what each one includes.
             </p>
-            <div className="mt-10 font-mono text-[10px] uppercase tracking-widest text-slate-400 flex flex-wrap gap-x-3 gap-y-2">
-              <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1">10 Disciplines</span>
-              <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1">AWS · GCP · Azure</span>
-              <span className="rounded-full border border-white/10 bg-white/5 px-3 py-1">SIEM / SOC</span>
-            </div>
+            <a className="ds-button" href="#disciplines">
+              Explore services ↓
+            </a>
           </div>
-          <div className="hero-visual mx-auto w-full max-w-xl">
-            <TechHoneycomb />
+          <div className="hero-visual mx-auto w-full max-w-xl min-w-0">
+            <OfferingMap mode="services" />
           </div>
         </div>
       </section>
 
-      {/* Disciplines */}
-      <section className="section-gradient border-y border-border">
-        <div className="max-w-7xl mx-auto px-6 py-16 md:py-24">
-          <HexExplorer services={SERVICES} />
-        </div>
-      </section>
-
+      <ModuleShowcase
+        kind="disciplines"
+        items={SERVICES.map((service, i) => ({
+          name: service.title,
+          summary: service.summary,
+          text: service.detail,
+          benefits: service.deliverables,
+          href: service.ctaHref,
+          icon: TECH_ICONS[i],
+        }))}
+      />
       {/* Footer CTA */}
       <section className="future-section px-6 py-24 sm:py-28">
         <div className="relative max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-end">
           <div>
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-300">/ Launch together</p>
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-300">
+              / Launch together
+            </p>
             <h3 className="mt-4 text-4xl md:text-5xl font-black tracking-tight text-white">
-              Need digital <span className="text-gradient-primary">marketing too?</span>
+              Need digital{" "}
+              <span className="text-gradient-primary">marketing too?</span>
             </h3>
             <p className="mt-4 text-slate-300 max-w-md">
               Our marketing practice handles brand strategy, visual identity,

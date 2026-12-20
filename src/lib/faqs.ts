@@ -20,12 +20,12 @@ export const FAQS: Record<string, Faq[]> = {
     {
       question: "Do you offer 24/7 IT support?",
       answer:
-        "Yes. Our managed IT service includes a 24/7 helpdesk and proactive monitoring, supported by teams across the UK, India and Singapore.",
+        "24/7 support is available for critical systems. Agree the hours, incident priorities and escalation contacts you need when requesting a quote.",
     },
     {
       question: "How do I get started with Dastute?",
       answer:
-        "Book a free strategy call or request an IT audit. We review your current environment and goals, then propose a scope and price based on your actual requirements.",
+        "Tell us about your team and the problem you want to solve through our contact form. We review your current environment and goals, then propose a scope and price based on your actual requirements.",
     },
   ],
   "managed-it": [

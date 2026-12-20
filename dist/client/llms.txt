@@ -7,23 +7,25 @@
 
 ## Primary Capabilities & Services
 These pages detail Dastute's core technology and service offerings.
-- [Enterprise Software Products](/products): Dastute Enterprise Platform including Dastute ERP, HRMS, CRM, WMS, and AI Agents.
-- [Managed IT Services](/services/managed-it): 24/7 proactive IT support, network monitoring, and helpdesk.
-- [Cyber Security Services](/services/cyber-security): Penetration testing, SOC, ISO 27001 readiness, and Cyber Essentials Plus compliance.
-- [Cloud Services](/services/cloud): Cloud migration, architecture, and management on AWS, Azure, and Google Cloud.
-- [Custom Software Development](/services/custom-software): Secure, scalable engineering for web and mobile.
+- [Enterprise Software Products](https://dastute.co.uk/products): Dastute Enterprise Platform including Dastute ERP, HRMS, CRM, WMS, and AI Agents.
+- [Managed IT Services](https://dastute.co.uk/services/managed-it): 24/7 proactive IT support, network monitoring, and helpdesk.
+- [Cyber Security Services](https://dastute.co.uk/services/cyber-security): Penetration testing, SOC, ISO 27001 readiness, and Cyber Essentials Plus compliance.
+- [Cloud Services](https://dastute.co.uk/services/cloud): Cloud migration, architecture, and management on AWS, Azure, and Google Cloud.
+- [Custom Software Development](https://dastute.co.uk/services/custom-software): Secure, scalable engineering for web and mobile.
 
-## Knowledge & Proof
-These resources provide insights, research, and verifiable outcomes from Dastute's engagements.
-- [Case Studies](/case-studies): Quantifiable client success stories, including multi-million dollar savings and security transformations.
-- [IT Insights & FAQs](/insights): Expert answers on managed services, cloud, and cybersecurity strategy.
-- [IT Glossary](/resources/glossary): Definitions of enterprise technology terms.
-- [Technology & Standards](/technology): Our tech stack, including ISO 27001 alignment and Secure SDLC methodology.
+## Buying guides and examples
+- [IT support costs](https://dastute.co.uk/pricing): Pricing models and hypothetical calculations. Contact Dastute for current rates.
+- [Request a project estimate](https://dastute.co.uk/project-estimator): Share project requirements, budget and timeline.
+- [IT guides](https://dastute.co.uk/resources): Practical guides for IT decision makers.
+- [Illustrative project examples](https://dastute.co.uk/case-studies): Hypothetical projects with proposed work and evaluation criteria.
+- [IT Insights & FAQs](https://dastute.co.uk/insights): Expert answers on managed services, cloud, and cybersecurity strategy.
+- [IT Glossary](https://dastute.co.uk/resources/glossary): Definitions of enterprise technology terms.
+- [Technology & Standards](https://dastute.co.uk/technology): Our tech stack, including ISO 27001 alignment and Secure SDLC methodology.
 
 ## Company & Credentials
-- [About Us](/about): Our history, mission, UK market commitment, and verifiable cybersecurity credentials (NCSC CAF, Cyber Essentials Plus).
-- [Our Team](/team): Leadership and engineering teams.
-- [Contact](/contact): General enquiries and support.
+- [About Us](https://dastute.co.uk/about): Company background and locations.
+- [Our Team](https://dastute.co.uk/team): Leadership and engineering teams.
+- [Contact](https://dastute.co.uk/contact): General enquiries and support.
 
 ## Contact Information
 - General enquiries: contact@dastute.co.uk

@@ -1,4 +1,5 @@
-import type { ReactNode } from "react";
+import { OfferingMap } from "./OfferingMap";
+import { useEffect, type ReactNode } from "react";
 import { useRouterState } from "@tanstack/react-router";
 import { SiteNav } from "./SiteNav";
 import { SiteFooter } from "./SiteFooter";
@@ -205,9 +206,32 @@ export function SiteLayout({ children }: { children: ReactNode }) {
     select: (state) => state.location.pathname,
   });
   const serviceFaqItems = SERVICE_FAQ_MAP[pathname];
+  useEffect(() => {
+    const event =
+      pathname === "/pricing"
+        ? "pricing_view"
+        : pathname === "/case-studies"
+          ? "project_examples_view"
+          : null;
+    if (event) window.dataLayer?.push({ event });
+  }, [pathname]);
 
   return (
-    <div className="site-ambient min-h-screen bg-background text-foreground selection:bg-primary selection:text-white">
+    <div
+      onClick={(e) => {
+        if (!(e.target instanceof Element)) return;
+        const href = e.target.closest("a")?.getAttribute("href");
+        const event = href?.startsWith("tel:")
+          ? "phone_click"
+          : href?.startsWith("mailto:")
+            ? "email_click"
+            : href?.startsWith("/contact#enquiry")
+              ? "consultation_click"
+              : null;
+        if (event) window.dataLayer?.push({ event });
+      }}
+      className="site-ambient min-h-screen bg-background text-foreground selection:bg-primary selection:text-white"
+    >
       <div aria-hidden className="ambient-orb ambient-orb-a" />
       <div aria-hidden className="ambient-orb ambient-orb-b" />
       <div aria-hidden className="ambient-orb ambient-orb-c" />
@@ -224,7 +248,15 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <MotionRoot />
       <ScrollProgress />
       <SiteNav />
-      <main className="overflow-x-clip">{children}</main>
+      <main id="main" tabIndex={-1} className="overflow-x-clip">
+        {children}
+        {pathname.startsWith("/services/") && (
+          <section className="ds-wrap map-related" data-no-reveal>
+            <h2>Explore Dastute services</h2>
+            <OfferingMap mode="services" />
+          </section>
+        )}
+      </main>
       <SiteFooter />
     </div>
   );

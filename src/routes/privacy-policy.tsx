@@ -1,23 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd } from "@/lib/seo";
+import { buildStandardPageHead, buildBreadcrumbJsonLd } from "@/lib/seo";
 
 export const Route = createFileRoute("/privacy-policy")({
   head: () => ({
-    meta: [
-      { title: "Privacy Policy - Dastute Technologies" },
-      {
-        name: "description",
-        content:
-          "Privacy Policy for Dastute Technologies Limited. How we collect, use and protect your data under UK GDPR and the Data Protection Act 2018.",
-      },
-      {
-        property: "og:title",
-        content: "Privacy Policy - Dastute Technologies",
-      },
-      { property: "og:url", content: "https://dastute.co.uk/privacy-policy" },
-    ],
-    links: [{ rel: "canonical", href: "https://dastute.co.uk/privacy-policy" }],
+    ...buildStandardPageHead({
+      path: "/privacy-policy",
+      title: "Privacy Policy - Dastute Technologies",
+      description: "Privacy Policy for Dastute Technologies Limited. How we collect, use and protect your data under UK GDPR and the Data Protection Act 2018.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

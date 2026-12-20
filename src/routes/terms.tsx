@@ -1,23 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd } from "@/lib/seo";
+import { buildStandardPageHead, buildBreadcrumbJsonLd } from "@/lib/seo";
 
 export const Route = createFileRoute("/terms")({
   head: () => ({
-    meta: [
-      { title: "Terms of Service - Dastute Technologies" },
-      {
-        name: "description",
-        content:
-          "Terms of Service for Dastute Technologies Limited. Governing terms for use of our website and engagement of our consulting services.",
-      },
-      {
-        property: "og:title",
-        content: "Terms of Service - Dastute Technologies",
-      },
-      { property: "og:url", content: "https://dastute.co.uk/terms" },
-    ],
-    links: [{ rel: "canonical", href: "https://dastute.co.uk/terms" }],
+    ...buildStandardPageHead({
+      path: "/terms",
+      title: "Terms of Service - Dastute Technologies",
+      description: "Terms of Service for Dastute Technologies Limited. Governing terms for use of our website and engagement of our consulting services.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

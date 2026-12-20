@@ -17,7 +17,7 @@ export const Route = createFileRoute("/resources/erp-vs-sap")({
             headline: "What is the difference between ERP and SAP? | Dastute Guide",
             description: "Confused by enterprise software acronyms? Learn the exact difference between ERP (Enterprise Resource Planning) and SAP in this straightforward guide.",
             datePublished: "2026-03-05T21:49:05.454Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/erp-vs-sap",
           })
         ),
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/resources/erp-vs-sap")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })
@@ -186,7 +186,7 @@ function Page() {
               to="/contact"
               className="btn-gradient inline-flex items-center justify-center rounded-full px-8 py-4 text-sm font-bold uppercase tracking-widest"
             >
-              Book an ERP Consultation
+              Request an ERP Consultation
             </Link>
           </div>
         </div>

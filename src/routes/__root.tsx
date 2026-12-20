@@ -108,6 +108,9 @@ export const Route = createRootRoute(
           content:
             "Dastute Technologies is a global IT consultancy delivering Managed Services, Cyber Security, Cloud, Web & Mobile Development, Blockchain, ERP and IT Consulting across the UK, India and Singapore.",
         },
+        { property: "og:locale", content: "en_GB" },
+        { name: "theme-color", content: "#121315" },
+        { name: "robots", content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" },
         { name: "author", content: "Dastute Technologies Limited" },
         { property: "og:site_name", content: "Dastute Technologies" },
         { property: "og:type", content: "website" },
@@ -136,6 +139,7 @@ export const Route = createRootRoute(
         },
       ],
       links: [
+        { rel: "preload", href: "/jakarta-latin.woff2", as: "font", type:"font/woff2", crossOrigin:"anonymous" },
         { rel: "icon", href: "/favicon.ico" },
         { rel: "icon", href: "/favicon-32x32.png", type: "image/png" },
         { rel: "icon", href: "/favicon-16x16.png", type: "image/png" },
@@ -149,11 +153,11 @@ export const Route = createRootRoute(
         {
           rel: "preload",
           as: "style",
-          href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap",
+          href: "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap",
         },
         {
           rel: "stylesheet",
-          href: "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap",
+          href: "https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap",
         },
         { rel: "stylesheet", href: appCss },
       ],
@@ -170,7 +174,7 @@ export const Route = createRootRoute(
             email: "contact@dastute.co.uk",
             telephone: "+447423021644",
             description:
-              "Simplifying IT for a complex world. Global IT consultancy delivering Managed Services, Cyber Security, Cloud, Web & Mobile Development, Blockchain, ERP and IT Consulting.",
+              "Dastute provides managed IT support, cybersecurity, cloud services and software development for businesses in the UK, India and Singapore.",
             foundingDate: "2023",
             numberOfEmployees: {
               "@type": "QuantitativeValue",
@@ -247,7 +251,7 @@ export const Route = createRootRoute(
           }),
         },
         {
-          children: `(function(w,d,s,l,i){try{if(w.localStorage.getItem('dastute_cookie_consent')!=='accepted'){return;}w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode&&f.parentNode.insertBefore(j,f);}catch(e){}})(window,document,'script','dataLayer','${GTM_ID}');`,
+          children: `(function(w,d,s,l,i){function load(){try{if(w.localStorage.getItem('dastute_cookie_consent')!=='accepted'||d.getElementById(i)){return;}w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.id=i;j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode&&f.parentNode.insertBefore(j,f);}catch(e){}}load();w.addEventListener('dastute:cookie-consent',load)})(window,document,'script','dataLayer','${GTM_ID}');`,
         },
       ],
     }),
@@ -260,7 +264,7 @@ export const Route = createRootRoute(
 
 function RootShell({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en-GB">
       <head>
         <HeadContent />
       </head>

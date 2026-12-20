@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd, buildFaqJsonLd, buildJobPostingListJsonLd } from "@/lib/seo";
+import { buildStandardPageHead, buildBreadcrumbJsonLd, buildFaqJsonLd, buildJobPostingListJsonLd } from "@/lib/seo";
 import { ProductFaq } from "@/components/ProductSections";
 import { CareerPath, PerkBento, RoleBoard, ValueCards } from "@/components/CareerSections";
 import { CountUp, Magnetic, SplitWords } from "@/components/motion";
@@ -9,22 +9,11 @@ import { OPEN_ROLES, ROLES_CLOSE, ROLES_POSTED } from "@/lib/openRoles";
 
 export const Route = createFileRoute("/careers")({
   head: () => ({
-    meta: [
-      { title: "Careers - Dastute Technologies" },
-      {
-        name: "description",
-        content:
-          "Careers at Dastute Technologies, a growing global IT consultancy. Competitive benefits, performance bonuses, and paid training and certifications.",
-      },
-      { property: "og:title", content: "Careers - Dastute Technologies" },
-      {
-        property: "og:description",
-        content:
-          "Growth, competitive insurance, training reimbursement, performance bonuses and happy hours.",
-      },
-      { property: "og:url", content: "https://dastute.co.uk/careers" },
-    ],
-    links: [{ rel: "canonical", href: "https://dastute.co.uk/careers" }],
+    ...buildStandardPageHead({
+      path: "/careers",
+      title: "Technology Careers and Open Roles | Dastute",
+      description: "Careers at Dastute Technologies, a growing global IT consultancy. Competitive benefits, performance bonuses, and paid training and certifications.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

@@ -2,10 +2,29 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import type { CSSProperties } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { ModuleShowcase } from "@/components/ModuleShowcase";
-import { CompeteSplit, FutureRoadmap, IndustryPanels, ProductFaq } from "@/components/ProductSections";
-import { PlatformOrbit } from "@/components/motion/PlatformOrbit";
-import { Boxes, Gauge, Layers, ShieldCheck, Sparkles, Workflow } from "lucide-react";
-import { Magnetic, SplitWords } from "@/components/motion";
+import {
+  CompeteSplit,
+  FutureRoadmap,
+  IndustryPanels,
+  ProductFaq,
+} from "@/components/ProductSections";
+import { OfferingMap } from "@/components/OfferingMap";
+import {
+  Boxes,
+  Gauge,
+  Layers,
+  ShieldCheck,
+  Sparkles,
+  Workflow,
+} from "lucide-react";
+import {
+  BarChart3,
+  Bot,
+  Handshake,
+  Hotel,
+  PackageOpen,
+  Users,
+} from "lucide-react";
 import {
   buildBreadcrumbJsonLd,
   buildCollectionPageJsonLd,
@@ -17,9 +36,8 @@ import {
 const MODULES = [
   {
     name: "Dastute ERP",
-    eyebrow:
-      "ERP Software for Finance, Procurement, Inventory, and Supply Chain Control",
-    text: "Dastute ERP is designed for organizations that need tighter control over finance, procurement, inventory, and supply-chain execution. It reduces friction caused by manual approvals, disconnected purchasing records, inconsistent stock visibility, and delayed reporting.",
+    eyebrow: "Finance and inventory",
+    text: "Follow a purchase from requisition to payment. Check available stock before ordering, route approvals to the right person and match invoices to receipts.",
     benefits: [
       "Centralized financial and procurement workflows",
       "Better inventory accuracy and supply-chain visibility",
@@ -28,9 +46,8 @@ const MODULES = [
   },
   {
     name: "Dastute HRMS",
-    eyebrow:
-      "HRMS Software for Secure Workforce Management and Payroll Integrity",
-    text: "Dastute HRMS enables organizations to manage workforce operations with stronger privacy, cleaner approval flows, and better payroll governance. It is built to solve fragmented employee records, access-control weaknesses, manual compliance handling, and inconsistent audit trails.",
+    eyebrow: "People and payroll",
+    text: "Keep employee records, changes to pay and manager approvals together. Control who can access sensitive information and see what changed before payroll runs.",
     benefits: [
       "Centralized employee data with role-based access controls",
       "Payroll integrity and accountable approval workflows",
@@ -39,9 +56,8 @@ const MODULES = [
   },
   {
     name: "Dastute CRM",
-    eyebrow:
-      "CRM Software for Customer Lifecycle Management, Consent Control, and Data Protection",
-    text: "Dastute CRM helps organizations build stronger customer relationships without compromising privacy, retention governance, or operational efficiency. It addresses inconsistent lead tracking, poor handoffs, weak consent management, and scattered customer records.",
+    eyebrow: "Sales and customer relationships",
+    text: "See a customer’s enquiries, conversations and next action in one record. Assign each opportunity to a colleague and track progress from first contact to renewal.",
     benefits: [
       "Unified customer records across sales and service functions",
       "Consent-aware workflows and stronger privacy management",
@@ -50,9 +66,8 @@ const MODULES = [
   },
   {
     name: "Dastute WMS",
-    eyebrow:
-      "WMS Software for Warehouse Execution, Inventory Accuracy, and Fulfilment Orchestration",
-    text: "Dastute WMS delivers precise warehouse control, reliable inventory movement, and scalable fulfilment operations. It improves stock accuracy, traceability, and visibility across multiple storage or fulfilment locations.",
+    eyebrow: "Warehouse operations",
+    text: "Track stock from arrival through storage, picking and dispatch. Check discrepancies against movement records and help staff find the right items.",
     benefits: [
       "Multi-location inventory visibility and control",
       "Traceable stock movements with auditable records",
@@ -61,9 +76,8 @@ const MODULES = [
   },
   {
     name: "Dastute AI Agents",
-    eyebrow:
-      "Private AI Agents for Enterprise Workflow Automation and Controlled Intelligence",
-    text: "Dastute AI Agents bring private, controlled AI orchestration into enterprise workflows without exposing sensitive operational data to unmanaged environments. It supports safer automation for repetitive and information-heavy tasks.",
+    eyebrow: "AI workflow automation",
+    text: "Use AI agents to sort incoming requests, retrieve relevant records and prepare a response. Route exceptions to your team for review.",
     benefits: [
       "Controlled AI usage within enterprise-defined boundaries",
       "Better governance for prompts, outputs, and access",
@@ -72,9 +86,8 @@ const MODULES = [
   },
   {
     name: "Dastute Hospitality",
-    eyebrow:
-      "Hospitality Software for PMS, POS, Guest Profiles, and Revenue Operations",
-    text: "Dastute Hospitality is designed for hotels, hospitality groups, and service-led businesses that need unified control over guest operations, transactions, and service workflows. It improves service consistency and transaction oversight.",
+    eyebrow: "Guest and hotel operations",
+    text: "Connect reservations, guest records and point of sale activity. Help reception and service teams coordinate a stay from check-in to the final bill.",
     benefits: [
       "Connected PMS and POS operations",
       "Better guest profile visibility and service coordination",
@@ -86,18 +99,15 @@ const MODULES = [
 export const Route = createFileRoute("/products")({
   head: () => ({
     ...buildStandardPageHead({
-      title:
-        "Secure, Scalable Enterprise Software Platform | Dastute",
+      title: "Secure, Scalable Enterprise Software Platform | Dastute",
       description:
         "A secure, enterprise-grade platform with ERP, HRMS, CRM, WMS, AI Agents and Hospitality modules, built to replace legacy systems and scale with your business.",
       path: "/products",
-      }),
+    }),
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify(
-          buildFaqJsonLd("/products#faq", FAQ_ITEMS)
-        ),
+        children: JSON.stringify(buildFaqJsonLd("/products#faq", FAQ_ITEMS)),
       },
       {
         type: "application/ld+json",
@@ -135,8 +145,6 @@ export const Route = createFileRoute("/products")({
   component: ProductsPage,
 });
 
-
-
 const INDUSTRY_SOLUTIONS = [
   {
     title: "Manufacturing",
@@ -157,24 +165,31 @@ const INDUSTRY_SOLUTIONS = [
 
 const FAQ_ITEMS = [
   {
-    question: "What makes the Dastute Enterprise Platform different from traditional business systems?",
-    answer: "The Dastute Enterprise Platform is different because it unifies ERP, HRMS, CRM, WMS, and AI Agents into a single, natively secure ecosystem. Unlike traditional systems that rely on fragile third-party integrations, our unified architecture actively eliminates data silos, enforces consistent governance policies, and reduces total licensing costs.",
+    question:
+      "What makes the Dastute Enterprise Platform different from traditional business systems?",
+    answer:
+      "The Dastute Enterprise Platform is different because it unifies ERP, HRMS, CRM, WMS, and AI Agents into a single, natively secure ecosystem. Unlike traditional systems that rely on fragile third-party integrations, our unified architecture actively eliminates data silos, enforces consistent governance policies, and reduces total licensing costs.",
   },
   {
-    question: "Is Dastute Enterprise Platform suitable for regulated industries?",
-    answer: "Yes, the Dastute Enterprise Platform is highly suitable for regulated industries like healthcare and finance. It is engineered with security-first principles, providing immutable audit trails, granular privacy controls, and policy-driven role-based access. This ensures compliance with stringent regulations like GDPR, HIPAA, and PCI-DSS while maintaining efficient operational workflows.",
+    question:
+      "Is Dastute Enterprise Platform suitable for regulated industries?",
+    answer:
+      "Yes, the Dastute Enterprise Platform is highly suitable for regulated industries like healthcare and finance. It is engineered with security-first principles, providing immutable audit trails, granular privacy controls, and policy-driven role-based access. This ensures compliance with stringent regulations like GDPR, HIPAA, and PCI-DSS while maintaining efficient operational workflows.",
   },
   {
     question: "Can businesses start with one module and expand later?",
-    answer: "Yes, businesses can start with a single module, such as the CRM or HRMS, and seamlessly expand later. Our modular architecture allows organizations to solve immediate operational bottlenecks today, while providing a frictionless path to activate additional enterprise workflows as their technical requirements and business models evolve.",
+    answer:
+      "Yes, businesses can start with a single module, such as the CRM or HRMS, and seamlessly expand later. Our modular architecture allows organizations to solve immediate operational bottlenecks today, while providing a frictionless path to activate additional enterprise workflows as their technical requirements and business models evolve.",
   },
   {
     question: "How does the Dastute platform address customer pain points?",
-    answer: "The Dastute Enterprise Platform addresses customer pain points by eliminating disconnected systems, breaking down data silos, and replacing manual compliance checks with automated governance. By providing a single source of truth across all departments, it directly resolves issues related to poor interoperability, weak operational visibility, and rigid vendor lock-in.",
+    answer:
+      "The Dastute Enterprise Platform addresses customer pain points by eliminating disconnected systems, breaking down data silos, and replacing manual compliance checks with automated governance. By providing a single source of truth across all departments, it directly resolves issues related to poor interoperability, weak operational visibility, and rigid vendor lock-in.",
   },
   {
     question: "Is Dastute AI Agents safe for enterprise use?",
-    answer: "Yes, Dastute AI Agents is completely safe for enterprise use because it operates within a private, controlled environment. Unlike public generative AI tools, our module enforces strict prompt governance, utilizes bounded data access, and ensures sensitive intellectual property never leaves your organization's managed infrastructure.",
+    answer:
+      "Yes, Dastute AI Agents is completely safe for enterprise use because it operates within a private, controlled environment. Unlike public generative AI tools, our module enforces strict prompt governance, utilizes bounded data access, and ensures sensitive intellectual property never leaves your organization's managed infrastructure.",
   },
 ];
 
@@ -184,64 +199,41 @@ function ProductsPage() {
       <section className="section-hero-dark">
         <div className="relative px-6 py-24 md:py-28 max-w-7xl mx-auto grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
-          <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-400 block mb-6">
-            / Products
-          </span>
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight leading-[1.02] max-w-5xl text-white">
-            <SplitWords text="Dastute Enterprise Platform Built for" />{" "}
-            <SplitWords className="text-gradient-primary" text="Security, Scale, and Future Adaptability" delay={0.35} />
-          </h1>
-          <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Modern organizations need more than disconnected tools, rigid
-            workflows, and expensive legacy platforms. The Dastute Enterprise Platform
-            brings ERP, HRMS, CRM, WMS, AI Agents, and Hospitality operations into
-            one secure ecosystem designed to solve today's operational pain points
-            while preparing teams for tomorrow's business models.
-          </p>
-          <div className="mt-10 flex flex-wrap gap-3">
-            <Magnetic>
-              <Link
-                to="/contact"
-                className="btn-gradient inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold"
-              >
-                Request a Demo
+            <span className="ds-kicker">Enterprise software</span>
+            <h1 className="ds-title">
+              <em>Six products.</em>
+              <br />
+              One platform.
+            </h1>
+            <p className="ds-intro">
+              Connect finance, people, sales and stock. Start with one module
+              and add AI workflows or hospitality tools as your business grows.
+            </p>
+            <div className="ds-actions">
+              <a className="ds-button" href="#modules">
+                Explore products ↓
+              </a>
+              <Link to="/contact" hash="enquiry">
+                Request a demo ↗
               </Link>
-            </Magnetic>
-            <a
-              href="#modules"
-              className="btn-glass inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold"
-            >
-              Explore Modules
-            </a>
+            </div>
           </div>
-          </div>
-          <div className="hero-visual mx-auto w-full max-w-md lg:max-w-none">
-            <PlatformOrbit />
+          <div className="hero-visual mx-auto w-full max-w-xl min-w-0">
+            <OfferingMap mode="products" />
           </div>
         </div>
       </section>
 
-      <section className="section-gradient">
-        <div className="max-w-7xl mx-auto p-6 md:p-12">
-          <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-blue-600 mb-8">
-            One Platform. Multiple Mission-Critical Business Systems.
-          </h2>
-          <p className="max-w-4xl text-base md:text-lg text-muted-foreground leading-relaxed">
-            Most enterprises struggle with fragmented software environments,
-            duplicate data, reporting delays, poor system integration, rising
-            licensing costs, and inflexible vendor roadmaps. The Dastute Enterprise Platform
-            addresses those issues with tightly connected modules that support
-            finance, workforce management, customer operations, warehousing,
-            AI-led workflows, and hospitality execution from a single
-            architecture.
-          </p>
-        </div>
-      </section>
-
+      <ModuleShowcase
+        kind="modules"
+        items={MODULES.map((item, i) => ({
+          ...item,
+          icon: [BarChart3, Users, Handshake, PackageOpen, Bot, Hotel][i],
+        }))}
+      />
       <section className="px-6 py-20 max-w-7xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">
-          Why Businesses Choose the Dastute Enterprise Platform Over Traditional Enterprise
-          Systems
+          Why use one platform?
         </h2>
         <div className="mt-8 grid gap-4 md:grid-cols-2 xl:grid-cols-3">
           {[
@@ -252,8 +244,22 @@ function ProductsPage() {
             "Lower complexity compared with managing multiple disconnected enterprise vendors.",
             "Faster decision-making through centralized data visibility and cross-functional reporting.",
           ].map((item, i) => {
-            const icons = [Layers, ShieldCheck, Boxes, Sparkles, Workflow, Gauge];
-            const hues = ["#3b82f6", "#8b5cf6", "#10b981", "#06b6d4", "#f59e0b", "#f43f5e"];
+            const icons = [
+              Layers,
+              ShieldCheck,
+              Boxes,
+              Sparkles,
+              Workflow,
+              Gauge,
+            ];
+            const hues = [
+              "#3b82f6",
+              "#8b5cf6",
+              "#10b981",
+              "#06b6d4",
+              "#f59e0b",
+              "#f43f5e",
+            ];
             const FeatureIcon = icons[i];
             return (
               <article
@@ -262,8 +268,14 @@ function ProductsPage() {
                 style={{ "--hue": hues[i] } as CSSProperties}
                 onPointerMove={(e) => {
                   const r = e.currentTarget.getBoundingClientRect();
-                  e.currentTarget.style.setProperty("--mx", `${e.clientX - r.left}px`);
-                  e.currentTarget.style.setProperty("--my", `${e.clientY - r.top}px`);
+                  e.currentTarget.style.setProperty(
+                    "--mx",
+                    `${e.clientX - r.left}px`,
+                  );
+                  e.currentTarget.style.setProperty(
+                    "--my",
+                    `${e.clientY - r.top}px`,
+                  );
                 }}
               >
                 <div className="flex items-start justify-between">
@@ -284,27 +296,20 @@ function ProductsPage() {
         </div>
       </section>
 
-      <section id="modules" className="px-6 py-20 max-w-7xl mx-auto">
-        <div className="mb-10 flex items-end gap-4 sm:gap-6">
-          <h2 className="text-xs font-mono uppercase tracking-[0.2em] text-muted-foreground">
-            Core Modules
-          </h2>
-          <div className="h-px flex-1 bg-border" />
-        </div>
-        <ModuleShowcase modules={MODULES} />
-      </section>
-
       <section className="section-dark px-6 py-20 sm:py-24">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-400">/ Sectors</p>
+              <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-400">
+                / Sectors
+              </p>
               <h2 className="mt-4 text-3xl md:text-5xl font-bold tracking-tight text-white">
                 Industry Solutions
               </h2>
             </div>
             <p className="max-w-md text-slate-400">
-              Hover or tap a sector to see how the platform adapts to its controls and workflows.
+              Hover or tap a sector to see how the platform adapts to its
+              controls and workflows.
             </p>
           </div>
           <IndustryPanels items={INDUSTRY_SOLUTIONS} />
@@ -314,17 +319,20 @@ function ProductsPage() {
       <section className="px-6 py-20 sm:py-24">
         <div className="max-w-7xl mx-auto">
           <div className="mx-auto max-w-4xl text-center">
-            <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-600">/ Why switch</p>
+            <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-600">
+              / Why switch
+            </p>
             <h2 className="mt-4 text-3xl md:text-5xl font-bold tracking-tight">
               Built to Compete with Top Enterprise Software Players
             </h2>
             <p className="mt-6 text-base md:text-lg text-muted-foreground leading-relaxed">
-              Many top-tier enterprise platforms offer strong functionality, but
-          customers often face high total cost of ownership, slow implementation
-          cycles, vendor lock-in, excessive customization dependency, poor
-          module interoperability, and complex user experiences. The Dastute Enterprise Platform
-          is built to challenge those limitations with a more connected,
-          security-focused, and adaptable product strategy.
+              Many top-tier enterprise platforms offer strong functionality, but
+              customers often face high total cost of ownership, slow
+              implementation cycles, vendor lock-in, excessive customization
+              dependency, poor module interoperability, and complex user
+              experiences. The Dastute Enterprise Platform is built to challenge
+              those limitations with a more connected, security-focused, and
+              adaptable product strategy.
             </p>
           </div>
           <CompeteSplit
@@ -340,17 +348,19 @@ function ProductsPage() {
 
       <section className="future-section px-6 py-24 sm:py-32">
         <div className="relative max-w-5xl mx-auto text-center">
-          <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-300">/ The road ahead</p>
+          <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-300">
+            / The road ahead
+          </p>
           <h2 className="mt-4 text-4xl md:text-6xl font-black tracking-tight text-white">
             Designed for What Your Business{" "}
             <span className="text-gradient-primary">Becomes Next</span>
           </h2>
           <p className="mx-auto mt-6 max-w-3xl text-base md:text-lg text-slate-300 leading-relaxed">
-            Enterprise software should not only solve current issues; it should
-            also support future expansion, AI adoption, compliance changes, new
-            business models, and deeper automation. The Dastute Enterprise Platform is built with
-            that long-term view in mind, helping organizations evolve without
-            being trapped by static systems.
+            Enterprise software should not only solve current issues; it should
+            also support future expansion, AI adoption, compliance changes, new
+            business models, and deeper automation. The Dastute Enterprise
+            Platform is built with that long-term view in mind, helping
+            organizations evolve without being trapped by static systems.
           </p>
           <FutureRoadmap />
         </div>

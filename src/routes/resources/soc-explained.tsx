@@ -22,7 +22,7 @@ export const Route = createFileRoute("/resources/soc-explained")({
             description: "Learn how a 24/7 Security Operations Center (SOC) detects, analyzes, and responds to active cyber threats while you sleep. A real-world triage scenario.",
             datePublished: "2026-06-11T16:22:14+01:00",
             dateModified: "2026-10-28T00:00:00+00:00",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/soc-explained",
           }),
         ),
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/resources/soc-explained")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           }),
@@ -95,22 +95,22 @@ function Page() {
           <h2>Real-World Scenario: The Sunday Morning Breach Attempt</h2>
           
           <div className="bg-slate-50 border-l-4 border-slate-800 p-8 rounded-r-xl my-8">
-            <h3 className="mt-0 text-slate-900">03:14 AM – The Alert Fires</h3>
+            <h3 className="mt-0 text-slate-900">03:14 AM - The Alert Fires</h3>
             <p className="text-slate-700">
               The SIEM (Security Information and Event Management) system detects anomalous behavior on a client's London-based server. A legitimate administrative account is attempting to execute a PowerShell script that disables Windows Defender. An automated, high-priority ticket is instantly routed to the SOC dashboard.
             </p>
 
-            <h3 className="text-slate-900">03:16 AM – Triage & Analysis</h3>
+            <h3 className="text-slate-900">03:16 AM - Triage & Analysis</h3>
             <p className="text-slate-700">
               A Tier 1 SOC Analyst grabs the ticket. They review the telemetry logs and see that the administrative login originated from an IP address in Eastern Europe, despite the client's entire workforce being based in the UK. The analyst correlates this with threat intelligence feeds confirming the IP is associated with an active Initial Access Broker (IAB).
             </p>
 
-            <h3 className="text-slate-900">03:19 AM – Containment</h3>
+            <h3 className="text-slate-900">03:19 AM - Containment</h3>
             <p className="text-slate-700">
               Recognizing an active intrusion attempt, the analyst escalates to Tier 2. The SOC immediately issues a command via the Endpoint Detection and Response (EDR) agent to physically quarantine the compromised server, severing its connection to the internet and the rest of the corporate network. The threat actor is locked out.
             </p>
 
-            <h3 className="text-slate-900">03:35 AM – Eradication & Reporting</h3>
+            <h3 className="text-slate-900">03:35 AM - Eradication & Reporting</h3>
             <p className="text-slate-700 mb-0">
               The SOC team resets the compromised administrative credentials globally, purges the malicious script from the server, and restores the machine to a clean state. An incident report is generated and placed in the client's inbox for when they wake up on Monday morning.
             </p>

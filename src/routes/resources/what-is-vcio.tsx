@@ -17,7 +17,7 @@ export const Route = createFileRoute("/resources/what-is-vcio")({
             headline: "What is a vCIO? Virtual Chief Information Officer Guide",
             description: "Learn what a vCIO (Virtual Chief Information Officer) does, how they differ from an IT Manager, and why scaling businesses need strategic technology leadership.",
             datePublished: "2026-05-27T06:32:43.636Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/what-is-vcio",
           })
         ),
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/resources/what-is-vcio")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

@@ -1,36 +1,19 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd, ORGANIZATION_SCHEMA, buildLocalBusinessJsonLd } from "@/lib/seo";
+import { buildStandardPageHead, buildBreadcrumbJsonLd, ORGANIZATION_SCHEMA, buildLocalBusinessJsonLd } from "@/lib/seo";
 import type { CSSProperties } from "react";
 import { Compass, Crosshair, Eye, LineChart, ShieldCheck, Target } from "lucide-react";
-import { AboutNetwork, OfficeCards, StoryTimeline } from "@/components/AboutSections";
-import { CountUp, SplitWords } from "@/components/motion";
+import { OfficeSkyline, OfficeCards, StoryTimeline } from "@/components/AboutSections";
+import { CountUp } from "@/components/motion";
 import { Icon } from "@/components/Icon";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
-    meta: [
-      {
-        title: "About Dastute Technologies | Trusted Technology Partner",
-      },
-      {
-        name: "description",
-        content:
-          "Dastute Technologies is a global IT services company serving businesses in the UK, India and Singapore with practical IT, software and cybersecurity services.",
-      },
-      {
-        property: "og:title",
-        content:
-          "About Dastute Technologies | Trusted Technology Partner",
-      },
-      {
-        property: "og:description",
-        content:
-          "We help organizations simplify operations, improve resilience, and scale with confidence through practical IT and software services.",
-      },
-      { property: "og:url", content: "https://dastute.co.uk/about" },
-    ],
-    links: [{ rel: "canonical", href: "https://dastute.co.uk/about" }],
+    ...buildStandardPageHead({
+      path: "/about",
+      title: "About Dastute Technologies | Trusted Technology Partner",
+      description: "Dastute Technologies is a global IT services company serving businesses in the UK, India and Singapore with practical IT, software and cybersecurity services.",
+    }),
     scripts: [
       {
         type: "application/ld+json",
@@ -71,15 +54,14 @@ function AboutPage() {
       <section className="section-hero-dark">
         <div className="relative px-6 py-24 md:py-28 max-w-7xl mx-auto grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
-            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-400 block mb-6">
-              / About Us
+            <span className="ds-kicker">
+              About Dastute
             </span>
-            <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-white">
-              <SplitWords text="Trusted Technology Partner" />{" "}
-              <SplitWords className="text-gradient-primary" text="for Business Growth." delay={0.3} />
+            <h1 className="ds-title">
+              <em>One team</em> across three countries
             </h1>
             <p className="mt-8 max-w-2xl text-lg text-slate-300 leading-relaxed">
-              We help organizations simplify operations, improve resilience, and scale with confidence through practical IT and software services.
+              Our teams in the UK, India and Singapore work together on IT support, cybersecurity and software projects for businesses across all industries.
             </p>
             <div className="mt-10 grid max-w-md grid-cols-3 gap-4">
               {[
@@ -95,7 +77,7 @@ function AboutPage() {
             </div>
           </div>
           <div className="hero-visual mx-auto w-full max-w-lg">
-            <AboutNetwork />
+            <OfficeSkyline />
           </div>
         </div>
       </section>

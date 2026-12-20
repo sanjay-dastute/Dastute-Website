@@ -17,7 +17,7 @@ export const Route = createFileRoute("/resources/cloud-migration-cost-guide")({
             headline: "Cloud Migration Cost Guide UK | AWS vs Azure Pricing",
             description: "A complete guide to UK cloud migration costs. Understand AWS vs Azure pricing, hidden fees and the difference between lift-and-shift and refactoring.",
             datePublished: "2026-02-06T10:54:32.727Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/cloud-migration-cost-guide",
           })
         ),
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/resources/cloud-migration-cost-guide")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

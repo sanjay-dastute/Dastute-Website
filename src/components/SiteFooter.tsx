@@ -3,7 +3,7 @@ import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 
 const COLUMNS: { title: string; links: [string, string][] }[] = [
   {
-    title: "Practice",
+    title: "Services",
     links: [
       ["/technology", "Technology"],
       ["/products", "Products"],
@@ -18,7 +18,7 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
       ["/about", "About"],
       ["/team", "Team"],
       ["/careers", "Careers"],
-      ["/case-studies", "Case Studies"],
+      ["/case-studies", "Project examples"],
       ["/contact", "Contact"],
     ],
   },

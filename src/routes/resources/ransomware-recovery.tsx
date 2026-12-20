@@ -22,7 +22,7 @@ export const Route = createFileRoute("/resources/ransomware-recovery")({
             description: "How double-extortion ransomware attacks work, and how BCDR planning and immutable backups let you recover fast without paying the ransom.",
             datePublished: "2026-06-11T16:22:14+01:00",
             dateModified: "2026-10-28T00:00:00+00:00",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/ransomware-recovery",
           }),
         ),
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/resources/ransomware-recovery")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           }),

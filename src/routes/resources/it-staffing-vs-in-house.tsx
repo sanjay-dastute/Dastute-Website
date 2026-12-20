@@ -17,7 +17,7 @@ export const Route = createFileRoute("/resources/it-staffing-vs-in-house")({
             headline: "IT Staff Augmentation vs In-house Hiring UK | Dastute",
             description: "IT staff augmentation vs in-house hiring in the UK: compare costs, speed and access to niche engineering skills to scale your team the right way.",
             datePublished: "2026-04-29T19:38:10.909Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/it-staffing-vs-in-house",
           })
         ),
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/resources/it-staffing-vs-in-house")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

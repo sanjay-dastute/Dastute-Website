@@ -17,7 +17,7 @@ export const Route = createFileRoute("/resources/blockchain-supply-chain")({
             headline: "Blockchain in Supply Chain Management | Dastute Guide",
             description: "How blockchain and smart contracts improve supply chains: immutable tracking, counterfeit prevention and automated settlements, explained.",
             datePublished: "2026-01-23T17:27:16.363Z",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/blockchain-supply-chain",
           })
         ),
@@ -26,7 +26,7 @@ export const Route = createFileRoute("/resources/blockchain-supply-chain")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           })

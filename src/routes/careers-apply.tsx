@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
-import { buildBreadcrumbJsonLd } from "@/lib/seo";
+import { buildStandardPageHead, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { OPEN_ROLES, roleSlug } from "@/lib/openRoles";
 import { useFormSubmit } from "@/lib/useFormSubmit";
 
@@ -10,25 +10,11 @@ import { useFormSubmit } from "@/lib/useFormSubmit";
 
 export const Route = createFileRoute("/careers-apply")({
   head: () => ({
-    meta: [
-      { title: "Apply for a Career at Dastute Technologies" },
-      {
-        name: "description",
-        content:
-          "Apply to join Dastute Technologies. We hire talented professionals in software engineering, cloud architecture, cybersecurity and more.",
-      },
-      {
-        property: "og:title",
-        content: "Apply for a Career at Dastute Technologies",
-      },
-      {
-        property: "og:description",
-        content:
-          "Join our global team across UK, India, and Singapore. Apply for engineering, advisory, and operational roles.",
-      },
-      { property: "og:url", content: "https://dastute.co.uk/careers-apply" },
-    ],
-    links: [{ rel: "canonical", href: "https://dastute.co.uk/careers-apply" }],
+    ...buildStandardPageHead({
+      path: "/careers-apply",
+      title: "Apply for a Career at Dastute Technologies",
+      description: "Apply to join Dastute Technologies. We hire talented professionals in software engineering, cloud architecture, cybersecurity and more.",
+    }),
     scripts: [
       {
         type: "application/ld+json",

@@ -22,7 +22,7 @@ export const Route = createFileRoute("/resources/zero-trust-architecture")({
             description: "What is Zero Trust architecture? A real-world scenario showing how continuous verification stops data breaches that perimeter security misses.",
             datePublished: "2026-06-11T16:22:14+01:00",
             dateModified: "2026-10-28T00:00:00+00:00",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/zero-trust-architecture",
           }),
         ),
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/resources/zero-trust-architecture")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           }),

@@ -22,7 +22,7 @@ export const Route = createFileRoute("/resources/generative-ai-enterprise")({
             description: "How businesses use generative AI beyond chatbots: a real-world scenario of AI automating large-scale data analysis and saving hundreds of hours.",
             datePublished: "2026-06-11T16:22:14+01:00",
             dateModified: "2026-10-28T00:00:00+00:00",
-            authorName: "Sanjay Dastute",
+            authorName: "S K R",
             path: "/resources/generative-ai-enterprise",
           }),
         ),
@@ -31,7 +31,7 @@ export const Route = createFileRoute("/resources/generative-ai-enterprise")({
         type: "application/ld+json",
         children: JSON.stringify(
           buildPersonJsonLd({
-            name: "Sanjay Dastute",
+            name: "S K R",
             jobTitle: "Chief Technology Officer",
             path: "/team",
           }),
