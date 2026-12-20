@@ -9,11 +9,19 @@ export function CookieConsentBanner() {
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
-    const saved = window.localStorage.getItem(CONSENT_KEY);
+    let saved: string | null = null;
+    try {
+      saved = window.localStorage.getItem(CONSENT_KEY);
+    } catch {
+      /* Show choices if storage is unavailable. */
+    }
     if (saved === "accepted" || saved === "rejected") {
       setConsent(saved);
     }
     setReady(true);
+    const reopen = () => setConsent(null);
+    window.addEventListener("dastute:preferences", reopen);
+    return () => window.removeEventListener("dastute:preferences", reopen);
   }, []);
 
   if (!ready || consent) {
@@ -21,7 +29,16 @@ export function CookieConsentBanner() {
   }
 
   const saveConsent = (value: Exclude<ConsentState, null>) => {
-    window.localStorage.setItem(CONSENT_KEY, value);
+    try {
+      const previous = window.localStorage.getItem(CONSENT_KEY);
+      window.localStorage.setItem(CONSENT_KEY, value);
+      if (previous === "accepted" && value === "rejected") {
+        window.location.reload();
+        return;
+      }
+    } catch {
+      /* This choice lasts for this page only. */
+    }
     setConsent(value);
     window.dispatchEvent(
       new CustomEvent("dastute:cookie-consent", { detail: value }),
@@ -29,11 +46,19 @@ export function CookieConsentBanner() {
   };
 
   return (
-    <div className="fixed bottom-4 left-4 right-4 z-50 rounded-2xl max-w-md ml-auto border border-border bg-background/95 backdrop-blur-sm p-4 md:p-5 shadow-lg">
+    <div
+      role="region"
+      aria-label="Cookie choices"
+      className="cookie-choices fixed bottom-4 left-4 right-4 z-50 rounded-2xl max-w-md ml-auto border border-border bg-background/95 backdrop-blur-sm p-4 md:p-5 shadow-lg"
+    >
       <p className="text-sm leading-relaxed text-muted-foreground">
         We use essential cookies for site operation and optional analytics
         cookies to improve performance. You can accept or reject optional
-        cookies. Read our <a className="underline" href="/cookie-policy">Cookie Policy</a>.
+        cookies. Read our{" "}
+        <a className="underline" href="/cookie-policy">
+          Cookie Policy
+        </a>
+        .
       </p>
       <div className="mt-4 flex flex-col sm:flex-row gap-3 sm:justify-end">
         <button

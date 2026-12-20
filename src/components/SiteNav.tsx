@@ -1,3 +1,4 @@
+import {Phone} from "lucide-react";
 ﻿import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Globe2, Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
@@ -159,10 +160,11 @@ export function SiteNav() {
             hash="enquiry"
             onClick={close}
           >
-            Contact us ▸
+            Contact us
           </Link>
         </nav>
         <div className="ds-tools">
+          <a className="ds-call" href="tel:+447423021644" aria-label="Call Dastute on +44 7423 021644"><Phone size={17} /><span>+44 7423 021644</span></a>
           <div className="ds-regions">
             <button
               type="button"
@@ -204,8 +206,8 @@ export function SiteNav() {
               ))}
             </div>
           </div>
-          <Link to="/contact" hash="enquiry" onClick={close}>
-            Contact us ▸
+          <Link className="ds-contact-action" to="/contact" hash="enquiry" onClick={close}>
+            Contact us
           </Link>
         </div>
       </div>

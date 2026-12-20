@@ -189,7 +189,7 @@ const FAQ_ITEMS = [
   {
     question: "Is Dastute AI Agents safe for enterprise use?",
     answer:
-      "Yes, Dastute AI Agents is completely safe for enterprise use because it operates within a private, controlled environment. Unlike public generative AI tools, our module enforces strict prompt governance, utilizes bounded data access, and ensures sensitive intellectual property never leaves your organization's managed infrastructure.",
+      "AI agents can make mistakes or expose data if permissions are too broad. Before deployment, review access to each data source, limit what the agent can change and require human approval for sensitive actions.",
   },
 ];
 

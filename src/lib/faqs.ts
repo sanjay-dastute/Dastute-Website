@@ -32,12 +32,12 @@ export const FAQS: Record<string, Faq[]> = {
     {
       question: "What are managed IT services?",
       answer:
-        "Managed IT services means outsourcing the day-to-day running of your IT to a specialist provider. Dastute covers 24/7 helpdesk support, proactive monitoring, patching, endpoint security, backup and disaster recovery, and vCIO advisory for one predictable fee.",
+        "Managed IT services give an external team responsibility for agreed tasks such as user support, device management and backups. Coverage varies by agreement.",
     },
     {
       question: "What is included in Dastute's managed IT service?",
       answer:
-        "Every plan includes a 24/7 helpdesk, proactive infrastructure monitoring, patch and vulnerability management, endpoint protection, backup and business continuity, regular service reports and an IT roadmap from a virtual CIO.",
+        "Your agreement defines support hours, response targets, patching, backups and reporting. We can scope out-of-hours cover for critical services separately.",
     },
     {
       question: "How does onboarding work?",
@@ -76,7 +76,7 @@ export const FAQS: Record<string, Faq[]> = {
     {
       question: "Are your security consultants certified?",
       answer:
-        "Yes. Our team includes CREST-certified and CEH-certified penetration testers, certified SOC analysts and a certified Data Protection Officer (DPO), so testing, monitoring and privacy work are all led by qualified specialists.",
+        "Dastute holds Cyber Essentials at the basic level. Ask us about the proposed team and any role-specific qualifications you need verified before work begins.",
     },
     {
       question: "What is the difference between red team and blue team security?",

@@ -66,9 +66,8 @@ function PrivacyPolicyPage() {
                 otherwise interact with us.
               </p>
               <p>
-                We act as a data controller for the personal data described in
-                this policy. For questions about our data practices, please
-                contact us at{" "}
+                Our ICO data protection fee registration is{" "}<a className="underline" href="https://ico.org.uk/ESDWebPages/Entry/ZC180642">ZC180642</a>. We act as a data controller for the personal data described in
+                this policy. Our Data Protection Officer (DPO) is Mrs Smitha Sriharsha. Contact her at{" "}
                 <a
                   href="mailto:privacy@dastute.co.uk"
                   className="text-primary hover:underline"

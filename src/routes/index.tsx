@@ -175,7 +175,7 @@ function Home() {
             <div className="ds-copy">
               <p className="ds-kicker">Managed IT services</p>
               <h1>
-                <em>Business</em> IT support
+                <em>Business</em> IT support{" "}
                 <br />
                 and cybersecurity
               </h1>
@@ -257,6 +257,7 @@ function Home() {
               <Link className="ds-text" to="/case-studies">
                 More project examples <ArrowRight size={18} />
               </Link>
+              <a className="ds-text" href="mailto:contact@dastute.co.uk?subject=UK%20supplier%20reference%20request">Ask about UK client references <ArrowRight size={18} /></a>
             </div>
             <ol>
               {[

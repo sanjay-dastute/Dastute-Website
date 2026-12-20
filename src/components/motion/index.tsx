@@ -98,16 +98,17 @@ export function ScrollProgress() {
 
 /** Splits a heading into words that rise in sequence; text stays in the DOM for SEO */
 export function SplitWords({ text, className, delay = 0 }: { text: string; className?: string; delay?: number }) {
+  const words = text.trim().split(/\s+/);
   return (
     <span>
-      {text.split(" ").map((word, i) => (
-        <span key={i}>
+      {words.map((word, i) => (
+        <span key={i} className="word-unit">
           <span className="split-word">
             {/* Gradient classes go on each word: background-clip breaks across inline-blocks */}
             <span className={className} style={{ animationDelay: `${delay + i * 0.06}s` }}>
               {word}
             </span>
-          </span>{" "}
+          </span>{i < words.length - 1 ? " " : null}
         </span>
       ))}
     </span>

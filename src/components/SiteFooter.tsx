@@ -93,6 +93,7 @@ export function SiteFooter() {
                 </a>
               </li>
               <li>
+                <a className="ft-contact" href="https://wa.me/447423021644">WhatsApp ↗</a>
                 <a href="tel:+447423021644" className="ft-contact">
                   <Phone className="h-4 w-4 text-blue-400" aria-hidden="true" /> +44 7423 021644
                 </a>

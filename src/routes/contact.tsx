@@ -21,7 +21,7 @@ export const Route = createFileRoute("/contact")({
         "Contact Dastute Technologies. London office: 128 City Road, EC1V 2NX. Call +44 7423 021644 or email contact@dastute.co.uk. We reply within 1 business day.",
       path: "/contact",
       ogDescription:
-        "Contact our London HQ and global delivery teams in India and Singapore. We respond to all enquiries within one business day.",
+        "Contact our London office and global delivery teams in India and Singapore. We respond to all enquiries within one business day.",
     }),
     scripts: [
       {
@@ -85,6 +85,7 @@ function ContactPage() {
                 <Mail className="h-4 w-4" aria-hidden="true" />{" "}
                 contact@dastute.co.uk
               </a>
+              <a className="ct-pill" href="https://wa.me/447423021644">WhatsApp us ↗</a>
               <a href="tel:+447423021644" className="ct-pill">
                 <Phone className="h-4 w-4" aria-hidden="true" /> +44 7423 021644
               </a>
@@ -132,7 +133,7 @@ function ContactPage() {
                 <MapPin className="h-5 w-5" aria-hidden="true" />
               </span>
               <address className="not-italic">
-                <span className="ct-line-k">London HQ</span>
+                <span className="ct-line-k">London office</span>
                 <span className="ct-line-v">
                   Dastute Technologies Limited
                   <br />

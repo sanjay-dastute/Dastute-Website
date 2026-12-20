@@ -1,10 +1,12 @@
-import { mkdir, writeFile } from "fs/promises";
+import { mkdir, writeFile, readFile } from "fs/promises";
 import { join, dirname } from "path";
 import { fileURLToPath, pathToFileURL } from "url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
+const posts = JSON.parse(await readFile(join(__dirname,"../src/content/posts.json"),"utf8"));
 const ROUTES = [
+  ...posts.map(post=>"/blog/"+post.slug),
   "/",
   "/trust-centre",
   "/about",
@@ -33,7 +35,6 @@ const ROUTES = [
   "/services/cyber-security",
   "/services/erp",
   "/services/managed-it",
-  "/services/marketing",
   "/services/mobile",
   "/services/network",
   "/services/web-development",

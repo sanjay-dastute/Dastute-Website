@@ -1,3 +1,4 @@
+import posts from "@/content/posts.json";
 import { createFileRoute } from "@tanstack/react-router";
 import type {} from "@tanstack/react-start";
 
@@ -39,6 +40,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/request-audit", priority: "0.7" },
           { path: "/project-estimator", priority: "0.7" },
           { path: "/insights", priority: "0.8" },
+          ...posts.map(post=>({path:"/blog/"+post.slug,priority:"0.7"})),
           { path: "/blog", priority: "0.9" },
           { path: "/careers", priority: "0.7" },
           { path: "/careers-apply", priority: "0.6" },

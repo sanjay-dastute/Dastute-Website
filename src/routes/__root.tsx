@@ -178,12 +178,7 @@ export const Route = createRootRoute(
             telephone: "+447423021644",
             description:
               "Dastute provides managed IT support, cybersecurity, cloud services and software development for businesses in the UK, India and Singapore.",
-            foundingDate: "2023",
-            numberOfEmployees: {
-              "@type": "QuantitativeValue",
-              minValue: 10,
-              maxValue: 50,
-            },
+
             sameAs: [
               "https://dastute.co.uk",
               "https://www.linkedin.com/company/dastute-switcher-technologies"
@@ -200,7 +195,7 @@ export const Route = createRootRoute(
                 addressLocality: "Coimbatore",
                 addressRegion: "Tamil Nadu",
                 addressCountry: "IN",
-                name: "India HQ",
+                name: "India office",
               },
               {
                 "@type": "PostalAddress",

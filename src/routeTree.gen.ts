@@ -65,6 +65,7 @@ import { Route as IndustriesHealthcareRouteImport } from './routes/industries/he
 import { Route as IndustriesFintechRouteImport } from './routes/industries/fintech'
 import { Route as BlogMarketingAgencyBriefRouteImport } from './routes/blog_.marketing-agency-brief'
 import { Route as BlogErpDemoChecklistRouteImport } from './routes/blog_.erp-demo-checklist'
+import { Route as BlogSlugRouteImport } from './routes/blog_.$slug'
 
 const TrustCentreRoute = TrustCentreRouteImport.update({
   id: '/trust-centre',
@@ -358,6 +359,11 @@ const BlogErpDemoChecklistRoute = BlogErpDemoChecklistRouteImport.update({
   path: '/blog/erp-demo-checklist',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogSlugRoute = BlogSlugRouteImport.update({
+  id: '/blog_/$slug',
+  path: '/blog/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -382,6 +388,7 @@ export interface FileRoutesByFullPath {
   '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
   '/trust-centre': typeof TrustCentreRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/blog/erp-demo-checklist': typeof BlogErpDemoChecklistRoute
   '/blog/marketing-agency-brief': typeof BlogMarketingAgencyBriefRoute
   '/industries/fintech': typeof IndustriesFintechRoute
@@ -440,6 +447,7 @@ export interface FileRoutesByTo {
   '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
   '/trust-centre': typeof TrustCentreRoute
+  '/blog/$slug': typeof BlogSlugRoute
   '/blog/erp-demo-checklist': typeof BlogErpDemoChecklistRoute
   '/blog/marketing-agency-brief': typeof BlogMarketingAgencyBriefRoute
   '/industries/fintech': typeof IndustriesFintechRoute
@@ -499,6 +507,7 @@ export interface FileRoutesById {
   '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
   '/trust-centre': typeof TrustCentreRoute
+  '/blog_/$slug': typeof BlogSlugRoute
   '/blog_/erp-demo-checklist': typeof BlogErpDemoChecklistRoute
   '/blog_/marketing-agency-brief': typeof BlogMarketingAgencyBriefRoute
   '/industries/fintech': typeof IndustriesFintechRoute
@@ -559,6 +568,7 @@ export interface FileRouteTypes {
     | '/technology'
     | '/terms'
     | '/trust-centre'
+    | '/blog/$slug'
     | '/blog/erp-demo-checklist'
     | '/blog/marketing-agency-brief'
     | '/industries/fintech'
@@ -617,6 +627,7 @@ export interface FileRouteTypes {
     | '/technology'
     | '/terms'
     | '/trust-centre'
+    | '/blog/$slug'
     | '/blog/erp-demo-checklist'
     | '/blog/marketing-agency-brief'
     | '/industries/fintech'
@@ -675,6 +686,7 @@ export interface FileRouteTypes {
     | '/technology'
     | '/terms'
     | '/trust-centre'
+    | '/blog_/$slug'
     | '/blog_/erp-demo-checklist'
     | '/blog_/marketing-agency-brief'
     | '/industries/fintech'
@@ -734,6 +746,7 @@ export interface RootRouteChildren {
   TechnologyRoute: typeof TechnologyRoute
   TermsRoute: typeof TermsRoute
   TrustCentreRoute: typeof TrustCentreRoute
+  BlogSlugRoute: typeof BlogSlugRoute
   BlogErpDemoChecklistRoute: typeof BlogErpDemoChecklistRoute
   BlogMarketingAgencyBriefRoute: typeof BlogMarketingAgencyBriefRoute
   IndustriesFintechRoute: typeof IndustriesFintechRoute
@@ -1164,6 +1177,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogErpDemoChecklistRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog_/$slug': {
+      id: '/blog_/$slug'
+      path: '/blog/$slug'
+      fullPath: '/blog/$slug'
+      preLoaderRoute: typeof BlogSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -1190,6 +1210,7 @@ const rootRouteChildren: RootRouteChildren = {
   TechnologyRoute: TechnologyRoute,
   TermsRoute: TermsRoute,
   TrustCentreRoute: TrustCentreRoute,
+  BlogSlugRoute: BlogSlugRoute,
   BlogErpDemoChecklistRoute: BlogErpDemoChecklistRoute,
   BlogMarketingAgencyBriefRoute: BlogMarketingAgencyBriefRoute,
   IndustriesFintechRoute: IndustriesFintechRoute,

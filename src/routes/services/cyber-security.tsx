@@ -140,9 +140,9 @@ function Page() {
       <section className="border-b border-border bg-background">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4">
           {[
-            { value: "CREST · CEH", label: "Certified Testers" },
-            { value: "MITRE ATT&CK", label: "Framework Aligned" },
-            { value: "24/7", label: "SOC Monitoring" },
+            { value: "OWASP", label: "Testing guidance" },
+            { value: "MITRE ATT&CK", label: "Detection reference" },
+            { value: "SOC", label: "Monitoring options" },
             { value: "Purple Team", label: "Collaborative Exercises" },
           ].map((stat, i) => (
             <div
@@ -181,12 +181,12 @@ function Page() {
               },
               {
                 title: "Blue Team SOC & Detection",
-                desc: "24/7 SIEM monitoring (Splunk, Microsoft Sentinel, Elastic), threat hunting, alert triage, IOC enrichment, and playbook-driven incident response.",
+                desc: "SIEM monitoring within agreed hours (Splunk, Microsoft Sentinel, Elastic), threat hunting, alert triage, IOC enrichment, and playbook-driven incident response.",
                 color: "accent-top-blue"
               },
               {
                 title: "Penetration Testing",
-                desc: "Web app, mobile, API, cloud, and internal network penetration testing by CREST-certified and CEH-certified testers using OWASP, PTES, and OSSTMM methodologies.",
+                desc: "Web app, mobile, API, cloud, and internal network penetration testing using OWASP, PTES, and OSSTMM methodologies.",
                 color: "accent-top-violet"
               },
               {
@@ -227,7 +227,7 @@ function Page() {
               Our Red Team & Blue Team Services
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl">
-              Our Red Team simulates real-world nation-state and advanced persistent threat (APT) actors to uncover weaknesses that automated scanners and standard VAPT engagements cannot find. Using MITRE ATT&CK-aligned tradecraft, we deliver a realistic picture of your true breach risk.
+              We agree the scope, boundaries and objectives of a security exercise with your team. After the exercise, we review which alerts reached responders and what needs to change.
             </p>
           </div>
 
@@ -248,7 +248,7 @@ function Page() {
                 <div>
                   <h4 className="font-bold text-slate-900 mb-2">Penetration Testing</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Web application, mobile, API, internal network, and cloud infrastructure penetration testing by CREST-certified and CEH-certified testers. OWASP, PTES, and OSSTMM methodologies. Detailed CVSS-scored reports with proof-of-concept evidence and prioritised remediation guidance.
+                    Web application, mobile, API, internal network, and cloud infrastructure penetration testing. OWASP, PTES, and OSSTMM methodologies. Detailed CVSS-scored reports with proof-of-concept evidence and prioritised remediation guidance.
                   </p>
                 </div>
                 <div>
@@ -266,7 +266,7 @@ function Page() {
                 <div>
                   <h4 className="font-bold text-slate-900 mb-2">Smart Contract & Web3 Security Audit</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Rigorous smart contract auditing against OWASP Smart Contract Top 10 and SWC Registry. We have prevented exploits valued at over $50M through pre-deployment auditing. Covers re-entrancy, arithmetic overflow, access control, and economic attack vectors.
+                    Rigorous smart contract auditing against OWASP Smart Contract Top 10 and SWC Registry. Covers re-entrancy, arithmetic overflow, access control, and economic attack vectors.
                   </p>
                 </div>
                 <div className="p-5 bg-rose-50 border border-rose-100 rounded-2xl">

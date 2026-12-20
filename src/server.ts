@@ -111,6 +111,10 @@ export default {
     try {
       // Router answers "/path/" with a 307; search engines need a permanent redirect
       const url = new URL(request.url);
+      if (/^\/services\/marketing\/?$/.test(url.pathname)) {
+        url.pathname = "/marketing";
+        return Response.redirect(url.toString(), 301);
+      }
       if (url.pathname.length > 1 && url.pathname.endsWith("/")) {
         url.pathname = url.pathname.replace(/\/+$/, "") || "/";
         return Response.redirect(url.toString(), 301);

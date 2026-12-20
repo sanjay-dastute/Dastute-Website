@@ -2,13 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { buildStandardPageHead, buildFaqJsonLd } from "@/lib/seo";
 import { FaqSection } from "@/components/FaqSection";
-import {
-  AdBudget,
-  PlansTable,
-  ScopeClarity,
-  TermsGrid,
-} from "@/components/MarketingProgramme";
-
 const questions = [
   {
     question: "How much does managed IT cost?",
@@ -95,32 +88,7 @@ function Page() {
       <div id="faq">
         <FaqSection items={questions} title="Comparing IT quotes" />
       </div>
-      {/* Digital marketing plans */}
-      <section className="section-gradient border-y border-border px-6 py-20 md:py-24">
-        <div className="max-w-7xl mx-auto">
-          <PlansTable heading="Digital marketing plans" />
-          <Link
-            to="/marketing"
-            className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700"
-          >
-            See the full marketing programme <span aria-hidden>→</span>
-          </Link>
-        </div>
-      </section>
-
-      <section className="px-6 py-20 md:py-24 max-w-7xl mx-auto">
-        <AdBudget />
-      </section>
-
-      <section className="section-gradient border-y border-border px-6 py-20 md:py-24">
-        <div className="max-w-7xl mx-auto">
-          <ScopeClarity />
-        </div>
-      </section>
-
-      <section className="px-6 py-20 md:py-24 max-w-7xl mx-auto">
-        <TermsGrid />
-      </section>
+      <section className="ds-wrap pb-24"><h2 className="text-3xl font-semibold">Planning a marketing campaign?</h2><p className="mt-4 text-slate-300">Compare deliverables and see how campaign spend is agreed separately from agency fees.</p><Link className="related-guide" to="/marketing" hash="plans">Compare digital marketing plans ↗</Link></section>
     </SiteLayout>
   );
 }

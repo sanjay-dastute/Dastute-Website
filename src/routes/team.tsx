@@ -10,28 +10,28 @@ const TEAM_MEMBERS = [
     name: "S K R",
     role: "Founder & CEO",
     practice: "Leadership",
-    bio: "President of Dastute overseeing all business operations. Entrepreneur, Founder of Kira-Tech Labs, Founder of Dastute Switcher Technologies LLP. Member at Google Developer Groups, ASME and active Software Developer.",
+    bio: "S K R leads business operations and sets the direction for Dastute’s technology services.",
   },
   {
-    name: "ANANDA KUMAR N",
+    name: "Ananda Kumar N",
     role: "Investor & Strategic Advisor",
     practice: "Advisory",
     bio: "Ananda Kumar N brings over 24 years of distinguished professional experience to Dastute's advisory board - including more than 15 years at C-suite level across Fintech, Strategy, Corporate Finance, Business Development, and Operations, spanning global markets across Asia, the Middle East, and beyond.",
   },
   {
-    name: "DR. MANJARI ANANDAN, DBA",
+    name: "Dr. Manjari Anandan",
     role: "Chief Technology Officer",
     practice: "Technology",
     bio: "Dr. Manjari leads Dastute's global engineering organisation, setting the standards for software architecture, cloud infrastructure, cybersecurity practices, data engineering, and research and innovation. Her approach is defined by a belief that technology must solve real business problems - not showcase engineering complexity - and that security, scalability, and maintainability must be designed in from the start, never bolted on afterwards.",
   },
   {
-    name: "SMITHA SRIHARSHA",
-    role: "Chief Security Advisor",
+    name: "Smitha Sriharsha",
+    role: "Chief Security Advisor and Data Protection Officer",
     practice: "Technology / Security",
-    bio: "As Chief Security Advisor, Smitha brings over 22 years of experience in cybersecurity, defining Dastute's security philosophy, overseeing the quality and rigour of all cybersecurity service delivery, and ensuring that our security practices - from penetration testing by CREST- and CEH-certified testers and SOC operations to compliance advisory and Red Team engagements - reflect the highest professional standards in the industry.",
+    bio: "Mrs Smitha Sriharsha advises on security strategy and risk reviews. As Data Protection Officer, she is the contact for privacy questions.",
   },
   {
-    name: "PRASANNA KUMAR M (SALES ELEPHANT)",
+    name: "Prasanna Kumar M",
     role: "Chief Marketing Officer",
     practice: "Growth & Marketing",
     bio: "A seasoned B2B technology marketing leader, Prasanna brings a results-first philosophy to everything Dastute communicates externally - from brand identity and content strategy to demand generation, ABM campaigns, digital marketing, and partner marketing. His approach is rooted in the belief that great marketing does not just build awareness - it builds trust, and trust drives the long-term client relationships that define exceptional technology companies.",
@@ -85,22 +85,12 @@ function TeamPage() {
               </span>
               <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-white">
                 <SplitWords text="Experienced practitioners." />{" "}
-                <SplitWords className="text-gradient-primary" text="Real partnerships." delay={0.3} />
+                <SplitWords className="text-gradient-primary" text="Meet our team." delay={0.3} />
               </h1>
             </div>
             <div className="space-y-4">
               <p className="leading-relaxed text-slate-300">
-                Every project at Dastute is staffed by experienced professionals who
-                understand your business. Our team brings together expertise from
-                Google Developer Groups, NCS Singapore, and leading institutions
-                across Asia and Europe.
-              </p>
-              <p className="leading-relaxed text-slate-400">
-                When you work with Dastute, you're working with a team who
-                understands your pain points and your goals. We forge real
-                partnerships - not just vendor relationships - to deliver outcomes
-                that matter.
-              </p>
+                Meet the people responsible for business operations, technology, security and marketing across our teams in the UK, India and Singapore.</p>
             </div>
           </div>
           <div className="mt-16 md:mt-20">
@@ -116,7 +106,7 @@ function TeamPage() {
       <section className="section-gradient border-b border-border">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 md:divide-x divide-border">
           {[
-            { k: "Founded", v: <>2023</> },
+            { k: "UK company", v: <>17019407</> },
             { k: "Global Presence", v: <>UK · India · SG</> },
             { k: "Core Expertise", v: <>Engineering + Advisory</> },
           ].map((s) => (
@@ -128,11 +118,11 @@ function TeamPage() {
         </div>
       </section>
 
-      {/* Platform Partnerships */}
+      {/* Platforms we work with */}
       <section className="px-6 py-20 md:py-24 max-w-7xl mx-auto">
         <div className="mb-10">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-600">/ Ecosystem</p>
-          <h2 className="mt-3 text-4xl md:text-5xl font-bold tracking-tight text-slate-900">Platform Partnerships</h2>
+          <h2 className="mt-3 text-4xl md:text-5xl font-bold tracking-tight text-slate-900">Platforms we work with</h2>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {[

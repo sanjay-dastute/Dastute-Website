@@ -67,8 +67,8 @@ function AboutPage() {
             <div className="mt-10 grid max-w-md grid-cols-3 gap-4">
               {[
                 { v: <CountUp to={3} />, k: "Regions" },
-                { v: <CountUp to={5} />, k: "Offices" },
-                { v: <>24/7</>, k: "Coverage" },
+                { v: <>UK</>, k: "Registration" },
+                { v: <>London</>, k: "Registered office" },
               ].map((s) => (
                 <div key={s.k} className="rounded-2xl border border-white/10 bg-white/5 px-4 py-3">
                   <p className="text-2xl font-bold text-white">{s.v}</p>
@@ -201,7 +201,7 @@ function AboutPage() {
                   Dastute Technologies Limited is incorporated in England and Wales under Company Number 17019407 and operates from the United Kingdom providing technology consulting, managed IT services, cybersecurity, and digital transformation to British enterprises, mid-market organisations, and public sector bodies.
                 </p>
                 <p>
-                  Our UK practice operates in full compliance with UK GDPR and the Data Protection Act 2018. We align strictly with the National Cyber Security Centre (NCSC) Cyber Assessment Framework (CAF). We are committed to supporting the UK Government's ambition to make Britain a global leader in cybersecurity and digital infrastructure.
+                  UK GDPR and the Data Protection Act 2018 guide how we handle personal information. Where relevant, we map project controls to the NCSC Cyber Assessment Framework (CAF).
                 </p>
               </div>
             </div>
@@ -291,11 +291,11 @@ function AboutPage() {
             <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-600 block mb-4">
               / Around the clock
             </span>
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">We Are Global</h2>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">Regional contacts</h2>
           </div>
           <OfficeCards
             offices={[
-              { region: "India (HQ)", offices: ["Coimbatore", "Chennai", "Bangalore"], phone: "+91 9940941959", tz: "Asia/Kolkata", hue: "#8b5cf6" },
+              { region: "India", offices: ["Coimbatore"], phone: "+91 9940941959", tz: "Asia/Kolkata", hue: "#8b5cf6" },
               { region: "Singapore", offices: ["Ubi, Singapore"], phone: "+65 8772 2877", tz: "Asia/Singapore", hue: "#10b981" },
               { region: "United Kingdom", offices: ["London"], phone: "+44 7423 021644", tz: "Europe/London", hue: "#3b82f6" },
             ]}

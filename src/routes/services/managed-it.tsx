@@ -210,7 +210,7 @@ function Page() {
                 Report issues by phone, email or chat. Your service agreement sets response targets by priority and identifies who handles urgent requests.
               </p>
               <ul className="space-y-2 text-sm text-slate-700">
-                <li className="flex items-center gap-2"><Icon name="fa-check" className="text-blue-500" /> Avg 3-min response time</li>
+                <li className="flex items-center gap-2"><Icon name="fa-check" className="text-blue-500" /> Response targets by priority</li>
                 <li className="flex items-center gap-2"><Icon name="fa-check" className="text-blue-500" /> Dedicated account engineers</li>
                 <li className="flex items-center gap-2"><Icon name="fa-check" className="text-blue-500" /> Multi-channel support</li>
               </ul>
@@ -338,7 +338,7 @@ function Page() {
               { title: "Preventive maintenance", desc: "Review recurring alerts and schedule updates around your business hours." },
               { title: "Dedicated Account Team", desc: "You don't get a generic helpdesk number. You get a named account engineer who knows your systems, your team, your quirks, and your priorities." },
               { title: "Security Built In", desc: "Every managed IT engagement includes enterprise endpoint protection (EDR), patch management, Microsoft 365 hardening, and vulnerability reporting." },
-              { title: "Contractually Bound SLAs", desc: "We don't just promise uptime and response times - we put them in the contract and report against them monthly. If we miss an SLA, we are accountable." },
+              { title: "Service level agreements", desc: "Agree which response and availability targets apply to each service and how performance will be reported." },
             ].map((item, i) => (
               <div key={i} className="glass-card-strong p-6 rounded-2xl">
                 <h4 className="font-bold text-slate-900 mb-3">{item.title}</h4>
@@ -440,7 +440,7 @@ function Page() {
             Ready for Better IT Support?
           </h2>
           <p className="text-lg text-muted-foreground mb-10 leading-relaxed">
-            Get a free quote and discover how our managed IT services can eliminate downtime.
+            Discuss your support hours and how we can reduce the impact of outages.
           </p>
           <Link
             to="/contact"

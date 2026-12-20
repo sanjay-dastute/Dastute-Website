@@ -39,6 +39,9 @@ export const Route = createFileRoute("/blog_/marketing-agency-brief")({
         <h1 className="mt-8 text-4xl md:text-6xl font-semibold tracking-tight">
           {title}
         </h1>
+        <p className="mt-5 text-slate-300">
+          By <Link to="/about">Dastute Technologies Limited</Link>
+        </p>
         <p className="mt-6 text-xl text-slate-300">{description}</p>
         <h2 className="mt-10 mb-3 text-2xl font-semibold">
           Describe the enquiry you want

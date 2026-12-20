@@ -127,7 +127,7 @@ function CareersPage() {
       <section className="section-gradient border-b border-border">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 md:divide-x divide-border">
           {[
-            { k: "Salary", v: <>Ask for the range</> },
+            { k: "Salary", v: <>Range via recruitment</> },
             { k: "Location", v: <>Listed by role</> },
             { k: "Working pattern", v: <>Check with the team</> },
             { k: "Open Roles", v: <CountUp to={OPEN_ROLES.length} /> },
@@ -167,9 +167,9 @@ function CareersPage() {
             <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-600">/ Join the team</p>
             <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight text-slate-900">Open Roles</h2>
           </div>
-          <p className="max-w-xs text-sm text-slate-500">Choose a role to open the application form.</p>
+          <p className="max-w-xs text-sm text-slate-500">For the salary range, email us with the role and location before applying.</p>
         </div>
-        <RoleBoard roles={OPEN_ROLES} />
+        <a className="related-guide" href="mailto:contact@dastute.co.uk?subject=Salary%20range%20and%20location">Request salary details ↗</a><RoleBoard roles={OPEN_ROLES} />
       </section>
 
       {/* CTA */}

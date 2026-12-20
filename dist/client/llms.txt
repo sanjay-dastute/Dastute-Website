@@ -32,7 +32,8 @@ These pages detail Dastute's core technology and service offerings.
 - [Request a project estimate](https://dastute.co.uk/project-estimator): Share project requirements, budget and timeline.
 - [IT guides](https://dastute.co.uk/resources): Practical guides for IT decision makers.
 - [Illustrative project examples](https://dastute.co.uk/case-studies): Hypothetical projects with proposed work and evaluation criteria.
-- [IT Insights & FAQs](https://dastute.co.uk/insights): Expert answers on managed services, cloud, and cybersecurity strategy.
+- [Article library](https://dastute.co.uk/blog): Search business technology articles by topic.
+- [IT Insights and buying guides](https://dastute.co.uk/insights): Expert answers on managed services, cloud, and cybersecurity strategy.
 - [IT Glossary](https://dastute.co.uk/resources/glossary): Definitions of enterprise technology terms.
 - [Technology & Standards](https://dastute.co.uk/technology): Our tech stack, including ISO 27001 alignment and Secure SDLC methodology.
 

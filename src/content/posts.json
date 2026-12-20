@@ -1,0 +1,716 @@
+[
+  {
+    "slug": "improve-supplier-security-assessments",
+    "title": "How to Improve Supplier Security Assessments",
+    "excerpt": "Learn how to improve supplier security assessments with risk-based reviews, evidence and continuous oversight for operations and audit readiness with confidence.",
+    "date": "20 December 2026",
+    "isoDate": "2026-12-20T02:03:16.298+00:00"
+  },
+  {
+    "slug": "best-healthcare-technology-controls",
+    "title": "Best Healthcare Technology Controls for Safer Care",
+    "excerpt": "Best healthcare technology controls protect patient data, sustain clinical operations and give leaders evidence of risk, readiness and accountability.",
+    "date": "18 December 2026",
+    "isoDate": "2026-12-18T02:04:34.035+00:00"
+  },
+  {
+    "slug": "how-to-measure-it-resilience",
+    "title": "How to Measure IT Resilience That Matters",
+    "excerpt": "Learn how to measure IT resilience through recovery, security, service and supplier metrics that show whether technology can perform under pressure now.",
+    "date": "16 December 2026",
+    "isoDate": "2026-12-16T02:03:38.465+00:00"
+  },
+  {
+    "slug": "how-to-assess-cyber-suppliers",
+    "title": "How to Assess Cyber Suppliers Without Guesswork",
+    "excerpt": "Learn how to assess cyber suppliers through evidence, accountability, integration and ongoing assurance, so your business can buy security with confidence.",
+    "date": "14 December 2026",
+    "isoDate": "2026-12-14T02:02:27.541+00:00"
+  },
+  {
+    "slug": "erp-software-growth-constraint",
+    "title": "ERP Software: When It Becomes a Growth Constraint",
+    "excerpt": "ERP software improves control, planning and traceability when processes, data and governance are designed for real operating pressure every day at scale.",
+    "date": "12 December 2026",
+    "isoDate": "2026-12-12T02:03:01.439+00:00"
+  },
+  {
+    "slug": "it-compliance-that-stands-up-to-scrutiny",
+    "title": "IT Compliance That Stands Up to Scrutiny",
+    "excerpt": "IT compliance turns security controls into evidence, helping leaders reduce risk, prepare for audits and keep operations moving under business pressure.",
+    "date": "10 December 2026",
+    "isoDate": "2026-12-10T02:01:56.859+00:00"
+  },
+  {
+    "slug": "workplace-ai-trends",
+    "title": "Workplace AI Trends That Need Board Attention",
+    "excerpt": "Workplace AI trends are reshaping operations, security and workforce planning. See where leaders should invest, govern risk and scale with clear control.",
+    "date": "8 December 2026",
+    "isoDate": "2026-12-08T02:02:42.628+00:00"
+  },
+  {
+    "slug": "mobile-app-security-under-pressure",
+    "title": "Mobile App Security That Holds Up Under Pressure",
+    "excerpt": "Mobile app security protects customer data, revenue and trust. Learn how to build, test and operate secure applications at scale without added cost.",
+    "date": "6 December 2026",
+    "isoDate": "2026-12-06T02:04:42.5+00:00"
+  },
+  {
+    "slug": "can-software-improve-logistics-performance",
+    "title": "Can Software Improve Logistics Performance?",
+    "excerpt": "Can software improve logistics? See how connected systems reduce delays, control costs, protect data and give operations teams a clearer view of work.",
+    "date": "4 December 2026",
+    "isoDate": "2026-12-04T02:11:10.4+00:00"
+  },
+  {
+    "slug": "cybersecurity-compliance-trends-2026",
+    "title": "Cybersecurity Compliance Trends 2026 Explained",
+    "excerpt": "Cybersecurity compliance trends 2026 are raising the standard for evidence, supplier assurance and resilience. Learn how to prepare with confidence now.",
+    "date": "2 December 2026",
+    "isoDate": "2026-12-02T02:02:55.228+00:00"
+  },
+  {
+    "slug": "compliance-automation-trends",
+    "title": "Compliance Automation Trends That Matter in 2026",
+    "excerpt": "Compliance automation trends are shifting from evidence collection to continuous assurance. See what leaders should prioritise for control and scale now.",
+    "date": "30 November 2026",
+    "isoDate": "2026-11-30T02:11:11.191+00:00"
+  },
+  {
+    "slug": "implement-zero-trust-access",
+    "title": "How to Implement Zero Trust Access Properly",
+    "excerpt": "Learn how to implement zero trust access with a phased, business-first plan that strengthens control, supports users, and stands up to audit at scale.",
+    "date": "28 November 2026",
+    "isoDate": "2026-11-28T04:03:48.211+00:00"
+  },
+  {
+    "slug": "how-to-build-scalable-mobile-applications",
+    "title": "How to Build Scalable Mobile Applications",
+    "excerpt": "Build scalable mobile applications with practical architecture, security and operating practices that protect performance, control cost and support growth.",
+    "date": "26 November 2026",
+    "isoDate": "2026-11-26T02:02:42.522+00:00"
+  },
+  {
+    "slug": "manufacturing-erp-features-that-matter-most",
+    "title": "Manufacturing ERP Features That Matter Most",
+    "excerpt": "The manufacturing ERP features that improve planning, traceability, cost control and delivery - and how to prioritise them for lasting operational value.",
+    "date": "24 November 2026",
+    "isoDate": "2026-11-24T02:13:08.201+00:00"
+  },
+  {
+    "slug": "digital-identity-business-control",
+    "title": "Why Digital Identity Is Now a Business Control",
+    "excerpt": "Digital identity is a business control. Build a privacy-aware, trusted approach that strengthens security, compliance and customer growth at global scale.",
+    "date": "22 November 2026",
+    "isoDate": "2026-11-22T02:03:35.271+00:00"
+  },
+  {
+    "slug": "managed-services-versus-staffing",
+    "title": "Managed Services Versus Staffing: Which Fits?",
+    "excerpt": "Managed services versus staffing: compare ownership, cost control, capability and risk to choose the right technology delivery model for your business.",
+    "date": "20 November 2026",
+    "isoDate": "2026-11-20T02:12:50.942+00:00"
+  },
+  {
+    "slug": "onshore-versus-offshore-delivery",
+    "title": "Onshore Versus Offshore Delivery for Growth",
+    "excerpt": "Onshore versus offshore delivery affects cost, control, security and speed. Choose a model that protects outcomes while giving teams room to scale safely.",
+    "date": "18 November 2026",
+    "isoDate": "2026-11-18T02:11:36.626+00:00"
+  },
+  {
+    "slug": "who-needs-disaster-recovery",
+    "title": "Who Needs Disaster Recovery? A Business Case",
+    "excerpt": "Who needs disaster recovery? Learn which organisations face material downtime risk, what recovery planning protects, and how to set sensible priorities.",
+    "date": "16 November 2026",
+    "isoDate": "2026-11-16T02:10:27.556+00:00"
+  },
+  {
+    "slug": "prepare-iso-audit-evidence",
+    "title": "How to Prepare ISO Audit Evidence That Stands Up",
+    "excerpt": "Learn how to prepare ISO audit evidence that is current, traceable and useful, so your audit reflects control performance, not the last-minute scramble.",
+    "date": "14 November 2026",
+    "isoDate": "2026-11-14T02:05:03.479+00:00"
+  },
+  {
+    "slug": "uk-it-governance-secure-growth",
+    "title": "UK IT Governance That Supports Secure Growth",
+    "excerpt": "UK IT governance gives leaders clear accountability, practical controls and better decisions on security, risk, spend and digital change at scale safely.",
+    "date": "12 November 2026",
+    "isoDate": "2026-11-12T02:10:26.792+00:00"
+  },
+  {
+    "slug": "outsourced-development-versus-in-house-teams",
+    "title": "Outsourced Development Versus In-House Teams",
+    "excerpt": "Compare outsourced development versus in-house teams with a practical framework for cost, control, security, speed and long-term scale for future growth.",
+    "date": "10 November 2026",
+    "isoDate": "2026-11-10T02:11:42.482+00:00"
+  },
+  {
+    "slug": "when-is-penetration-testing-needed",
+    "title": "When Is Penetration Testing Needed for Business?",
+    "excerpt": "Understand when is penetration testing needed, the changes that trigger it, and how testing supports compliance, resilience and better board decisions.",
+    "date": "8 November 2026",
+    "isoDate": "2026-11-08T02:11:06.755+00:00"
+  },
+  {
+    "slug": "board-cybersecurity-reporting-guide",
+    "title": "Board Cybersecurity Reporting Guide for Leaders",
+    "excerpt": "A board cybersecurity reporting guide for leaders who need clear risk, resilience and investment decisions without unnecessary technical detail today.",
+    "date": "6 November 2026",
+    "isoDate": "2026-11-06T02:03:59.101+00:00"
+  },
+  {
+    "slug": "private-cloud-versus-public-cloud-compared",
+    "title": "Private Cloud Versus Public Cloud Compared",
+    "excerpt": "Private cloud versus public cloud explained for leaders weighing security, control, cost and scale - with a practical framework for making the right choice",
+    "date": "4 November 2026",
+    "isoDate": "2026-11-04T02:10:22.848+00:00"
+  },
+  {
+    "slug": "reduce-software-maintenance-costs",
+    "title": "How to Reduce Software Maintenance Costs",
+    "excerpt": "Learn how to reduce software maintenance costs through clearer ownership, secure engineering, planned modernisation and accountable support for growth.",
+    "date": "2 November 2026",
+    "isoDate": "2026-11-02T02:03:35.201+00:00"
+  },
+  {
+    "slug": "top-signs-technology-debt",
+    "title": "Top Signs of Technology Debt in Your Business",
+    "excerpt": "Learn the top signs of technology debt before ageing systems, workarounds and weak controls begin to slow growth, raise costs and increase material risk.",
+    "date": "31 October 2026",
+    "isoDate": "2026-10-31T02:02:23.117+00:00"
+  },
+  {
+    "slug": "cloud-compliance",
+    "title": "Cloud Compliance That Stands Up to Scrutiny",
+    "excerpt": "Cloud compliance requires clear ownership, evidence and controls. Learn how to build an auditable cloud operating model ready to scale securely and safely.",
+    "date": "29 October 2026",
+    "isoDate": "2026-10-29T02:04:03.528+00:00"
+  },
+  {
+    "slug": "application-security-testing",
+    "title": "Application Security Testing That Reduces Risk",
+    "excerpt": "Application security testing identifies weaknesses before release, helping leaders protect customers, meet obligations and keep digital services dependable.",
+    "date": "27 October 2026",
+    "isoDate": "2026-10-27T02:03:35.191+00:00"
+  },
+  {
+    "slug": "what-is-cyber-resilience",
+    "title": "What Is Cyber Resilience and Why It Matters",
+    "excerpt": "What is cyber resilience? A practical guide to preparing for disruption, maintaining operations and recovering safely and confidently after all incidents.",
+    "date": "25 October 2026",
+    "isoDate": "2026-10-25T02:03:11.422+00:00"
+  },
+  {
+    "slug": "erp-versus-separate-business-tools",
+    "title": "ERP Versus Separate Business Tools: Which Fits?",
+    "excerpt": "ERP versus separate business tools: assess integration, cost, control and scalability to choose a technology model that supports reliable growth over time.",
+    "date": "23 October 2026",
+    "isoDate": "2026-10-23T02:04:17.838+00:00"
+  },
+  {
+    "slug": "can-erp-reduce-errors",
+    "title": "Can ERP Reduce Errors Across Your Business?",
+    "excerpt": "Can ERP reduce errors? See how integrated workflows, validation and audit trails prevent avoidable mistakes while preserving the controls leaders need.",
+    "date": "21 October 2026",
+    "isoDate": "2026-10-21T02:02:32.896+00:00"
+  },
+  {
+    "slug": "best-healthcare-compliance-tools",
+    "title": "Best Healthcare Compliance Tools for Growing Teams",
+    "excerpt": "Assess the best healthcare compliance tools for audit readiness, privacy, risk and workforce governance using a practical selection framework today.",
+    "date": "19 October 2026",
+    "isoDate": "2026-10-19T02:02:53.276+00:00"
+  },
+  {
+    "slug": "best-fintech-security-controls",
+    "title": "Best Fintech Security Controls for Growth",
+    "excerpt": "The best fintech security controls protect all payments, data and growth through practical, auditable measures that preserve trusted customer journeys.",
+    "date": "17 October 2026",
+    "isoDate": "2026-10-17T02:03:32.791+00:00"
+  },
+  {
+    "slug": "ai-governance-trends-that-matter-to-boards",
+    "title": "AI Governance Trends That Matter to Boards",
+    "excerpt": "AI governance trends are shifting from policy to proof. Learn what boards and technology leaders should prioritise for control, compliance and value now.",
+    "date": "15 October 2026",
+    "isoDate": "2026-10-15T02:02:26.318+00:00"
+  },
+  {
+    "slug": "private-versus-public-cloud",
+    "title": "Private Versus Public Cloud: Which Model Fits?",
+    "excerpt": "Private versus public cloud affects cost, control, resilience and compliance. Learn how to choose the right operating model for your business with clarity.",
+    "date": "13 October 2026",
+    "isoDate": "2026-10-13T02:03:21.239+00:00"
+  },
+  {
+    "slug": "manufacturing-systems-integration",
+    "title": "Manufacturing Systems Integration That Performs",
+    "excerpt": "Manufacturing systems integration connects plant, business and data workflows to reduce friction, strengthen control and support scalable growth at scale.",
+    "date": "11 October 2026",
+    "isoDate": "2026-10-11T02:03:17.941+00:00"
+  },
+  {
+    "slug": "healthcare-system-integration-example",
+    "title": "A Healthcare System Integration Example That Works",
+    "excerpt": "Healthcare system integration example: see how connected clinical, operational and finance data improve patient flow, security and decision-making safely.",
+    "date": "9 October 2026",
+    "isoDate": "2026-10-09T02:03:21.282+00:00"
+  },
+  {
+    "slug": "manufacturing-downtime-prevention-example",
+    "title": "A Manufacturing Downtime Prevention Example",
+    "excerpt": "Use this manufacturing downtime prevention example to connect maintenance, data and response planning, protecting output, margins and customer commitments.",
+    "date": "7 October 2026",
+    "isoDate": "2026-10-07T02:12:03.395+00:00"
+  },
+  {
+    "slug": "how-to-reduce-shadow-it",
+    "title": "How to Reduce Shadow IT Without Slowing Teams",
+    "excerpt": "Learn how to reduce shadow IT through clear governance, safer approved tools and practical support that protects delivery, data and compliance at scale.",
+    "date": "5 October 2026",
+    "isoDate": "2026-10-05T02:02:37.492+00:00"
+  },
+  {
+    "slug": "technology-due-diligence-guide",
+    "title": "Technology Due Diligence Guide for Leaders",
+    "excerpt": "A technology due diligence guide for leaders assessing systems, security, teams and costs before an acquisition, investment or key supplier decision.",
+    "date": "3 October 2026",
+    "isoDate": "2026-10-03T02:03:28.113+00:00"
+  },
+  {
+    "slug": "erp-implementation-checklist",
+    "title": "ERP Implementation Checklist for a Controlled Go-Live",
+    "excerpt": "Use this ERP implementation checklist to align people, processes, data and controls for a secure, controlled go-live that delivers measurable value now.",
+    "date": "1 October 2026",
+    "isoDate": "2026-10-01T02:03:29.163+00:00"
+  },
+  {
+    "slug": "london-technology-advisory",
+    "title": "London Technology Advisory That Delivers Results",
+    "excerpt": "London technology advisory for leaders who need secure, scalable systems, cost control and accountable delivery from strategy through support worldwide.",
+    "date": "29 September 2026",
+    "isoDate": "2026-09-29T02:04:34.848+00:00"
+  },
+  {
+    "slug": "vcio-versus-cio",
+    "title": "vCIO Versus CIO: Which Leadership Model Fits?",
+    "excerpt": "vCIO versus CIO: compare cost, control and capability to choose the right technology leadership model for a secure, scalable business with confidence.",
+    "date": "27 September 2026",
+    "isoDate": "2026-09-27T02:04:02.126+00:00"
+  },
+  {
+    "slug": "business-resilience-under-pressure",
+    "title": "Business Resilience That Performs Under Pressure",
+    "excerpt": "Business resilience turns disruption into disciplined action. Learn how leaders build secure operations, clear recovery plans and technology ready to scale.",
+    "date": "25 September 2026",
+    "isoDate": "2026-09-25T02:11:06.711+00:00"
+  },
+  {
+    "slug": "how-to-prepare-for-an-iso-audit",
+    "title": "How to Prepare for an ISO Audit: 8 Priorities",
+    "excerpt": "Learn how to prepare ISO audit evidence, people and controls with a practical plan that reduces disruption, exposes gaps early and supports certification.",
+    "date": "23 September 2026",
+    "isoDate": "2026-09-23T02:10:19.66+00:00"
+  },
+  {
+    "slug": "fintech-compliance-automation",
+    "title": "Fintech Compliance Automation That Stands Up to Audit",
+    "excerpt": "Fintech compliance automation turns controls into repeatable evidence, reducing manual effort while improving audit readiness, oversight and resilience.",
+    "date": "21 September 2026",
+    "isoDate": "2026-09-21T02:05:07.472+00:00"
+  },
+  {
+    "slug": "vcio-versus-internal-it-leadership",
+    "title": "vCIO Versus Internal IT Leadership Compared",
+    "excerpt": "Compare vCIO versus internal IT leadership on cost, control, resilience and scale, so your business can choose an accountable model built for growth.",
+    "date": "19 September 2026",
+    "isoDate": "2026-09-19T02:11:03.912+00:00"
+  },
+  {
+    "slug": "identity-verification-supports-growth",
+    "title": "Identity Verification That Supports Growth",
+    "excerpt": "Identity verification should reduce fraud and compliance risk without creating friction that costs good customers, partners, or patients their trust too.",
+    "date": "17 September 2026",
+    "isoDate": "2026-09-17T02:12:30.192+00:00"
+  },
+  {
+    "slug": "security-compliance-that-stands-up-to-scrutiny",
+    "title": "Security Compliance That Stands Up to Scrutiny",
+    "excerpt": "Security compliance becomes manageable when controls, evidence and ownership are built into everyday operations, not assembled for the audit under review.",
+    "date": "15 September 2026",
+    "isoDate": "2026-09-15T02:12:38.939+00:00"
+  },
+  {
+    "slug": "how-to-select-technology-partner",
+    "title": "How to Select a Technology Partner That Delivers",
+    "excerpt": "Learn how to select a technology partner aligned to strategy, security, delivery and cost control, with accountability from planning to daily operations.",
+    "date": "13 September 2026",
+    "isoDate": "2026-09-13T02:10:41.316+00:00"
+  },
+  {
+    "slug": "best-warehouse-automation-software",
+    "title": "Best Warehouse Automation Software for Growth",
+    "excerpt": "Choose the best warehouse automation software for accurate fulfilment, controlled costs and scalable operations, with practical criteria for leaders today.",
+    "date": "11 September 2026",
+    "isoDate": "2026-09-11T01:30:00.476+00:00"
+  },
+  {
+    "slug": "what-is-cloud-sovereignty",
+    "title": "What Is Cloud Sovereignty? A Business Guide",
+    "excerpt": "What is cloud sovereignty? Understand who controls your data, how jurisdiction affects risk, and how to design cloud services for compliance and resilience.",
+    "date": "9 September 2026",
+    "isoDate": "2026-09-09T01:32:25.127+00:00"
+  },
+  {
+    "slug": "enterprise-ai-adoption-trends-2026",
+    "title": "Enterprise AI Adoption Trends That Matter in 2026",
+    "excerpt": "Enterprise AI adoption trends are moving from isolated pilots to secure, measurable operating models that improve service, control costs, and support growth.",
+    "date": "7 September 2026",
+    "isoDate": "2026-09-07T03:48:59.185+00:00"
+  },
+  {
+    "slug": "hybrid-cloud-comparison",
+    "title": "Hybrid Cloud Comparison for Business Leaders",
+    "excerpt": "A hybrid cloud comparison for business leaders: assess control, cost, security and operating complexity before selecting the right deployment model today.",
+    "date": "5 September 2026",
+    "isoDate": "2026-09-05T01:40:00.972+00:00"
+  },
+  {
+    "slug": "how-to-build-cloud-strategy",
+    "title": "How to Build a Cloud Strategy That Delivers",
+    "excerpt": "Learn how to build a cloud strategy around business outcomes, security, cost control and governance for a scalable, accountable operating model at scale.",
+    "date": "4 September 2026",
+    "isoDate": "2026-09-04T01:39:53.623+00:00"
+  },
+  {
+    "slug": "why-do-software-projects-fail",
+    "title": "Why Do Software Projects Fail? The Real Causes",
+    "excerpt": "Why do software projects fail? Learn how unclear ownership, weak discovery and poor controls turn delivery effort into avoidable business risk at scale.",
+    "date": "3 September 2026",
+    "isoDate": "2026-09-03T08:15:55.731+00:00"
+  },
+  {
+    "slug": "fintech-automation-example",
+    "title": "Fintech Automation Example: From KYC to Close",
+    "excerpt": "A fintech automation example shows how connected workflows can reduce operational friction, strengthen controls and give finance leaders clearer decisions.",
+    "date": "2 September 2026",
+    "isoDate": "2026-09-02T01:36:52.141+00:00"
+  },
+  {
+    "slug": "legacy-system-modernisation-case-study",
+    "title": "A Legacy System Modernisation Case Study",
+    "excerpt": "See how a controlled legacy system modernisation case study protects operations, reduces risk and creates a platform for measured, sustainable growth safely.",
+    "date": "1 September 2026",
+    "isoDate": "2026-09-01T01:42:52.694+00:00"
+  },
+  {
+    "slug": "how-to-modernise-applications",
+    "title": "How to Modernise Applications Without Disrupting Growth",
+    "excerpt": "Learn how to modernise applications with a practical, secure-by-design approach that improves resilience, controls cost and supports scalable growth now.",
+    "date": "31 August 2026",
+    "isoDate": "2026-08-31T08:15:54.921+00:00"
+  },
+  {
+    "slug": "prepare-for-security-audits",
+    "title": "How to Prepare for Security Audits Without Disruption",
+    "excerpt": "Learn how to prepare for security audits with ownership, reliable evidence and tested controls that stand up to scrutiny without disrupting operations.",
+    "date": "30 August 2026",
+    "isoDate": "2026-08-30T03:51:51.343+00:00"
+  },
+  {
+    "slug": "cloud-sovereignty-trends-2026",
+    "title": "Cloud Sovereignty Trends 2026 for Business",
+    "excerpt": "Cloud sovereignty trends 2026 will reshape data, control and procurement. See how leaders can build compliant, resilient cloud operations without waste.",
+    "date": "29 August 2026",
+    "isoDate": "2026-08-29T08:21:41.689+00:00"
+  },
+  {
+    "slug": "essential-it-metrics-executives",
+    "title": "Essential IT Metrics Executives Should Track",
+    "excerpt": "Essential IT metrics executives need to connect resilience, cyber risk, service quality and technology spend to confident business decisions at pace.",
+    "date": "28 August 2026",
+    "isoDate": "2026-08-28T03:49:08.701+00:00"
+  },
+  {
+    "slug": "finance-cybersecurity-controls",
+    "title": "Finance Cybersecurity Controls That Stand Up to Scrutiny",
+    "excerpt": "Finance cybersecurity controls protect payments, data and trust. Learn how to prioritise access, monitoring, recovery and governance for audit readiness.",
+    "date": "27 August 2026",
+    "isoDate": "2026-08-27T08:36:31.861+00:00"
+  },
+  {
+    "slug": "saas-versus-custom",
+    "title": "SaaS Versus Custom: Which Fits Your Business?",
+    "excerpt": "SaaS versus custom software is a business decision, not a feature checklist. Compare cost, control, security and scale before you commit with confidence.",
+    "date": "26 August 2026",
+    "isoDate": "2026-08-26T03:51:24.574+00:00"
+  },
+  {
+    "slug": "managed-security-service-review",
+    "title": "Managed Security Service Review for Business Leaders",
+    "excerpt": "Use this managed security service review to assess coverage, response, governance and commercial fit before gaps create material operational risk at scale.",
+    "date": "25 August 2026",
+    "isoDate": "2026-08-25T08:48:49.143+00:00"
+  },
+  {
+    "slug": "cloud-architecture-guide-business-growth",
+    "title": "Cloud Architecture Guide for Business Growth",
+    "excerpt": "Cloud architecture guide for leaders: design secure, scalable and cost-controlled platforms that support operations, compliance and sustainable growth.",
+    "date": "24 August 2026",
+    "isoDate": "2026-08-24T03:45:30.743+00:00"
+  },
+  {
+    "slug": "digital-identity-trends-2026",
+    "title": "Digital Identity Trends 2026 That Matter",
+    "excerpt": "Digital identity trends 2026 will reshape access, compliance and customer trust. See what leaders should prioritise now to stay secure and ready to scale.",
+    "date": "23 August 2026",
+    "isoDate": "2026-08-23T08:57:29.957+00:00"
+  },
+  {
+    "slug": "how-to-secure-remote-workforce",
+    "title": "How to Secure a Remote Workforce Without Friction",
+    "excerpt": "Learn how to secure remote workforce operations with identity controls, endpoint protection, clear policies and practical oversight for resilient growth.",
+    "date": "22 August 2026",
+    "isoDate": "2026-08-22T03:45:30.386+00:00"
+  },
+  {
+    "slug": "can-ai-agents-streamline-operations",
+    "title": "Can AI Agents Streamline Operations Safely?",
+    "excerpt": "Can AI agents streamline operations without risk? Learn where they create measurable value, the controls required, and how to deploy them responsibly.",
+    "date": "21 August 2026",
+    "isoDate": "2026-08-21T09:09:42.442+00:00"
+  },
+  {
+    "slug": "managed-it-business-pressure",
+    "title": "Managed IT That Performs Under Business Pressure",
+    "excerpt": "Managed IT gives leaders dependable support, stronger security and predictable costs, so technology can perform under real business pressure every day.",
+    "date": "20 August 2026",
+    "isoDate": "2026-08-20T07:40:02.679+00:00"
+  },
+  {
+    "slug": "erp-versus-crm-which-system-does-your-business-need",
+    "title": "ERP versus CRM: Which System Does Your Business Need?",
+    "excerpt": "ERP versus CRM explained for leaders: compare operational priorities, implementation choices and the integrations needed for controlled, scalable growth.",
+    "date": "19 August 2026",
+    "isoDate": "2026-08-19T09:18:41.639+00:00"
+  },
+  {
+    "slug": "what-is-siem",
+    "title": "What Is SIEM? Security Monitoring Explained",
+    "excerpt": "What is SIEM? Learn how security information and event management centralises monitoring, supports response and improves audit readiness for leadership.",
+    "date": "18 August 2026",
+    "isoDate": "2026-08-18T07:16:18.011+00:00"
+  },
+  {
+    "slug": "data-governance-better-decisions",
+    "title": "Data Governance That Supports Better Decisions",
+    "excerpt": "Data governance turns information into a controlled business asset, improving decision quality, compliance readiness, and operational confidence at scale.",
+    "date": "17 August 2026",
+    "isoDate": "2026-08-17T10:01:49.118+00:00"
+  },
+  {
+    "slug": "how-to-choose-managed-detection-services",
+    "title": "How to Choose Managed Detection Services",
+    "excerpt": "Learn how to choose managed detection services that fit your risk, team and compliance needs, with clear criteria for coverage, response and accountability.",
+    "date": "16 August 2026",
+    "isoDate": "2026-08-16T07:36:50.448+00:00"
+  },
+  {
+    "slug": "digital-transformation-that-delivers-results",
+    "title": "Digital Transformation That Delivers Results",
+    "excerpt": "Digital transformation turns technology investment into stronger operations, better decisions and scalable growth. Learn how to build a plan that delivers.",
+    "date": "14 August 2026",
+    "isoDate": "2026-08-14T07:45:40.24+00:00"
+  },
+  {
+    "slug": "soc-outsourcing-comparison",
+    "title": "SOC Outsourcing Comparison for Business Leaders",
+    "excerpt": "A clear SOC outsourcing comparison for leaders weighing cost, coverage, control and compliance, with criteria for selecting an accountable security partner.",
+    "date": "12 August 2026",
+    "isoDate": "2026-08-12T07:18:29.019+00:00"
+  },
+  {
+    "slug": "what-does-vciso-provide",
+    "title": "What Does vCISO Provide for Your Business?",
+    "excerpt": "What does vCISO provide? Strategic security leadership, risk oversight and practical compliance support without the cost of a full-time executive hire.",
+    "date": "10 August 2026",
+    "isoDate": "2026-08-10T07:00:59.332+00:00"
+  },
+  {
+    "slug": "cyber-essentials-certification-support",
+    "title": "Cyber Essentials Certification Support That Works",
+    "excerpt": "Cyber Essentials certification support that turns technical controls into clear evidence, accountable ownership and a certification plan built for business.",
+    "date": "8 August 2026",
+    "isoDate": "2026-08-08T05:42:20.137+00:00"
+  },
+  {
+    "slug": "how-to-reduce-it-downtime",
+    "title": "How to Reduce IT Downtime Without Added Complexity",
+    "excerpt": "Reduce IT downtime through clear ownership, tested recovery, secure change control and monitoring that protects business continuity across your operations.",
+    "date": "6 August 2026",
+    "isoDate": "2026-08-06T05:43:05.598+00:00"
+  },
+  {
+    "slug": "incident-response-plan-for-smes",
+    "title": "An Incident Response Plan for SMEs That Works",
+    "excerpt": "An incident response plan for SMEs turns a cyber disruption into a business decision, protecting operations, customers and evidence when time is limited.",
+    "date": "4 August 2026",
+    "isoDate": "2026-08-04T04:27:46.587+00:00"
+  },
+  {
+    "slug": "healthcare-resilience-case-study",
+    "title": "A Healthcare Resilience Case Study for Leaders",
+    "excerpt": "This healthcare resilience case study shows how hospital leaders can reduce disruption, protect clinical services and strengthen recovery decisions today.",
+    "date": "3 August 2026",
+    "isoDate": "2026-08-03T04:27:20.993+00:00"
+  },
+  {
+    "slug": "how-to-integrate-business-systems",
+    "title": "How to Integrate Business Systems Without Disruption",
+    "excerpt": "Learn how to integrate business systems with clear ownership, secure data flows and phased delivery that protects operations and supports growth at scale.",
+    "date": "2 August 2026",
+    "isoDate": "2026-08-02T04:03:22.406+00:00"
+  },
+  {
+    "slug": "google-cloud-management",
+    "title": "Google Cloud Management That Delivers Control",
+    "excerpt": "Google Cloud management gives leaders control of cost, security and scale. Build clear ownership, stronger governance and dependable operations every day.",
+    "date": "1 August 2026",
+    "isoDate": "2026-08-01T04:18:29.868+00:00"
+  },
+  {
+    "slug": "cloud-migration-that-performs-under-pressure",
+    "title": "Cloud Migration That Performs Under Pressure",
+    "excerpt": "Cloud migration succeeds when it aligns applications, security, costs and operations. Learn how to plan a controlled move built for long-term performance with clear governance.",
+    "date": "31 July 2026",
+    "isoDate": "2026-07-31T04:40:05.226+00:00"
+  },
+  {
+    "slug": "logistics-software-development",
+    "title": "Logistics Software Development That Performs",
+    "excerpt": "Logistics software development creates control, visibility and resilience for moving goods efficiently, securely and at scale across complex operations.",
+    "date": "30 July 2026",
+    "isoDate": "2026-07-30T04:09:59.399+00:00"
+  },
+  {
+    "slug": "healthcare-it-compliance",
+    "title": "Healthcare IT Compliance Under Real Pressure",
+    "excerpt": "Healthcare IT compliance needs to protect patient data, support clinical work and produce evidence when regulators, partners or boards ask for it fully.",
+    "date": "29 July 2026",
+    "isoDate": "2026-07-29T04:00:33.21+00:00"
+  },
+  {
+    "slug": "api-integration-services",
+    "title": "API Integration Services That Keep Operations Moving",
+    "excerpt": "API integration services connect the systems your business relies on, improving control, data quality and operational speed without adding complexity.",
+    "date": "28 July 2026",
+    "isoDate": "2026-07-28T03:45:29.737+00:00"
+  },
+  {
+    "slug": "web-development-that-performs-under-pressure",
+    "title": "Web Development That Performs Under Pressure",
+    "excerpt": "Web development built around business outcomes: secure architecture, priorities and support that keeps digital services ready to scale under pressure.",
+    "date": "27 July 2026",
+    "isoDate": "2026-07-27T06:54:52.89+00:00"
+  },
+  {
+    "slug": "cyber-security-monitoring-supports-growth",
+    "title": "Cyber Security Monitoring That Supports Growth",
+    "excerpt": "Cyber security monitoring turns security data into timely action, helping leaders reduce disruption, strengthen compliance and make risk visible each day.",
+    "date": "26 July 2026",
+    "isoDate": "2026-07-26T06:54:38.872+00:00"
+  },
+  {
+    "slug": "ransomware-recovery-plan-for-business",
+    "title": "Build a Ransomware Recovery Plan for Business",
+    "excerpt": "Build a ransomware recovery plan for business that protects operations, preserves evidence and restores critical services with control, not guesswork.",
+    "date": "25 July 2026",
+    "isoDate": "2026-07-25T07:03:37.575+00:00"
+  },
+  {
+    "slug": "business-continuity-planning-for-smes",
+    "title": "Business Continuity Planning for SMEs That Works",
+    "excerpt": "Business continuity planning for SMEs: protect operations, recover faster and make proportionate decisions when systems, people or suppliers fail suddenly.",
+    "date": "24 July 2026",
+    "isoDate": "2026-07-24T07:06:21.074+00:00"
+  },
+  {
+    "slug": "it-roadmap-for-growing-businesses",
+    "title": "IT Roadmap for Growing Businesses That Delivers",
+    "excerpt": "Build an IT roadmap for growing businesses that controls cost, strengthens security and gives leaders a clear route to scale with confidence over time.",
+    "date": "23 July 2026",
+    "isoDate": "2026-07-23T07:15:36.892+00:00"
+  },
+  {
+    "slug": "virtual-cio-services-for-smes",
+    "title": "When Virtual CIO Services for SMEs Pay Off",
+    "excerpt": "Virtual CIO services for SMEs bring senior technology leadership, clearer priorities and better governance without the cost of a full-time CIO role today.",
+    "date": "22 July 2026",
+    "isoDate": "2026-07-22T07:21:12.318+00:00"
+  },
+  {
+    "slug": "azure-cloud-governance-services",
+    "title": "Azure Cloud Governance Services That Scale",
+    "excerpt": "Azure cloud governance services give leaders clear control of cost, risk and growth, with policies and operating discipline built to scale securely well.",
+    "date": "21 July 2026",
+    "isoDate": "2026-07-21T07:27:19.526+00:00"
+  },
+  {
+    "slug": "aws-cost-optimisation-for-business",
+    "title": "AWS Cost Optimisation for Business That Lasts",
+    "excerpt": "AWS cost optimisation for business: reduce waste, improve governance and protect performance with practical controls that scale as your teams grow sustainably.",
+    "date": "20 July 2026",
+    "isoDate": "2026-07-20T07:33:43.332+00:00"
+  },
+  {
+    "slug": "choose-software-development-company-uk",
+    "title": "How to Choose a Software Development Company in the UK",
+    "excerpt": "Choose a software development company UK leaders can trust: assess delivery ownership, security, commercial clarity and long-term support with control.",
+    "date": "19 July 2026",
+    "isoDate": "2026-07-19T07:42:43.514+00:00"
+  },
+  {
+    "slug": "choosing-web-development-company-london",
+    "title": "Choosing a Web Development Company London",
+    "excerpt": "Choose a web development company London businesses can trust for secure, scalable websites, delivery ownership and support built around business goals.",
+    "date": "18 July 2026",
+    "isoDate": "2026-07-18T07:51:43.202+00:00"
+  },
+  {
+    "slug": "outsourced-it-vs-in-house-it",
+    "title": "Outsourced IT vs In-House IT for Business Growth",
+    "excerpt": "Outsourced IT vs in-house IT compared: assess cost, control, security and scalability to choose a model that supports reliable, sustainable growth ahead.",
+    "date": "17 July 2026",
+    "isoDate": "2026-07-17T07:51:36.364+00:00"
+  },
+  {
+    "slug": "flat-rate-it-support-should-deliver",
+    "title": "What Flat Rate IT Support Should Deliver",
+    "excerpt": "Flat rate IT support gives leaders predictable costs, faster decisions and accountable service. Learn what a strong agreement should cover and exclude.",
+    "date": "16 July 2026",
+    "isoDate": "2026-07-16T07:57:06.978+00:00"
+  },
+  {
+    "slug": "24-7-it-monitoring-services",
+    "title": "24/7 IT Monitoring Services That Protect Uptime",
+    "excerpt": "24/7 IT monitoring services give leaders earlier warning, faster response and clearer control over availability, security and operational risk every day.",
+    "date": "15 July 2026",
+    "isoDate": "2026-07-15T08:00:35.345+00:00"
+  },
+  {
+    "slug": "proactive-it-support-for-smes-prevents-downtime",
+    "title": "Proactive IT Support for SMEs That Prevents Downtime",
+    "excerpt": "Proactive IT support for SMEs reduces downtime, controls risk and gives growing businesses a clear, cost-predictable route to scale securely every day.",
+    "date": "14 July 2026",
+    "isoDate": "2026-07-14T00:09:35.444+00:00"
+  },
+  {
+    "slug": "managed-it-services-london-growing-firms",
+    "title": "Managed IT Services London for Growing Firms",
+    "excerpt": "Managed IT services London gives growing firms predictable support, stronger security and a practical route to scale without building a large internal team.",
+    "date": "13 July 2026",
+    "isoDate": "2026-07-13T21:02:01.373+00:00"
+  }
+]

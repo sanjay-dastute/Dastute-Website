@@ -242,7 +242,9 @@ function CookiePolicyPage() {
             </div>
             <div className="space-y-4 text-sm text-muted-foreground leading-relaxed pl-10">
               <p>
-                You can manage or delete cookies through your browser settings.
+                <button type="button" className="ds-button" onClick={() => window.dispatchEvent(new Event("dastute:preferences"))}>Change cookie preferences</button>
+              </p>
+              <p>You can manage or delete cookies through your browser settings.
                 Most browsers allow you to:
               </p>
               <ul className="space-y-2">

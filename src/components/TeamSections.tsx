@@ -1,12 +1,12 @@
 import { useRef, useState, type CSSProperties, type PointerEvent } from "react";
-import { ArrowLeft, ArrowRight } from "lucide-react";
+import { ArrowLeft, ArrowRight, ShieldCheck, CodeXml, Compass, BriefcaseBusiness, Megaphone } from "lucide-react";
 
 interface Member {
   name: string;
   role: string;
   practice: string;
   bio: string;
-  /** Optional headshot path, e.g. /images/team/portrait.webp. Falls back to initials. */
+  /** Optional headshot path, e.g. /images/team/portrait.webp. Falls back to a practice icon. */
   photo?: string;
 }
 
@@ -14,15 +14,10 @@ const HUES = ["#3b82f6"];
 
 export const memberId = (name: string) => name.toLowerCase().replace(/\s+/g, "-");
 
-const initials = (name: string) =>
-  name
-    .replace(/^DR\.\s*/i, "")
-    .replace(/\(.*?\)|,.*$/g, "")
-    .trim()
-    .split(/\s+/)
-    .slice(0, 2)
-    .map((w) => w[0])
-    .join("");
+const practiceIcon = (practice: string) => {
+  const Icon = practice.includes("Security") ? ShieldCheck : practice === "Technology" ? CodeXml : practice === "Advisory" ? Compass : practice === "Leadership" ? BriefcaseBusiness : Megaphone;
+  return <Icon width="45%" height="45%" strokeWidth={1.25} />;
+};
 
 /** Display name without honorific suffixes or nicknames, split for the card. */
 const cardName = (name: string) => name.replace(/\(.*?\)|,.*$/g, "").trim();
@@ -85,7 +80,7 @@ export function TeamFan({ members }: { members: Member[] }) {
                 {m.photo ? (
                   <img className="tf-card-photo" src={m.photo} alt="" loading="lazy" />
                 ) : (
-                  <span className="tf-card-mono" aria-hidden="true">{initials(m.name)}</span>
+                  <span className="tf-card-mono" aria-hidden="true">{practiceIcon(m.practice)}</span>
                 )}
                 <span className="tf-card-name">{cardName(m.name)}</span>
                 <span className="tf-card-role">{m.role}</span>
@@ -112,7 +107,7 @@ export function TeamFan({ members }: { members: Member[] }) {
                 {m.photo ? (
                   <img className="tf-profile-photo" src={m.photo} alt={cardName(m.name)} loading="lazy" />
                 ) : (
-                  <span className="tf-profile-mono" aria-hidden="true">{initials(m.name)}</span>
+                  <span className="tf-profile-mono" aria-hidden="true">{practiceIcon(m.practice)}</span>
                 )}
                 <span className="tf-chip">{m.practice}</span>
               </div>
