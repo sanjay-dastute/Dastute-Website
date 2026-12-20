@@ -25,9 +25,9 @@ import {
 } from "@/lib/seo";
 
 const marketingPageHead = buildStandardPageHead({
-  title: "Brand & Digital Marketing Services - Dastute Technologies",
+  title: "Digital Marketing Agency London | SEO, PPC & Branding | Dastute",
   description:
-    "Results-driven digital marketing (SEO, PPC, social, email), brand strategy, brand identity systems and product film visualisation from Dastute Technologies.",
+    "Looking for a UK marketing company? Compare London digital marketing services, branding, SEO, Google Ads, social media and monthly plans.",
   ogDescription:
     "Comprehensive brand strategy and full-funnel digital marketing services from our UK and India teams.",
   path: "/marketing",
@@ -114,17 +114,15 @@ function MarketingPage() {
               / Creative Practice
             </span>
             <h1 className="text-5xl md:text-6xl font-bold tracking-tight leading-[1] text-balance max-w-4xl text-white">
-              <SplitWords text="Digital marketing agency UK" />
+              <SplitWords text="Digital marketing agency" />
               <br />
-              <SplitWords className="text-gradient-primary" text="and SEO services London." delay={0.3} />
+              <SplitWords className="text-gradient-primary" text="in London" delay={0.3} />
             </h1>
             <p className="mt-8 max-w-xl text-white text-xl font-semibold">
-              Grow your brand with marketing that performs.
+              Brand strategy, SEO and paid media for UK businesses.
             </p>
             <p className="mt-3 max-w-xl text-slate-300 text-lg">
-              A complete digital marketing partnership on a project basis: strategy, content, ads, SEO and
-              reporting, run by one in-house team. Five creative and marketing disciplines designed to help you
-              stand out, drive search traffic, and capture leads globally.
+              Our marketing team plans your campaigns, creates landing pages and measures which channels generate enquiries. Compare monthly plans or ask us to scope a launch.
             </p>
             <dl className="mt-10 grid max-w-xl grid-cols-3 gap-4 border-t border-white/10 pt-6">
               {HEADLINE_STATS.map((st) => (

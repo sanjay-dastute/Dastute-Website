@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +6,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Managed IT Services London & UK IT Support | Dastute";
+const pageDescription = "Outsource IT support to a Cyber Essentials certified UK provider. Compare helpdesk, device management, monitoring and 24/7 support options for your team.";
+
 export const Route = createFileRoute("/services/managed-it")({
   head: () => ({
     meta: [
-      { title: "Managed IT Services London & UK | Dastute Technologies" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Looking for reliable managed IT services London? Get 24/7 helpdesk, proactive monitoring, vCIO advisory, and guaranteed SLAs at a flat rate.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "Managed IT Services London & UK | Dastute Technologies",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Looking for reliable managed IT services London? Get 24/7 helpdesk, proactive monitoring, vCIO advisory, and guaranteed SLAs at a flat rate.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
@@ -42,12 +45,12 @@ export const Route = createFileRoute("/services/managed-it")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Managed IT Services London & UK | Dastute Technologies",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Looking for reliable managed IT services London? Get 24/7 helpdesk, proactive monitoring, vCIO advisory, and guaranteed SLAs at a flat rate.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -69,7 +72,7 @@ export const Route = createFileRoute("/services/managed-it")({
           buildServiceJsonLd({
             name: "Managed IT Services",
             description:
-              "24/7 helpdesk, proactive monitoring, vCIO advisory and guaranteed SLAs from Dastute Technologies. Predictable flat-rate managed IT for businesses across India, Singapore and the UK.",
+              pageDescription,
             path: "/services/managed-it",
           }),
         ),
@@ -102,11 +105,12 @@ function Page() {
             / Managed IT
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Proactive Managed IT Services London & UK. We Keep Your Business Running 24/7.
+            Managed IT services for London and UK businesses
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Stop worrying about IT issues. Our expert team provides 24/7 helpdesk support, proactive monitoring, and strategic vCIO advice. You get a fully staffed IT department for a predictable flat-rate cost.
+            Dastute is a Cyber Essentials certified managed IT service provider. We handle day-to-day support, device updates and monitoring for UK businesses. Choose the support hours and escalation process your team needs, including 24/7 options.
           </p>
+          <Link className="related-guide" to="/pricing">Compare managed IT support costs ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -124,30 +128,6 @@ function Page() {
         </div>
       </section>
 
-      {/* Metrics Row */}
-      <section className="border-b border-border bg-background">
-        <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4">
-          {[
-            { value: "3 min", label: "Response Time" },
-            { value: "98%", label: "Client Satisfaction" },
-            { value: "24/7/365", label: "Availability" },
-            { value: "99.97%", label: "SLA Uptime" },
-          ].map((stat, i) => (
-            <div
-              key={i}
-              className="p-6 md:p-8 border-r border-border last:border-r-0 flex flex-col justify-center"
-            >
-              <div className="text-xl md:text-2xl font-bold text-slate-900">
-                {stat.value}
-              </div>
-              <div className="mt-1 text-sm text-muted-foreground font-mono uppercase tracking-wider">
-                {stat.label}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
       {/* Intro & Capabilities Grid */}
       <section className="section-gradient border-b border-border">
         <div className="max-w-7xl mx-auto p-6 py-16 md:py-24">
@@ -156,15 +136,15 @@ function Page() {
               Your Complete IT Department - Without the Overhead
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Managing IT in-house is costly and complex. Our managed IT services London team provides certified experts for a flat monthly fee. We monitor, fix, and optimize your systems 24/7. This stops issues before they affect your staff.
+              Choose which systems we manage and which stay with your team. Your proposal sets out service hours, responsibilities and charges.
             </p>
           </div>
 
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {[
               {
-                title: "24/7 Helpdesk Support",
-                desc: "Multi-channel support (phone, email, chat) with 3-minute average response time and dedicated account engineers.",
+                title: "Helpdesk Support",
+                desc: "Multi-channel support (phone, email, chat) with agreed response targets.",
                 color: "accent-top-blue"
               },
               {
@@ -225,9 +205,9 @@ function Page() {
             {/* Helpdesk */}
             <div className="glass-card-strong p-8 rounded-3xl accent-top-blue">
               <span className="text-xs font-bold uppercase tracking-widest text-blue-600 mb-2 block">Core</span>
-              <h3 className="text-2xl font-bold text-slate-900 mb-4">24/7 Helpdesk & User Support</h3>
+              <h3 className="text-2xl font-bold text-slate-900 mb-4">Helpdesk & User Support</h3>
               <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-                Get 24/7 helpdesk support via phone, email, or chat. We answer in 3 minutes on average. You get dedicated engineers who know your setup. We do not use scripted call centres.
+                Report issues by phone, email or chat. Your service agreement sets response targets by priority and identifies who handles urgent requests.
               </p>
               <ul className="space-y-2 text-sm text-slate-700">
                 <li className="flex items-center gap-2"><Icon name="fa-check" className="text-blue-500" /> Avg 3-min response time</li>
@@ -240,12 +220,12 @@ function Page() {
             <div className="glass-card-strong p-8 rounded-3xl accent-top-emerald">
               <h3 className="text-2xl font-bold text-slate-900 mb-4">Proactive Infrastructure Monitoring</h3>
               <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-                We monitor your servers, networks, and cloud 24/7. Our tools detect and fix 70% of issues before you even notice them. Say goodbye to IT downtime.
+                We track server, network and cloud alerts, investigate failures and recommend fixes.
               </p>
               <ul className="space-y-2 text-sm text-slate-700">
-                <li className="flex items-center gap-2"><Icon name="fa-check" className="text-emerald-500" /> 24/7 real-time monitoring</li>
+                <li className="flex items-center gap-2"><Icon name="fa-check" className="text-emerald-500" /> Monitoring during agreed hours</li>
                 <li className="flex items-center gap-2"><Icon name="fa-check" className="text-emerald-500" /> Automated pre-emptive remediation</li>
-                <li className="flex items-center gap-2"><Icon name="fa-check" className="text-emerald-500" /> SLA-backed uptime guarantees</li>
+                <li className="flex items-center gap-2"><Icon name="fa-check" className="text-emerald-500" /> Availability reporting against agreed targets</li>
               </ul>
             </div>
 
@@ -347,15 +327,15 @@ function Page() {
               Why Growing Businesses Choose Dastute Managed IT
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Hundreds of businesses have made the switch. Here is exactly what they get that they couldn't find elsewhere.
+              Compare how each provider handles urgent requests, routine maintenance and reporting.
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
-              { title: "3-Minute Average Response", desc: "Industry average response time is 4+ hours. Ours is 3 minutes. We measure it on every ticket, report it every month, and are contractually committed to it." },
-              { title: "40% Average Cost Saving", desc: "Our fully-staffed managed service typically delivers the same capability as an in-house team for 40-60% less, with broader expertise included." },
-              { title: "Zero Reactive Surprises", desc: "Our proactive monitoring resolves 70% of issues automatically before any user is affected. The remaining 30% are triaged and escalated before they become outages." },
+              { title: "Response priorities", desc: "Agree which incidents need immediate escalation and how often your team receives updates." },
+              { title: "Clear scope", desc: "Compare support, licences and project work separately against your current costs." },
+              { title: "Preventive maintenance", desc: "Review recurring alerts and schedule updates around your business hours." },
               { title: "Dedicated Account Team", desc: "You don't get a generic helpdesk number. You get a named account engineer who knows your systems, your team, your quirks, and your priorities." },
               { title: "Security Built In", desc: "Every managed IT engagement includes enterprise endpoint protection (EDR), patch management, Microsoft 365 hardening, and vulnerability reporting." },
               { title: "Contractually Bound SLAs", desc: "We don't just promise uptime and response times - we put them in the contract and report against them monthly. If we miss an SLA, we are accountable." },
@@ -380,17 +360,21 @@ function Page() {
               Enterprise-grade tooling for monitoring, security, and management.
             </p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "Microsoft 365", "Azure AD", "ConnectWise", "Datto", "CrowdStrike", 
-              "Sentinel One", "Meraki", "Cisco", "Veeam", "AWS", 
-              "ServiceNow", "Datadog", "PagerDuty"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="managed-it" items={[
+            ["Microsoft 365", "Workplace collaboration", "microsoft-icon"],
+            ["Azure AD", "Identity management", "azure-icon"],
+            ["ConnectWise", "IT service management", ""],
+            ["Datto", "Backup and recovery", "datto"],
+            ["CrowdStrike", "Endpoint protection", ""],
+            ["Sentinel One", "Endpoint protection", ""],
+            ["Meraki", "Cloud networking", ""],
+            ["Cisco", "Network infrastructure", "cisco"],
+            ["Veeam", "Data recovery", "veeam"],
+            ["AWS", "Cloud infrastructure", "aws"],
+            ["ServiceNow", "Service workflows", ""],
+            ["Datadog", "Application monitoring", "datadog-icon"],
+            ["PagerDuty", "Incident alerts", "pagerduty-icon"],
+          ]} />
         </div>
       </section>
 
@@ -414,7 +398,7 @@ function Page() {
               { num: "01", title: "Environment Audit", desc: "Comprehensive discovery of all IT assets, systems, users, and existing contracts." },
               { num: "02", title: "Tooling Deployment", desc: "Install monitoring agents, endpoint protection, backup clients, and management tooling." },
               { num: "03", title: "Handover & Integration", desc: "Team introductions, escalation paths configured, documentation created, and SLAs agreed." },
-              { num: "04", title: "Active Management", desc: "24/7 monitoring live, helpdesk active, monthly reporting commenced, and vCIO engaged." },
+              { num: "04", title: "Active Management", desc: "Agreed monitoring live, helpdesk active, monthly reporting commenced, and vCIO engaged." },
             ].map((step, i) => (
               <div key={i} className="glass-card-dark rounded-3xl p-6 relative overflow-hidden">
                 <span className="absolute top-4 right-4 text-4xl font-black text-white/5">{step.num}</span>

@@ -10,7 +10,7 @@ export const Route = createFileRoute("/industries/healthcare")({
       {
         name: "description",
         content:
-          "Specialist managed IT support for healthcare in the UK. We secure clinical systems, manage DSPT/NHS compliance, and support EPR/EHR integrations.",
+          "Specialist managed IT support for healthcare in the UK. We secure clinical systems, support NHS DSPT preparation, and support EPR/EHR integrations.",
       },
       { name: "author", content: "Dastute Technologies Limited" },
       { name: "robots", content: "index, follow" },
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/industries/healthcare")({
       {
         property: "og:description",
         content:
-          "Specialist managed IT support for healthcare in the UK. We secure clinical systems, manage DSPT/NHS compliance, and support EPR/EHR integrations.",
+          "Specialist managed IT support for healthcare in the UK. We secure clinical systems, support NHS DSPT preparation, and support EPR/EHR integrations.",
       },
       { property: "og:type", content: "website" },
       {
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/industries/healthcare")({
       {
         name: "twitter:description",
         content:
-          "Specialist managed IT support for healthcare in the UK. We secure clinical systems, manage DSPT/NHS compliance, and support EPR/EHR integrations.",
+          "Specialist managed IT support for healthcare in the UK. We secure clinical systems, support NHS DSPT preparation, and support EPR/EHR integrations.",
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -62,7 +62,7 @@ export const Route = createFileRoute("/industries/healthcare")({
         children: JSON.stringify(
           buildServiceJsonLd({
             name: "Healthcare IT Solutions",
-            description: "Specialist managed IT support for healthcare in the UK. We secure clinical systems, manage DSPT/NHS compliance, and support EPR/EHR integrations.",
+            description: "Specialist managed IT support for healthcare in the UK. We secure clinical systems, support NHS DSPT preparation, and support EPR/EHR integrations.",
             path: "/industries/healthcare",
           }),
         ),
@@ -82,8 +82,8 @@ export const Route = createFileRoute("/industries/healthcare")({
         children: JSON.stringify(
           buildFaqJsonLd("/industries/healthcare", [
             {
-              question: "Do you help clinics achieve NHS DSPT compliance?",
-              answer: "Yes, we comprehensively guide healthcare providers through the NHS Data Security and Protection Toolkit (DSPT) assessment. Our team audits your infrastructure, implements required technical controls, and generates the mandatory documentation to ensure seamless compliance and secure access to NHS data networks.",
+              question: "Can you help clinics prepare for NHS DSPT?",
+              answer: "We help clinics prepare for the NHS Data Security and Protection Toolkit by reviewing access, device management and recovery procedures and identifying gaps in evidence.",
             },
             {
               question: "Can you support our existing clinical software systems?",
@@ -114,7 +114,7 @@ function Page() {
             Secure, Compliant IT Support for UK Healthcare
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed md:mr-auto md:ml-0 mx-auto">
-            From NHS DSPT compliance and patient data security to seamless EPR integrations. We provide specialist managed IT services that allow clinicians to focus entirely on patient care.
+            From NHS DSPT preparation and patient data security to seamless EPR integrations. We provide specialist managed IT services that allow clinicians to focus entirely on patient care.
           </p>
           <div className="mt-10 flex flex-wrap gap-3 justify-center md:justify-start">
             <Link
@@ -139,7 +139,7 @@ function Page() {
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8 divide-x divide-border text-center md:text-left">
             <div className="md:pl-6">
               <p className="text-3xl font-bold text-slate-900 tracking-tight">NHS DSPT</p>
-              <p className="text-xs uppercase tracking-widest text-muted-foreground mt-1">Ready Frameworks</p>
+              <p className="text-xs uppercase tracking-widest text-muted-foreground mt-1">Readiness support</p>
             </div>
             <div className="md:pl-6">
               <p className="text-3xl font-bold text-slate-900 tracking-tight">HL7 / FHIR</p>
@@ -172,8 +172,8 @@ function Page() {
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             {[
               {
-                title: "NHS Compliance (DSPT)",
-                desc: "We manage your Data Security and Protection Toolkit submission, ensuring your practice meets NHS digital standards and maintains secure access to central health networks.",
+                title: "NHS DSPT preparation",
+                desc: "We review controls and help your team prepare evidence for its NHS DSPT submission.",
                 color: "accent-top-blue",
               },
               {
@@ -275,9 +275,9 @@ function Page() {
           
           <div className="space-y-6">
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-border">
-              <h3 className="text-lg font-bold text-slate-900 mb-2">Do you help clinics achieve NHS DSPT compliance?</h3>
+              <h3 className="text-lg font-bold text-slate-900 mb-2">Can you help clinics prepare for NHS DSPT?</h3>
               <p className="text-slate-600 leading-relaxed text-sm">
-                Yes, we comprehensively guide healthcare providers through the NHS Data Security and Protection Toolkit (DSPT) assessment. Our team audits your infrastructure, implements required technical controls, and generates the mandatory documentation to ensure seamless compliance and secure access to NHS data networks.
+                We help clinics prepare for the NHS Data Security and Protection Toolkit by reviewing access, device management and recovery procedures and identifying gaps in evidence.
               </p>
             </div>
             

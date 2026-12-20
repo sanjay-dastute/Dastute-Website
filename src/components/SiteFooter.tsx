@@ -1,3 +1,4 @@
+import {TrustLink} from "./Credentials";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
 
@@ -6,9 +7,10 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     title: "Services",
     links: [
       ["/technology", "Technology"],
-      ["/products", "Products"],
+      ["/products", "ERP and business software"],
+      ["/services/erp", "ERP implementation"],
       ["/pricing", "Pricing"],
-      ["/marketing", "Marketing"],
+      ["/marketing", "Digital marketing agency"],
       ["/capabilities", "Capabilities"],
     ],
   },
@@ -16,6 +18,7 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
     title: "Company",
     links: [
       ["/about", "About"],
+      ["/trust-centre", "Trust Centre"],
       ["/team", "Team"],
       ["/careers", "Careers"],
       ["/case-studies", "Project examples"],
@@ -65,6 +68,7 @@ export function SiteFooter() {
           </div>
         </div>
 
+        <TrustLink />
         {/* Brand and links */}
         <div className="ft-main">
           <div className="ft-brand">

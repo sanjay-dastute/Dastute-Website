@@ -144,7 +144,7 @@ const IN_HOUSE = [
   ["Skills Silos:", "Hard to hire a single person who is an expert in networking, cloud, and cybersecurity."],
 ];
 const MANAGED = [
-  ["Fractional Cost:", "Typically 40-60% cheaper than maintaining an equivalent internal headcount."],
+  ["Cost comparison:", "Compare the agreed service scope with staffing, tools and cover for leave."],
   ["Enterprise Tooling Included:", "EDR, monitoring agents, and backup platforms are baked into our per-user fee."],
   ["24/7/365 Coverage:", "True round-the-clock monitoring and helpdesk without paying night-shift premiums."],
   ["Deep Expertise:", "Access to a diverse pool of certified network engineers, security analysts, and cloud architects."],
@@ -181,18 +181,6 @@ export function VersusBlock() {
       </div>
       <span aria-hidden="true" className="versus-medal">VS</span>
 
-      <div data-reveal className="cost-bars">
-        <p className="text-xs font-semibold uppercase tracking-[0.3em] text-slate-500">Typical cost of equivalent cover</p>
-        <div className="cost-bar">
-          <span className="cost-bar-label">In-house team</span>
-          <span className="cost-bar-track"><span className="cost-bar-fill cost-bar-house" /></span>
-        </div>
-        <div className="cost-bar">
-          <span className="cost-bar-label">Dastute Managed IT</span>
-          <span className="cost-bar-track"><span className="cost-bar-fill cost-bar-managed" /></span>
-          <span className="cost-bar-note">40-60% lower</span>
-        </div>
-      </div>
     </div>
   );
 }

@@ -33,7 +33,7 @@ export const Route = createFileRoute("/pricing")({
       path: "/pricing",
       title: "Managed IT Pricing & UK Support Cost Guide | Dastute",
       description:
-        "Compare per-user and per-device IT support costs, work through a sample monthly budget and request a tailored UK quote. View digital marketing plans.",
+        "Compare per-user and per-device IT support costs, check project scope and request a tailored UK quote. View digital marketing plans.",
     }),
     scripts: [
       {
@@ -67,34 +67,20 @@ function Page() {
         </section>
         <section id="pricing-models" className="ds-wrap ds-block ds-split">
           <div>
-            <p className="ds-kicker">Budget example</p>
-            <h2>25 people. 40 devices.</h2>
+            <p className="ds-kicker">Choosing a pricing model</p>
+            <h2>What should your quote cover?</h2>
             <p className="text-lg text-slate-600">
-              These figures illustrate the calculation only. They are
-              hypothetical rates before VAT, licences and setup costs. Ask us
-              for a quote for your business.
+              Start with the people who need support, the equipment they use and the hours they work. Ask for setup, licences, ongoing support and VAT to be shown separately.
             </p>
           </div>
           <div className="space-y-8 text-lg">
             <div>
               <h3>Per user</h3>
-              <p>
-                25 people × £40 = <strong>£1,000 a month</strong>
-              </p>
-              <p className="text-slate-600 mt-2">
-                Useful when colleagues use several devices. Check how many
-                devices each user can register.
-              </p>
+              <p>For colleagues who use a laptop and a phone, check how many devices each person can register and which apps are covered.</p>
             </div>
             <div>
               <h3>Per device</h3>
-              <p>
-                40 devices × £30 = <strong>£1,200 a month</strong>
-              </p>
-              <p className="text-slate-600 mt-2">
-                Consider this for shared workstations. With just 15 shared
-                devices, the same example rate would come to £450 a month.
-              </p>
+              <p>For shared workstations, list each terminal and the shifts it supports. Check whether individual account issues are covered too.</p>
             </div>
             <div>
               <h3>Fixed project</h3>
@@ -109,7 +95,7 @@ function Page() {
       <div id="faq">
         <FaqSection items={questions} title="Comparing IT quotes" />
       </div>
-      {/* Digital marketing plans (£ / ₹ by visitor region) */}
+      {/* Digital marketing plans */}
       <section className="section-gradient border-y border-border px-6 py-20 md:py-24">
         <div className="max-w-7xl mx-auto">
           <PlansTable heading="Digital marketing plans" />

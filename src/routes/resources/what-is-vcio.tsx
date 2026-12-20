@@ -154,7 +154,7 @@ function Page() {
 
             <h3 className="text-xl font-bold text-slate-800 mt-8 mb-3">3. Risk Management & Compliance</h3>
             <p>
-              Cybersecurity is no longer just an IT problem; it is a board-level risk. A vCIO ensures your organization complies with GDPR, passes Cyber Essentials Plus, and maintains the stringent cybersecurity controls required by your cyber liability insurance policies.
+              Cybersecurity is no longer just an IT problem; it is a board-level risk. A vCIO can help coordinate privacy reviews, prepare for Cyber Essentials and track security actions agreed with your insurer.
             </p>
 
             <h3 className="text-xl font-bold text-slate-800 mt-8 mb-3">4. Disaster Recovery Planning</h3>

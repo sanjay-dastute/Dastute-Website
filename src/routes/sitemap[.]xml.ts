@@ -10,6 +10,7 @@ export const Route = createFileRoute("/sitemap.xml")({
         const entries = [
           { path: "/", priority: "1.0" },
 
+          { path: "/trust-centre", priority: "0.8" },
           { path: "/technology", priority: "0.9" },
           { path: "/marketing", priority: "0.9" },
           { path: "/process", priority: "0.8" },
@@ -24,7 +25,8 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/services/erp", priority: "0.7" },
           { path: "/services/network", priority: "0.7" },
           { path: "/services/custom-software", priority: "0.7" },
-          { path: "/services/marketing", priority: "0.7" },
+          { path: "/blog/erp-demo-checklist", priority: "0.7" },
+          { path: "/blog/marketing-agency-brief", priority: "0.7" },
           { path: "/services/it-staffing", priority: "0.8" },
           { path: "/pricing", priority: "0.8" },
           { path: "/industries/healthcare", priority: "0.8" },

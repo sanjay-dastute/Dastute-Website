@@ -1,3 +1,4 @@
+import { TrustLink } from "@/components/Credentials";
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import {
@@ -150,6 +151,7 @@ function ContactPage() {
                 </span>
               </span>
             </div>
+          <TrustLink />
           </aside>
           <ContactForm />
         </div>

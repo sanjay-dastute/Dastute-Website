@@ -6,22 +6,18 @@
 
 import type { Localised } from "@/lib/region";
 
-/** Starting project fee, used in the hero, "Ideal for" bar and fee card. */
-export const FROM_PRICE: Localised = { in: "₹25,000", intl: "£250" };
-
-export const HEADLINE_STATS: { value: Localised; label: string }[] = [
-  { value: FROM_PRICE, label: "projects start from" },
-  { value: "15+", label: "services under one roof" },
-  { value: "1000+", label: "leads delivered for clients" },
+export const HEADLINE_STATS = [
+  {value:"SEO",label:"Organic search"},
+  {value:"PPC",label:"Paid campaigns"},
+  {value:"Brand",label:"Design and content"},
 ];
-
 export const PROOF = [
-  { value: "1.1M+", label: "Views generated", note: "Meta ads + organic reels", hue: "#ef4444" },
-  { value: "1000+", label: "Leads & enquiries", note: "Meta + Google Ads", hue: "#3b82f6" },
-  { value: "₹50", label: "Best cost per lead", note: "Education client · Meta lead ads", hue: "#14b8a6" },
-  { value: "10.0%", label: "Google Ads CTR", note: "Hospitality client · ₹2.95 per click", hue: "#6366f1" },
-  { value: "56×", label: "Follower growth", note: "Retail client: 50 → 2,849", hue: "#ec4899" },
-  { value: "< ₹10", label: "Per WhatsApp chat", note: "Retail client campaigns", hue: "#f59e0b" },
+  {value:"01",label:"Reach",note:"Unique viewers by channel",hue:"#ef4444"},
+  {value:"02",label:"Search",note:"Clicks by search term",hue:"#3b82f6"},
+  {value:"03",label:"Enquiries",note:"Calls and form submissions",hue:"#14b8a6"},
+  {value:"04",label:"Lead quality",note:"Enquiries accepted by sales",hue:"#6366f1"},
+  {value:"05",label:"Acquisition cost",note:"Spend per new customer",hue:"#ec4899"},
+  {value:"06",label:"Sales",note:"Revenue attributed to campaigns",hue:"#f59e0b"},
 ];
 
 export const INDUSTRIES = [
@@ -208,9 +204,9 @@ export const PROMISES = [
 ];
 
 export const PLANS = [
-  { name: "Starter", price: { in: "₹25,000", intl: "£250" }, unit: "per project / month · starting price" },
-  { name: "Growth", price: { in: "₹40,000", intl: "£400" }, unit: "per project / month · starting price", popular: true },
-  { name: "Premium", price: "Custom" as Localised, unit: "quoted on scope" },
+  { name: "Starter", price: "Essentials", unit: "Quoted to scope" },
+  { name: "Growth", price: "Campaigns", unit: "Quoted to scope" },
+  { name: "Premium", price: "Bespoke", unit: "Quoted to scope" },
 ];
 
 /** Plan comparison rows: [feature, starter, growth, premium]. true = included, false = not included. */
@@ -232,13 +228,6 @@ export const PLAN_ROWS: [string, string | boolean, string | boolean, string | bo
 export const PLAN_NOTE =
   "Fees cover our services only. Paid promotion (ad spend) on Meta, Google and other platforms is paid by the client directly and is not included. Taxes as applicable. Final price depends on the scope agreed for your project.";
 
-export const AD_BUDGET = [
-  { goal: "Brand awareness", detail: "& reach", budget: { in: "₹5,000 - ₹10,000", intl: "£50 - £100" } },
-  { goal: "Lead generation", detail: "(forms, WhatsApp)", budget: { in: "₹10,000 - ₹25,000", intl: "£100 - £250" } },
-  { goal: "Google Search", detail: "(calls, bookings)", budget: { in: "₹10,000 - ₹30,000", intl: "£100 - £300" } },
-  { goal: "Full-funnel", detail: "(Meta + Google)", budget: { in: "₹25,000+", intl: "£250+" } },
-];
-
 export const AD_HOW_IT_WORKS: Localised[] = [
   "Ad accounts are created or kept in your business name",
   "You add your own card or prepaid balance to Meta / Google",
@@ -247,10 +236,7 @@ export const AD_HOW_IT_WORKS: Localised[] = [
   "You approve the monthly ad budget before campaigns go live",
 ];
 
-export const AD_REFERENCE: Localised = {
-  in: "₹10,896 of Meta ad spend brought one of our education clients 217 leads (₹50 each). Results vary by industry, offer and location.",
-  intl: "₹10,896 (about £100) of Meta ad spend brought one of our education clients in India 217 leads (₹50, under £0.50, each). Results vary by industry, offer and location.",
-};
+
 
 export const SCOPE_CLARITY = {
   included: [
@@ -284,7 +270,7 @@ export const SCOPE_CLARITY = {
 
 export const TERMS = [
   { title: "Engagement", text: "Project basis, with a minimum commitment of 3 months so campaigns have time to learn and improve." },
-  { title: "Payment", text: "50% advance to start the project; balance before the start of the next cycle. Taxes as applicable." },
+  { title: "Payment", text: "Your proposal sets out payment milestones, billing dates and applicable taxes." },
   { title: "Ad spend", text: "Paid by the client directly to the advertising platforms. Not part of our fee." },
   { title: "Revisions", text: "Up to 2 rounds of revisions per creative. Further changes are treated as new work." },
   { title: "Ownership", text: "Final creatives and ad accounts belong to the client once payments are cleared." },

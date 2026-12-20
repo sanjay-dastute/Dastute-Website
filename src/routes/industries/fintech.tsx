@@ -10,7 +10,7 @@ export const Route = createFileRoute("/industries/fintech")({
       {
         name: "description",
         content:
-          "High-availability IT services for Fintech in the UK. We deliver secure, FCA/PCI-DSS compliant infrastructure and API-first financial software development.",
+          "High-availability IT services for Fintech in the UK. We build financial software and help clients prepare for FCA reviews and PCI DSS assessments.",
       },
       { name: "author", content: "Dastute Technologies Limited" },
       { name: "robots", content: "index, follow" },
@@ -24,7 +24,7 @@ export const Route = createFileRoute("/industries/fintech")({
       {
         property: "og:description",
         content:
-          "High-availability IT services for Fintech in the UK. We deliver secure, FCA/PCI-DSS compliant infrastructure and API-first financial software development.",
+          "High-availability IT services for Fintech in the UK. We build financial software and help clients prepare for FCA reviews and PCI DSS assessments.",
       },
       { property: "og:type", content: "website" },
       {
@@ -45,7 +45,7 @@ export const Route = createFileRoute("/industries/fintech")({
       {
         name: "twitter:description",
         content:
-          "High-availability IT services for Fintech in the UK. We deliver secure, FCA/PCI-DSS compliant infrastructure and API-first financial software development.",
+          "High-availability IT services for Fintech in the UK. We build financial software and help clients prepare for FCA reviews and PCI DSS assessments.",
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -62,7 +62,7 @@ export const Route = createFileRoute("/industries/fintech")({
         children: JSON.stringify(
           buildServiceJsonLd({
             name: "Fintech IT Solutions & Software Development",
-            description: "High-availability IT services for Fintech in the UK. We deliver secure, FCA/PCI-DSS compliant infrastructure and API-first financial software development.",
+            description: "High-availability IT services for Fintech in the UK. We build financial software and help clients prepare for FCA reviews and PCI DSS assessments.",
             path: "/industries/fintech",
           }),
         ),
@@ -82,12 +82,12 @@ export const Route = createFileRoute("/industries/fintech")({
         children: JSON.stringify(
           buildFaqJsonLd("/industries/fintech", [
             {
-              question: "Do you build FCA compliant infrastructure?",
-              answer: "Yes, we design and manage cloud infrastructure that strictly adheres to Financial Conduct Authority (FCA) operational resilience guidelines. This includes deploying multi-region disaster recovery, immutable audit logs, and highly restrictive access controls to satisfy regulatory audits and ensure continuous financial operations.",
+              question: "How do you support FCA readiness?",
+              answer: "We help financial services teams document dependencies, test recovery and prepare evidence for FCA operational resilience reviews. We address DORA where the client includes it in project scope.",
             },
             {
-              question: "Are your fintech software solutions PCI-DSS compliant?",
-              answer: "Absolutely. Our custom fintech software development lifecycle strictly follows PCI-DSS requirements. We integrate secure payment gateways using tokenization, ensure data is fully encrypted both at rest and in transit, and regularly conduct vulnerability scans and penetration testing prior to deployment.",
+              question: "How do you help clients prepare for PCI DSS?",
+              answer: "We help clients map payment data flows and prepare technical evidence for their PCI DSS assessment. The scope determines which systems and controls are reviewed.",
             },
             {
               question: "How do you ensure zero downtime for financial applications?",
@@ -114,7 +114,7 @@ function Page() {
             High-Performance IT Services for UK Fintech
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed md:mr-auto md:ml-0 mx-auto">
-            Secure, highly available infrastructure and API-first software engineering. We help financial technology companies scale rapidly while maintaining strict FCA and PCI-DSS compliance.
+            We develop APIs and infrastructure for financial services teams, including technical preparation for FCA and PCI DSS reviews where required.
           </p>
           <div className="mt-10 flex flex-wrap gap-3 justify-center md:justify-start">
             <Link
@@ -151,7 +151,7 @@ function Page() {
             </div>
             <div className="md:pl-6">
               <p className="text-3xl font-bold text-slate-900 tracking-tight">FCA</p>
-              <p className="text-xs uppercase tracking-widest text-muted-foreground mt-1">Resilience Aligned</p>
+              <p className="text-xs uppercase tracking-widest text-muted-foreground mt-1">Readiness support</p>
             </div>
           </div>
         </div>
@@ -178,7 +178,7 @@ function Page() {
               },
               {
                 title: "Regulatory Compliance IT",
-                desc: "Continuous compliance monitoring for FCA, PSD2, and PCI-DSS. We automate compliance checks so your engineering teams can move fast without breaking rules.",
+                desc: "We help clients prepare control evidence for FCA and PCI DSS reviews within the agreed scope.",
                 color: "accent-top-emerald",
               },
               {
@@ -193,7 +193,7 @@ function Page() {
               },
               {
                 title: "SOC 2 & ISO 27001 Readiness",
-                desc: "End-to-end security hardening. We implement the technical controls, access management, and logging required to pass stringent SOC 2 Type II audits.",
+                desc: "We map access and logging controls to ISO 27001 themes. Where requested, SOC 2 criteria inform client readiness work.",
                 color: "accent-top-amber",
               },
               {
@@ -275,16 +275,16 @@ function Page() {
           
           <div className="space-y-6">
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-border">
-              <h3 className="text-lg font-bold text-slate-900 mb-2">Do you build FCA compliant infrastructure?</h3>
+              <h3 className="text-lg font-bold text-slate-900 mb-2">How do you support FCA readiness?</h3>
               <p className="text-slate-600 leading-relaxed text-sm">
-                Yes, we design and manage cloud infrastructure that strictly adheres to Financial Conduct Authority (FCA) operational resilience guidelines. This includes deploying multi-region disaster recovery, immutable audit logs, and highly restrictive access controls to satisfy regulatory audits and ensure continuous financial operations.
+                We help financial services teams document dependencies, test recovery and prepare evidence for FCA operational resilience reviews. We address DORA where the client includes it in project scope.
               </p>
             </div>
             
             <div className="bg-white p-6 rounded-2xl shadow-sm border border-border">
-              <h3 className="text-lg font-bold text-slate-900 mb-2">Are your fintech software solutions PCI-DSS compliant?</h3>
+              <h3 className="text-lg font-bold text-slate-900 mb-2">How do you help clients prepare for PCI DSS?</h3>
               <p className="text-slate-600 leading-relaxed text-sm">
-                Absolutely. Our custom fintech software development lifecycle strictly follows PCI-DSS requirements. We integrate secure payment gateways using tokenization, ensure data is fully encrypted both at rest and in transit, and regularly conduct vulnerability scans and penetration testing prior to deployment.
+                We help clients map payment data flows and prepare technical evidence for their PCI DSS assessment. The scope determines which systems and controls are reviewed.
               </p>
             </div>
 

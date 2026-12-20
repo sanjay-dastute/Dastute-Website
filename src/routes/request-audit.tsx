@@ -1,3 +1,4 @@
+import { TrustLink } from "@/components/Credentials";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { useState } from "react";
@@ -239,8 +240,8 @@ function RequestAuditPage() {
                 </p>
                 <p className="text-sm text-muted-foreground">
                   {auditType === "smart-contract"
-                    ? "From £8,000 for protocols under 1,000 LoC. Custom scoping for larger codebases."
-                    : "From £12,000 for single-product companies. Multi-brand architectures quoted separately."}
+                    ? "We quote after reviewing the codebase, dependencies and review scope."
+                    : "We quote based on the brands, products and customer journeys in scope."}
                 </p>
               </div>
             </div>
@@ -392,7 +393,8 @@ function RequestAuditPage() {
                 </div>
               )}
             </div>
-          </form>
+          <TrustLink />
+              </form>
         </section>
       )}
 

@@ -31,7 +31,7 @@ const FAQ_ITEMS = [
   },
   {
     question: "How do I choose a managed IT service provider in the UK?",
-    answer: "Choose a managed IT service provider by evaluating their average response times, industry-specific expertise, and cybersecurity certifications like Cyber Essentials Plus. You should also request transparent pricing models, ask for existing client references, and ensure their Service Level Agreement (SLA) guarantees rapid issue resolution.",
+    answer: "Choose a managed IT service provider by evaluating their average response times, industry-specific expertise, and the level and scope of their cybersecurity certifications. You should also request transparent pricing models, ask for existing client references, and ensure their Service Level Agreement (SLA) guarantees rapid issue resolution.",
   },
   {
     question: "What is co-managed IT support?",

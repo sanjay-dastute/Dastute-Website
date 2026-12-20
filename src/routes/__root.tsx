@@ -1,3 +1,4 @@
+import {organisationCredentials} from "@/lib/credentials";
 import { useEffect } from "react";
 import {
   Outlet,
@@ -170,6 +171,7 @@ export const Route = createRootRoute(
             "@type": "Organization",
             name: "Dastute Technologies",
             legalName: "Dastute Technologies Limited",
+            ...organisationCredentials,
             url: "https://dastute.co.uk",
             logo: "https://dastute.co.uk/logo.png",
             email: "contact@dastute.co.uk",

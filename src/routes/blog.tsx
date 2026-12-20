@@ -150,7 +150,7 @@ function BlogPage() {
         </div>
       </section>
 
-      {/* Trysoro Blog Embed Section */}
+      <section className="ds-wrap pb-20"><h2 className="mb-8 text-3xl font-semibold">Buying guides</h2><div className="grid gap-6 md:grid-cols-2"><Link className="block rounded-2xl border border-slate-700 p-7 hover:border-blue-400" to="/blog/erp-demo-checklist"><div><h3 className="text-xl font-semibold">How to test ERP software with one customer order ↗</h3><p className="mt-3 text-slate-300">Compare ERP systems by following a single order through stock allocation, delivery, invoicing and returns.</p></div></Link><Link className="block rounded-2xl border border-slate-700 p-7 hover:border-blue-400" to="/blog/marketing-agency-brief"><div><h3 className="text-xl font-semibold">What to include in a digital marketing agency brief ↗</h3><p className="mt-3 text-slate-300">Compare proposals for SEO and paid search with a brief that defines qualified enquiries, campaign costs and reporting.</p></div></Link></div></section>
       <section className="section-gradient border-y border-slate-200">
         <div className="max-w-7xl mx-auto px-6 py-20 md:py-28">
           <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-6 mb-10">

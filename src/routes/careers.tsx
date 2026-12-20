@@ -12,7 +12,7 @@ export const Route = createFileRoute("/careers")({
     ...buildStandardPageHead({
       path: "/careers",
       title: "Technology Careers and Open Roles | Dastute",
-      description: "Careers at Dastute Technologies, a growing global IT consultancy. Competitive benefits, performance bonuses, and paid training and certifications.",
+      description: "Careers at Dastute Technologies, a growing global IT consultancy. Explore open roles, office locations and application details.",
     }),
     scripts: [
       {
@@ -70,30 +70,12 @@ const VALUES = [
 ];
 
 const PERKS = [
-  {
-    title: "Paid Vacation",
-    desc: "Four weeks paid vacation, plus an additional week at years 5 and 10.",
-  },
-  {
-    title: "Company Holidays",
-    desc: "Two weeks of company-wide holidays per year, plus your birthday off.",
-  },
-  {
-    title: "Comprehensive Insurance",
-    desc: "Competitive health, vision, dental, disability and life insurance plans.",
-  },
-  {
-    title: "401k & Matching",
-    desc: "Retirement plan with competitive company matching from day one.",
-  },
-  {
-    title: "Training & Education",
-    desc: "Full certification reimbursement, internships and leadership development tracks.",
-  },
-  {
-    title: "Performance Bonuses",
-    desc: "Company-wide performance-based bonuses and a sales referral program (up to a free company Tesla).",
-  },
+  { title: "Salary", desc: "Ask for the salary range and currency for your preferred role and location before applying." },
+  { title: "Annual leave", desc: "Check the leave allowance and public holiday calendar for your office." },
+  { title: "Working pattern", desc: "Ask about core hours, time zones and any on-call responsibilities." },
+  { title: "Work location", desc: "Check which offices are hiring and whether the role permits remote work." },
+  { title: "Training", desc: "Discuss the skills you want to develop and any training support available for the role." },
+  { title: "Benefits", desc: "Ask which pension, insurance and other benefits apply to your contract." },
 ];
 
 function CareersPage() {
@@ -145,9 +127,9 @@ function CareersPage() {
       <section className="section-gradient border-b border-border">
         <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 md:divide-x divide-border">
           {[
-            { k: "Growth", v: <>Rapid Global Scale</> },
-            { k: "Vacation", v: <><CountUp to={4} />+ Weeks Paid</> },
-            { k: "Learning", v: <>Full Cert Reimbursement</> },
+            { k: "Salary", v: <>Ask for the range</> },
+            { k: "Location", v: <>Listed by role</> },
+            { k: "Working pattern", v: <>Check with the team</> },
             { k: "Open Roles", v: <CountUp to={OPEN_ROLES.length} /> },
           ].map((s) => (
             <div key={s.k} className="p-6 md:p-12 border-b md:border-b-0 border-border">
@@ -172,7 +154,7 @@ function CareersPage() {
         <div className="relative max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-300">/ Life at Dastute</p>
-            <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight text-white">Perks & Benefits</h2>
+            <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight text-white">Questions to ask before applying</h2>
           </div>
           <PerkBento perks={PERKS} />
         </div>
@@ -185,7 +167,7 @@ function CareersPage() {
             <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-600">/ Join the team</p>
             <h2 className="mt-3 text-3xl md:text-5xl font-bold tracking-tight text-slate-900">Open Roles</h2>
           </div>
-          <p className="max-w-xs text-sm text-slate-500">Pick a role to email your application straight to our team.</p>
+          <p className="max-w-xs text-sm text-slate-500">Choose a role to open the application form.</p>
         </div>
         <RoleBoard roles={OPEN_ROLES} />
       </section>

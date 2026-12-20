@@ -3,28 +3,30 @@ import { SiteLayout } from "@/components/SiteLayout";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "IT Staffing & Technology Recruitment London | Dastute";
+const pageDescription = "Find contract developers, cloud engineers and IT support specialists for UK teams. Compare staff augmentation with permanent recruitment.";
+
 export const Route = createFileRoute("/services/it-staffing")({
   head: () => ({
     meta: [
-      { title: "IT Staffing Solutions UK & Tech Recruitment Agency London" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Pre-vetted IT staffing in the UK. We provide elite tech talent for contract, permanent and contract-to-hire roles across software, cloud and security.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "IT Staffing Solutions UK & Tech Recruitment Agency London",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Pre-vetted IT staffing in the UK. We provide elite tech talent for contract, permanent and contract-to-hire roles across software, cloud and security.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
@@ -40,12 +42,12 @@ export const Route = createFileRoute("/services/it-staffing")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "IT Staffing Solutions UK & Tech Recruitment Agency London",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Pre-vetted IT staffing in the UK. We provide elite tech talent for contract, permanent and contract-to-hire roles across software, cloud and security.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -62,7 +64,7 @@ export const Route = createFileRoute("/services/it-staffing")({
         children: JSON.stringify(
           buildServiceJsonLd({
             name: "IT Staffing & Resource Augmentation",
-            description: "Pre-vetted IT staffing in the UK. We provide elite tech talent for contract, permanent and contract-to-hire roles across software, cloud and security.",
+            description: pageDescription,
             path: "/services/it-staffing",
           }),
         ),
@@ -111,11 +113,12 @@ function Page() {
             / Staff Augmentation
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            IT Staffing Solutions UK: Elite Tech Talent
+            IT staffing and technology recruitment in London
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed md:mr-auto md:ml-0 mx-auto">
-            Scale your engineering and IT teams rapidly. We supply pre-vetted, highly skilled technical professionals for contract, permanent, and contract-to-hire positions.
+            We help UK businesses fill technical roles and add engineers to project teams. Define the skills, engagement length and working arrangements before shortlisting candidates.
           </p>
+          <Link className="related-guide" to="/resources/it-staffing-vs-in-house">Compare staffing with in-house hiring ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3 justify-center md:justify-start">
             <Link
               to="/contact"

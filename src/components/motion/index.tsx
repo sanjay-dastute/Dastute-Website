@@ -10,7 +10,7 @@ import {
 
 /**
  * Scroll reveals are CSS-driven: content is visible in the SSR HTML and is
- * only hidden once `html.motion-ready` is set by MotionRoot, so crawlers and
+ * visible before and during motion, so crawlers and
  * no-JS visitors always see the full text.
  */
 export function MotionRoot() {
@@ -114,33 +114,8 @@ export function SplitWords({ text, className, delay = 0 }: { text: string; class
   );
 }
 
-export function CountUp({ to, suffix = "", duration = 1.6 }: { to: number; suffix?: string; duration?: number }) {
-  const ref = useRef<HTMLSpanElement>(null);
-  const [value, setValue] = useState(to);
-  useEffect(() => {
-    const el = ref.current;
-    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    setValue(0);
-    const io = new IntersectionObserver(([entry]) => {
-      if (!entry.isIntersecting) return;
-      io.disconnect();
-      const start = performance.now();
-      const step = (now: number) => {
-        const p = Math.min(1, (now - start) / (duration * 1000));
-        setValue(Math.round(to * (1 - Math.pow(1 - p, 3))));
-        if (p < 1) requestAnimationFrame(step);
-      };
-      requestAnimationFrame(step);
-    });
-    io.observe(el);
-    return () => io.disconnect();
-  }, [to, duration]);
-  return (
-    <span ref={ref}>
-      {value}
-      {suffix}
-    </span>
-  );
+export function CountUp({ to, suffix = "" }: { to: number; suffix?: string }) {
+  return <span>{to}{suffix}</span>;
 }
 
 /** 3D tilt that follows the pointer, with a moving glare highlight */

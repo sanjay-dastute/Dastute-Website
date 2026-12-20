@@ -6,34 +6,36 @@ import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib
 import { Icon } from "@/components/Icon";
 import { LaunchPlan, ProofGrid, ScopeTabs } from "@/components/MarketingProgramme";
 
+const pageTitle = "SEO, PPC & Digital Campaign Management UK | Dastute";
+const pageDescription = "Get help with technical SEO, Google Ads, paid social and email campaigns. Compare search traffic, conversion rates and cost per qualified enquiry.";
+
 export const Route = createFileRoute("/services/marketing")({
   head: () => ({
     meta: [
-      { title: "Digital Marketing UK | SEO, PPC & Analytics | Dastute" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Data-driven digital marketing: SEO, PPC, social media, content, email automation and full-funnel analytics, with measurable ROI on every channel.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "theme-color", content: "#1a56db" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       {
         property: "og:title",
         content:
-          "Data-Driven Digital Marketing That Fills Your Pipeline | Dastute",
+          pageTitle,
       },
       {
         property: "og:description",
         content:
-          "We combine strategy, creative, and data analytics to deliver measurable ROI. SEO, Paid Media, Social, and Automation.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
         property: "og:url",
-        content: "https://dastute.co.uk/services/marketing",
+        content: "https://dastute.co.uk/marketing",
       },
       { property: "og:site_name", content: "Dastute Technologies Limited" },
       {
@@ -44,12 +46,12 @@ export const Route = createFileRoute("/services/marketing")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Digital Marketing Services | Dastute Technologies",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Data-driven digital marketing from Dastute. SEO, PPC, social media, content marketing, email automation, and full-funnel analytics.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -58,7 +60,7 @@ export const Route = createFileRoute("/services/marketing")({
       },
     ],
     links: [
-      { rel: "canonical", href: "https://dastute.co.uk/services/marketing" },
+      { rel: "canonical", href: "https://dastute.co.uk/marketing" },
     ],
     scripts: [
       {
@@ -71,7 +73,7 @@ export const Route = createFileRoute("/services/marketing")({
           buildServiceJsonLd({
             name: "Digital Marketing Services",
             description:
-              "Result-driven digital marketing - SEO, PPC, social media management, content marketing, email automation, and full-funnel analytics.",
+              pageDescription,
             path: "/services/marketing",
             serviceType: [
               "SEO",
@@ -113,11 +115,12 @@ function Page() {
             / Digital Marketing
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] max-w-5xl text-white">
-            Data-Driven Digital Marketing That Fills Your Pipeline.
+            SEO, PPC and digital campaign management
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            From organic search and paid media to social campaigns and marketing automation - Dastute's digital marketing practice combines strategy, creative, and data analytics to deliver measurable ROI across every channel. We don't run campaigns; we engineer growth.
+            We manage search engine optimisation, paid search, social media and email campaigns for UK businesses. We connect campaign reports to enquiries so you can see which channels bring in customers.
           </p>
+          <Link className="related-guide" to="/marketing">Explore agency services and marketing plans ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -132,33 +135,6 @@ function Page() {
               View Our Process
             </a>
           </div>
-        </div>
-      </section>
-
-      {/* Metrics Banner */}
-      <section className="border-b border-border bg-background">
-        <div className="max-w-7xl mx-auto grid grid-cols-2 lg:grid-cols-4">
-          {[
-            { value: "+187%", label: "Avg. Organic Traffic Growth", sub: "for clients in 12 months" },
-            { value: "4.8×", label: "Google Ads ROAS", sub: "average return on ad spend" },
-            { value: "10+", label: "Channels Managed", sub: "search, social, email, display" },
-            { value: "Weekly", label: "Reporting Cadence", sub: "full-funnel attribution reports" },
-          ].map((stat, i) => (
-            <div
-              key={i}
-              className="p-6 md:p-8 border-r border-border last:border-r-0 flex flex-col justify-center"
-            >
-              <div className="text-3xl md:text-4xl font-bold text-slate-900 mb-2">
-                {stat.value}
-              </div>
-              <div className="text-sm font-semibold text-slate-800 mb-1">
-                {stat.label}
-              </div>
-              <div className="text-xs text-muted-foreground">
-                {stat.sub}
-              </div>
-            </div>
-          ))}
         </div>
       </section>
 
@@ -206,7 +182,7 @@ function Page() {
                 icon: "fa-mouse-pointer",
                 color: "emerald",
                 title: "PPC & Paid Media Management",
-                desc: "Google Search, Display, Shopping, and Performance Max campaigns. LinkedIn sponsored ads for B2B lead generation. Meta and TikTok ads for consumer brands. Budgets managed from £2,000 to £200,000+ per month with transparent cost-per-lead and ROAS reporting."
+                desc: "Google Search, Display, Shopping, and Performance Max campaigns. LinkedIn sponsored ads for B2B lead generation. Meta and TikTok ads for consumer brands. Agree a spending limit and review the cost per qualified enquiry."
               },
               {
                 icon: "fa-hashtag",
@@ -224,7 +200,7 @@ function Page() {
                 icon: "fa-envelope-open-text",
                 color: "amber",
                 title: "Email Marketing & Automation",
-                desc: "Full lifecycle marketing: welcome sequences, lead nurture drips, cart abandonment, post-purchase flows, and newsletters. Platform expertise in HubSpot, Mailchimp, Klaviyo, ActiveCampaign, and Salesforce Marketing Cloud. Average open rates 28%+."
+                desc: "Full lifecycle marketing: welcome sequences, lead nurture drips, cart abandonment, post-purchase flows, and newsletters. Platform expertise in HubSpot, Mailchimp, Klaviyo, ActiveCampaign, and Salesforce Marketing Cloud."
               },
               {
                 icon: "fa-chart-pie",
@@ -289,11 +265,11 @@ function Page() {
             <div className="grid sm:grid-cols-2 gap-x-8 gap-y-10">
               <div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2 border-b border-slate-200 pb-2">Financial Services & Fintech</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">FCA-compliant financial promotions, lead generation for IFAs and challenger banks.</p>
+                <p className="text-sm text-slate-600 leading-relaxed">Campaign support for financial services firms, subject to the client’s approval and regulatory review.</p>
               </div>
               <div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2 border-b border-slate-200 pb-2">Healthcare & Pharma</h3>
-                <p className="text-sm text-slate-600 leading-relaxed">MHRA/ABPI compliant healthcare marketing, HCP digital engagement.</p>
+                <p className="text-sm text-slate-600 leading-relaxed">Healthcare marketing subject to client review, HCP digital engagement.</p>
               </div>
               <div>
                 <h3 className="text-lg font-bold text-slate-900 mb-2 border-b border-slate-200 pb-2">B2B Technology & SaaS</h3>

@@ -1,3 +1,4 @@
+import { Credentials } from "@/components/Credentials";
 import { createFileRoute } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { buildStandardPageHead, buildBreadcrumbJsonLd, ORGANIZATION_SCHEMA, buildLocalBusinessJsonLd } from "@/lib/seo";
@@ -81,6 +82,7 @@ function AboutPage() {
           </div>
         </div>
       </section>
+      <Credentials />
 
       {/* Who We Are & Mission */}
       <section className="bg-slate-50 border-b border-border">
@@ -267,7 +269,7 @@ function AboutPage() {
                 <li className="flex gap-3">
                   <Icon name="fa-check" className="text-emerald-500 mt-1" />
                   <div>
-                    <span className="font-bold text-white">Governance & Compliance:</span> Delivery practices aligned with ISO 27001, SOC 2, PCI-DSS, HIPAA, and GDPR expectations.
+                    <span className="font-bold text-white">Governance & Compliance:</span> We map controls to ISO 27001 themes and help clients prepare evidence for PCI DSS assessments where required.
                   </div>
                 </li>
                 <li className="flex gap-3">

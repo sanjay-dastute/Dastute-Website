@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +6,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "IT Consultancy London & Virtual CIO Services | Dastute";
+const pageDescription = "Plan technology investments with an IT consultant or virtual CIO. Review suppliers, set priorities and build a practical roadmap for your UK business.";
+
 export const Route = createFileRoute("/services/consulting")({
   head: () => ({
     meta: [
-      { title: "IT Consulting Firm London & Advisory | Dastute" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Strategic IT consulting, digital transformation advisory, and vendor selection from Dastute Technologies. Independent IT strategy across the UK.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "IT Consulting Firm London & Advisory | Dastute",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Strategic IT consulting, digital transformation advisory, and vendor selection from Dastute Technologies. Independent IT strategy across the UK.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
@@ -42,12 +45,12 @@ export const Route = createFileRoute("/services/consulting")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "IT Consulting Firm London & Advisory | Dastute",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Strategic IT consulting, digital transformation advisory, and vendor selection from Dastute Technologies. Independent IT strategy across the UK.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -69,7 +72,7 @@ export const Route = createFileRoute("/services/consulting")({
           buildServiceJsonLd({
             name: "IT Consulting & Advisory",
             description:
-              "Strategic IT consulting, technology roadmapping, digital transformation advisory, and vendor selection from Dastute Technologies.",
+              pageDescription,
             path: "/services/consulting",
           }),
         ),
@@ -102,11 +105,12 @@ function Page() {
             / IT Consulting & Advisory
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            IT Consulting Firm London: Independent IT Strategy
+            IT consultancy and virtual CIO services in London
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Technology roadmapping, digital transformation advisory, vendor selection, and IT due diligence - delivered by senior consultants with deep industry experience. We give you independent, business-aligned advice - not vendor-biased recommendations.
+            Our IT consultants compare suppliers, review infrastructure and help leadership teams plan upgrades. A virtual CIO can oversee the roadmap and revisit costs and risks as your business changes.
           </p>
+          <Link className="related-guide" to="/resources/what-is-vcio">What does a virtual CIO do? ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -376,21 +380,24 @@ function Page() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900 mb-4">
               Frameworks & Methodologies
             </h2>
-            <p className="text-muted-foreground">
-              Industry-standard frameworks applied by certified consulting professionals.
-            </p>
+            <p className="text-muted-foreground">Explore the frameworks and platforms behind an IT strategy.</p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "ITIL 4", "TOGAF", "COBIT", "ISO 27001", "PRINCE2", 
-              "Agile", "DevOps", "FinOps", "Gartner Magic Quadrant", "Microsoft 365", 
-              "AWS", "Azure", "Salesforce", "ServiceNow"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="consulting" items={[
+            ["ITIL 4", "Service management", ""],
+            ["TOGAF", "Enterprise architecture", ""],
+            ["COBIT", "IT governance", ""],
+            ["ISO 27001", "Security control mapping", ""],
+            ["PRINCE2", "Project planning", ""],
+            ["Agile", "Iterative delivery", ""],
+            ["DevOps", "Software delivery", ""],
+            ["FinOps", "Cloud cost management", ""],
+            ["Gartner Magic Quadrant", "Vendor research", ""],
+            ["Microsoft 365", "Workplace collaboration", "microsoft-icon"],
+            ["AWS", "Cloud infrastructure", "aws"],
+            ["Azure", "Cloud hosting", "azure-icon"],
+            ["Salesforce", "Customer management", "salesforce"],
+            ["ServiceNow", "Service workflows", ""],
+          ]} />
         </div>
       </section>
 

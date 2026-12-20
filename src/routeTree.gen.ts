@@ -9,6 +9,7 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as TrustCentreRouteImport } from './routes/trust-centre'
 import { Route as TermsRouteImport } from './routes/terms'
 import { Route as TechnologyRouteImport } from './routes/technology'
 import { Route as TeamRouteImport } from './routes/team'
@@ -62,7 +63,14 @@ import { Route as ResourcesAiAgentsEnterpriseGuideRouteImport } from './routes/r
 import { Route as IndustriesManufacturingRouteImport } from './routes/industries/manufacturing'
 import { Route as IndustriesHealthcareRouteImport } from './routes/industries/healthcare'
 import { Route as IndustriesFintechRouteImport } from './routes/industries/fintech'
+import { Route as BlogMarketingAgencyBriefRouteImport } from './routes/blog_.marketing-agency-brief'
+import { Route as BlogErpDemoChecklistRouteImport } from './routes/blog_.erp-demo-checklist'
 
+const TrustCentreRoute = TrustCentreRouteImport.update({
+  id: '/trust-centre',
+  path: '/trust-centre',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const TermsRoute = TermsRouteImport.update({
   id: '/terms',
   path: '/terms',
@@ -339,6 +347,17 @@ const IndustriesFintechRoute = IndustriesFintechRouteImport.update({
   path: '/industries/fintech',
   getParentRoute: () => rootRouteImport,
 } as any)
+const BlogMarketingAgencyBriefRoute =
+  BlogMarketingAgencyBriefRouteImport.update({
+    id: '/blog_/marketing-agency-brief',
+    path: '/blog/marketing-agency-brief',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BlogErpDemoChecklistRoute = BlogErpDemoChecklistRouteImport.update({
+  id: '/blog_/erp-demo-checklist',
+  path: '/blog/erp-demo-checklist',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -362,6 +381,9 @@ export interface FileRoutesByFullPath {
   '/team': typeof TeamRoute
   '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
+  '/trust-centre': typeof TrustCentreRoute
+  '/blog/erp-demo-checklist': typeof BlogErpDemoChecklistRoute
+  '/blog/marketing-agency-brief': typeof BlogMarketingAgencyBriefRoute
   '/industries/fintech': typeof IndustriesFintechRoute
   '/industries/healthcare': typeof IndustriesHealthcareRoute
   '/industries/manufacturing': typeof IndustriesManufacturingRoute
@@ -417,6 +439,9 @@ export interface FileRoutesByTo {
   '/team': typeof TeamRoute
   '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
+  '/trust-centre': typeof TrustCentreRoute
+  '/blog/erp-demo-checklist': typeof BlogErpDemoChecklistRoute
+  '/blog/marketing-agency-brief': typeof BlogMarketingAgencyBriefRoute
   '/industries/fintech': typeof IndustriesFintechRoute
   '/industries/healthcare': typeof IndustriesHealthcareRoute
   '/industries/manufacturing': typeof IndustriesManufacturingRoute
@@ -473,6 +498,9 @@ export interface FileRoutesById {
   '/team': typeof TeamRoute
   '/technology': typeof TechnologyRoute
   '/terms': typeof TermsRoute
+  '/trust-centre': typeof TrustCentreRoute
+  '/blog_/erp-demo-checklist': typeof BlogErpDemoChecklistRoute
+  '/blog_/marketing-agency-brief': typeof BlogMarketingAgencyBriefRoute
   '/industries/fintech': typeof IndustriesFintechRoute
   '/industries/healthcare': typeof IndustriesHealthcareRoute
   '/industries/manufacturing': typeof IndustriesManufacturingRoute
@@ -530,6 +558,9 @@ export interface FileRouteTypes {
     | '/team'
     | '/technology'
     | '/terms'
+    | '/trust-centre'
+    | '/blog/erp-demo-checklist'
+    | '/blog/marketing-agency-brief'
     | '/industries/fintech'
     | '/industries/healthcare'
     | '/industries/manufacturing'
@@ -585,6 +616,9 @@ export interface FileRouteTypes {
     | '/team'
     | '/technology'
     | '/terms'
+    | '/trust-centre'
+    | '/blog/erp-demo-checklist'
+    | '/blog/marketing-agency-brief'
     | '/industries/fintech'
     | '/industries/healthcare'
     | '/industries/manufacturing'
@@ -640,6 +674,9 @@ export interface FileRouteTypes {
     | '/team'
     | '/technology'
     | '/terms'
+    | '/trust-centre'
+    | '/blog_/erp-demo-checklist'
+    | '/blog_/marketing-agency-brief'
     | '/industries/fintech'
     | '/industries/healthcare'
     | '/industries/manufacturing'
@@ -696,6 +733,9 @@ export interface RootRouteChildren {
   TeamRoute: typeof TeamRoute
   TechnologyRoute: typeof TechnologyRoute
   TermsRoute: typeof TermsRoute
+  TrustCentreRoute: typeof TrustCentreRoute
+  BlogErpDemoChecklistRoute: typeof BlogErpDemoChecklistRoute
+  BlogMarketingAgencyBriefRoute: typeof BlogMarketingAgencyBriefRoute
   IndustriesFintechRoute: typeof IndustriesFintechRoute
   IndustriesHealthcareRoute: typeof IndustriesHealthcareRoute
   IndustriesManufacturingRoute: typeof IndustriesManufacturingRoute
@@ -732,6 +772,13 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/trust-centre': {
+      id: '/trust-centre'
+      path: '/trust-centre'
+      fullPath: '/trust-centre'
+      preLoaderRoute: typeof TrustCentreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/terms': {
       id: '/terms'
       path: '/terms'
@@ -1103,6 +1150,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndustriesFintechRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/blog_/marketing-agency-brief': {
+      id: '/blog_/marketing-agency-brief'
+      path: '/blog/marketing-agency-brief'
+      fullPath: '/blog/marketing-agency-brief'
+      preLoaderRoute: typeof BlogMarketingAgencyBriefRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blog_/erp-demo-checklist': {
+      id: '/blog_/erp-demo-checklist'
+      path: '/blog/erp-demo-checklist'
+      fullPath: '/blog/erp-demo-checklist'
+      preLoaderRoute: typeof BlogErpDemoChecklistRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -1128,6 +1189,9 @@ const rootRouteChildren: RootRouteChildren = {
   TeamRoute: TeamRoute,
   TechnologyRoute: TechnologyRoute,
   TermsRoute: TermsRoute,
+  TrustCentreRoute: TrustCentreRoute,
+  BlogErpDemoChecklistRoute: BlogErpDemoChecklistRoute,
+  BlogMarketingAgencyBriefRoute: BlogMarketingAgencyBriefRoute,
   IndustriesFintechRoute: IndustriesFintechRoute,
   IndustriesHealthcareRoute: IndustriesHealthcareRoute,
   IndustriesManufacturingRoute: IndustriesManufacturingRoute,

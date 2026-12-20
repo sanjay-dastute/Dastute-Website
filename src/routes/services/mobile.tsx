@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,32 +6,34 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Mobile App Development London | iOS & Android | Dastute";
+const pageDescription = "Plan a mobile app with a London development team. Compare Flutter and React Native for customer apps, staff tools and integrations.";
+
 export const Route = createFileRoute("/services/mobile")({
   head: () => ({
     meta: [
       {
         title:
-          "Mobile App Development London & UK | Dastute Technologies",
+          pageTitle,
       },
       {
         name: "description",
         content:
-          "Cross-platform mobile app development with React Native and Flutter. One codebase, iOS and Android. Save 70% vs dual native. Dastute UK.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
         content:
-          "Mobile App Development London & UK | Dastute Technologies",
+          pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Cross-platform mobile app development with React Native and Flutter. One codebase, iOS and Android. Save 70% vs dual native. Dastute UK.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://dastute.co.uk/services/mobile" },
@@ -44,12 +47,12 @@ export const Route = createFileRoute("/services/mobile")({
       {
         name: "twitter:title",
         content:
-          "Mobile App Development London & UK | Dastute Technologies",
+          pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Cross-platform mobile app development with React Native and Flutter. One codebase, iOS and Android. Save 70% vs dual native. Dastute UK.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -71,7 +74,7 @@ export const Route = createFileRoute("/services/mobile")({
           buildServiceJsonLd({
             name: "Hybrid & Cross-Platform App Development",
             description:
-              "Hybrid and cross-platform mobile app development with React Native and Flutter from Dastute Technologies. Single codebase deploying to iOS and Android simultaneously.",
+              pageDescription,
             path: "/services/mobile",
           }),
         ),
@@ -107,13 +110,12 @@ function Page() {
             / Mobile App Development
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Mobile app development London & UK. One codebase. 70% cost saving.
-            <br />
-            <span className="text-gradient-primary">Ship Faster with React Native & Flutter.</span>
+            Mobile app development for iOS and Android
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Cross-platform mobile development that deploys to both iOS and Android from a single codebase - without sacrificing native-quality performance. React Native and Flutter expertise for MVPs, enterprise tools, and consumer apps that need both stores simultaneously.
+            We build customer apps and internal tools for UK businesses. We compare React Native and Flutter against your device needs, connect your APIs and plan testing and release.
           </p>
+          <Link className="related-guide" to="/project-estimator">Request a mobile app estimate ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -369,17 +371,21 @@ function Page() {
               Cross-platform and native mobile development expertise.
             </p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "Swift", "Kotlin", "React Native", "Flutter", "Dart", 
-              "Firebase", "REST APIs", "GraphQL", "Xcode", "Android Studio", 
-              "Figma", "App Store Connect", "Google Play Console"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="mobile" items={[
+            ["Swift", "Apple app development", "swift"],
+            ["Kotlin", "Android development", "kotlin-icon"],
+            ["React Native", "Shared mobile interfaces", "react"],
+            ["Flutter", "Cross-platform apps", "flutter-icon"],
+            ["Dart", "Flutter programming", "dart"],
+            ["Firebase", "Mobile backend", "firebase-icon"],
+            ["REST APIs", "System connections", ""],
+            ["GraphQL", "Data queries", "graphql"],
+            ["Xcode", "Apple developer tools", "xcode"],
+            ["Android Studio", "Android developer tools", "androidstudio"],
+            ["Figma", "Interface design", "figma"],
+            ["App Store Connect", "Apple app publishing", "apple-app-store"],
+            ["Google Play Console", "Android app publishing", "google-play-console-icon"],
+          ]} />
         </div>
       </section>
 

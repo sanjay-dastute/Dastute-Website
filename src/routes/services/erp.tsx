@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +6,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "ERP Implementation & Integration Services UK | Dastute";
+const pageDescription = "Plan an ERP implementation, migrate business data and connect finance, purchasing and inventory across SAP, Microsoft Dynamics, Oracle or a custom ERP system.";
+
 export const Route = createFileRoute("/services/erp")({
   head: () => ({
     meta: [
-      { title: "ERP Solutions | Dastute Technologies Limited" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "SAP, Microsoft Dynamics, and Oracle ERP implementation from Dastute Technologies. Streamline finance, HR, supply chain, and manufacturing.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "ERP Solutions | Dastute Technologies Limited",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "SAP, Microsoft Dynamics, and Oracle ERP implementation from Dastute Technologies. Streamline finance, HR, supply chain, and manufacturing.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://dastute.co.uk/services/erp" },
@@ -39,12 +42,12 @@ export const Route = createFileRoute("/services/erp")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "ERP Solutions | Dastute Technologies Limited",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "SAP, Microsoft Dynamics, and Oracle ERP implementation from Dastute Technologies. Streamline finance, HR, supply chain, and manufacturing.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -66,7 +69,7 @@ export const Route = createFileRoute("/services/erp")({
           buildServiceJsonLd({
             name: "ERP Solutions",
             description:
-              "Custom ERP implementation, integration and managed support - SAP, Microsoft Dynamics, Oracle, and bespoke ERP solutions from Dastute Technologies.",
+              pageDescription,
             path: "/services/erp",
           }),
         ),
@@ -99,11 +102,12 @@ function Page() {
             / ERP Solutions
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            ERP Solutions That Unify Your Business Operations End-to-End
+            ERP implementation and integration for UK businesses
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            From SAP and Microsoft Dynamics to Oracle and custom-built ERP platforms - we implement, integrate, and manage enterprise resource planning systems that connect finance, HR, supply chain, and manufacturing into a single source of truth.
+            We help you select an enterprise resource planning system, map approvals and move data from spreadsheets or legacy software. Our ERP consultants can connect SAP, Microsoft Dynamics or Oracle to your existing applications and test the migration before launch.
           </p>
+          <Link className="related-guide" to="/products">Compare Dastute ERP software ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -373,21 +377,24 @@ function Page() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900 mb-4">
               Platforms & Technologies
             </h2>
-            <p className="text-muted-foreground">
-              Certified consultants across all major ERP ecosystems.
-            </p>
+            <p className="text-muted-foreground">Connect finance, sales and operations across your business.</p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "SAP S/4HANA", "Microsoft Dynamics 365", "Oracle NetSuite", "Odoo", "SAP Business One", 
-              "Salesforce", "Power BI", "Azure Integration Services", "REST APIs", "SQL Server", 
-              "Python", "ABAP", "Power Automate", "MuleSoft"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="erp" items={[
+            ["SAP S/4HANA", "Enterprise operations", "sap"],
+            ["Microsoft Dynamics 365", "Sales and finance", "dynamics365"],
+            ["Oracle NetSuite", "Cloud ERP", "oracle"],
+            ["Odoo", "Modular business apps", "odoo"],
+            ["SAP Business One", "Business operations", "sap"],
+            ["Salesforce", "Customer management", "salesforce"],
+            ["Power BI", "Reporting and dashboards", "microsoft-power-bi"],
+            ["Azure Integration Services", "Cloud integration", "azure-icon"],
+            ["REST APIs", "System connections", ""],
+            ["SQL Server", "Relational database", "microsoftsqlserver"],
+            ["Python", "Automation and data", "python"],
+            ["ABAP", "SAP development", ""],
+            ["Power Automate", "Workflow automation", "powerautomate"],
+            ["MuleSoft", "API integration", "mulesoft"],
+          ]} />
         </div>
       </section>
 

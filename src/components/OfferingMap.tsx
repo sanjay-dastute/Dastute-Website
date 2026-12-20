@@ -34,7 +34,7 @@ const services: Offering[] = [
   { label: "Blockchain", icon: Blocks, to: "/services/blockchain" },
   { label: "ERP services", icon: Database, to: "/services/erp" },
   { label: "Software", icon: CodeXml, to: "/services/custom-software" },
-  { label: "Marketing", icon: Megaphone, to: "/services/marketing" },
+  { label: "Marketing", icon: Megaphone, to: "/marketing" },
   { label: "IT staffing", icon: UserRoundSearch, to: "/services/it-staffing" },
 ];
 const products: Offering[] = [

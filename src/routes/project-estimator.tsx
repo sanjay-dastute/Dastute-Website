@@ -1,3 +1,4 @@
+import { TrustLink } from "@/components/Credentials";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { useState } from "react";
@@ -522,6 +523,7 @@ function ProjectEstimatorPage() {
                     {errorMessage || "Something went wrong. Please try again or email us directly at contact@dastute.co.uk."}
                   </div>
                 )}
+              <TrustLink />
               </form>
             </div>
           </div>

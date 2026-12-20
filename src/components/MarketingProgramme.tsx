@@ -1,12 +1,9 @@
 import { useState, type CSSProperties } from "react";
-import { setRegion, useLocalise, useRegion } from "@/lib/region";
+import { useLocalise } from "@/lib/region";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Minus, Plus, X } from "lucide-react";
 import {
-  AD_BUDGET,
   AD_HOW_IT_WORKS,
-  AD_REFERENCE,
-  FROM_PRICE,
   FUNNEL,
   IDEAL_FOR,
   INDUSTRIES,
@@ -32,7 +29,7 @@ function Eyebrow({ children, dark }: { children: string; dark?: boolean }) {
   );
 }
 
-/** Industries served plus results from live client accounts. */
+/** Industries served and reporting metrics. */
 export function ProofGrid() {
   return (
     <div className="grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
@@ -56,7 +53,7 @@ export function ProofGrid() {
         </div>
       </div>
       <div>
-        <Eyebrow>/ Proof from live client accounts</Eyebrow>
+        <Eyebrow>/ What we track</Eyebrow>
         <div className="mt-5 grid grid-cols-2 gap-3 sm:gap-4">
           {PROOF.map((p, i) => (
             <div key={p.label} className="mp-stat" style={{ "--hue": p.hue, "--i": i } as CSSProperties}>
@@ -106,7 +103,7 @@ export function ObjectivesFunnel() {
           <p className="text-xl font-bold text-white">Ideal for</p>
           <p className="mt-1 text-sm text-slate-300">{IDEAL_FOR}</p>
         </div>
-        <span className="mp-pill">Projects from {t(FROM_PRICE)}</span>
+        <span className="mp-pill">Project quotes on request</span>
       </div>
     </div>
   );
@@ -242,17 +239,6 @@ function Cell({ v }: { v: string | boolean }) {
   return <>{v}</>;
 }
 
-/** ₹ / £ switch for visitors whose detected region is wrong. */
-export function CurrencyToggle() {
-  const r = useRegion();
-  return (
-    <div className="mp-cur" role="group" aria-label="Currency">
-      <button type="button" aria-pressed={r === "intl"} onClick={() => setRegion("intl")}>£ GBP</button>
-      <button type="button" aria-pressed={r === "in"} onClick={() => setRegion("in")}>₹ INR</button>
-    </div>
-  );
-}
-
 /** Plan cards and full comparison table. */
 export function PlansTable({ heading = "Choose the plan that fits your stage" }: { heading?: string }) {
   const t = useLocalise();
@@ -260,13 +246,11 @@ export function PlansTable({ heading = "Choose the plan that fits your stage" }:
     <div id="plans" className="scroll-mt-24">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <Eyebrow>/ Investment · project basis</Eyebrow>
-        <CurrencyToggle />
       </div>
       <h2 className="mt-3 mb-10 text-3xl md:text-5xl font-bold tracking-tight text-slate-900">{heading}</h2>
       <div className="grid gap-4 md:grid-cols-3">
         {PLANS.map((p) => (
-          <div key={p.name} className={`mp-plancard ${p.popular ? "is-pop" : ""}`}>
-            {p.popular && <span className="mp-badge">Most popular</span>}
+          <div key={p.name} className={`mp-plancard ${p.name === "Growth" ? "is-pop" : ""}`}>
             <p className="font-mono text-xs uppercase tracking-[0.2em] opacity-70">{p.name}</p>
             <p className="mt-2 text-4xl font-black tracking-tight">{t(p.price)}</p>
             <p className="mt-1 text-sm opacity-70">{p.unit}</p>
@@ -315,7 +299,7 @@ export function AdBudget() {
           <div className="grid gap-3 sm:grid-cols-[1fr_auto_1fr] sm:items-stretch">
             <div className="mp-fee">
               <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-blue-100">Our service fee</p>
-              <p className="mt-2 text-3xl font-black">From {t(FROM_PRICE)}</p>
+              <p className="mt-2 text-3xl font-black">Tailored quote</p>
               <p className="mt-2 text-sm text-blue-50/90">
                 Strategy, content, design, video, ad management, SEO and reporting. Paid to us.
               </p>
@@ -342,30 +326,9 @@ export function AdBudget() {
           </div>
         </div>
         <div className="rounded-2xl border border-slate-200 bg-white p-6">
-          <h3 className="font-bold text-slate-900">Recommended starting ad budget</h3>
-          <p className="text-sm text-slate-500">Indicative, per month, based on our past campaign costs</p>
-          <table className="mp-table mt-4 is-compact">
-            <caption className="sr-only">Recommended monthly ad budget by goal</caption>
-            <thead>
-              <tr>
-                <th scope="col">Goal</th>
-                <th scope="col">Ad budget / month</th>
-              </tr>
-            </thead>
-            <tbody>
-              {AD_BUDGET.map((r) => (
-                <tr key={r.goal}>
-                  <th scope="row">
-                    {r.goal} <span className="font-normal text-slate-500">{r.detail}</span>
-                  </th>
-                  <td>{t(r.budget)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-          <p className="mp-ref">
-            <strong>For reference:</strong> {t(AD_REFERENCE)}
-          </p>
+          <h3 className="font-bold text-slate-900">How to set a campaign budget</h3>
+          <p className="mt-4">Start with the audience, locations and qualified enquiries you want to reach. We review channel costs with you and agree a spending limit before launch.</p>
+          <p className="mt-4">At review, compare the cost of a qualified enquiry with its value to your business. Decide whether to adjust the targeting, pause or expand the campaign.</p>
         </div>
       </div>
     </div>

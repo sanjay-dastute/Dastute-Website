@@ -1,3 +1,5 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
+import { Credentials } from "@/components/Credentials";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +7,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Cybersecurity Services & Penetration Testing UK | Dastute";
+const pageDescription = "Explore penetration testing, managed security monitoring, incident response and Cyber Essentials readiness support for UK organisations.";
+
 export const Route = createFileRoute("/services/cyber-security")({
   head: () => ({
     meta: [
-      { title: "Penetration Testing & Cybersecurity Services UK | Dastute" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Managed SOC UK, ISO 27001 compliance services UK, Cyber Essentials certification UK, and penetration testing services for small business and enterprise.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "Penetration Testing & Cybersecurity Services UK | Dastute",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Managed SOC UK, ISO 27001 compliance services UK, Cyber Essentials certification UK, and penetration testing services for small business and enterprise.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
@@ -42,12 +46,12 @@ export const Route = createFileRoute("/services/cyber-security")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Penetration Testing & Cybersecurity Services UK | Dastute",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Managed SOC UK, ISO 27001 compliance services UK, Cyber Essentials certification UK, and penetration testing services for small business and enterprise.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -72,7 +76,7 @@ export const Route = createFileRoute("/services/cyber-security")({
           buildServiceJsonLd({
             name: "Cyber Security Services",
             description:
-              "Enterprise-grade cybersecurity - VAPT, SOC monitoring, ISO 27001 compliance, penetration testing and secure architecture from Dastute Technologies. Protect your business 24/7.",
+              pageDescription,
             path: "/services/cyber-security",
           }),
         ),
@@ -108,13 +112,12 @@ function Page() {
             / Cyber Security
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Cybersecurity services UK small business and enterprise.
-            <br />
-            <span className="text-gradient-primary">Penetration testing & managed SOC UK.</span>
+            Cybersecurity services for UK businesses
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Real security requires adversarial thinking. Dastute's Red Team operators simulate nation-state and APT tactics to find what scanners cannot. Our Blue Team analysts detect, respond, and harden - building security operations that catch real threats, not just textbook ones.
+            Our cybersecurity team tests applications and infrastructure, investigates security alerts and helps teams prepare for Cyber Essentials. Choose a defined assessment or ongoing monitoring based on your priorities.
           </p>
+          <Link className="related-guide" to="/resources/cyber-essentials-guide">Read the Cyber Essentials guide ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -131,6 +134,7 @@ function Page() {
           </div>
         </div>
       </section>
+      <Credentials />
 
       {/* Metrics Row */}
       <section className="border-b border-border bg-background">
@@ -164,7 +168,7 @@ function Page() {
               Offensive Insight. Defensive Strength. The Complete Security Picture.
             </h2>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Real security is not a checkbox. It requires both offensive testing to find vulnerabilities and defensive operations to detect and stop real attacks. MITRE ATT&CK-aligned threat intelligence translates findings into actionable detection rules. Compliance frameworks (Cyber Essentials, ISO 27001, DORA) are met through strong technical controls, not paperwork.
+              Real security is not a checkbox. It requires both offensive testing to find vulnerabilities and defensive operations to detect and stop real attacks. MITRE ATT&CK-aligned threat intelligence translates findings into actionable detection rules. We help clients prepare for Cyber Essentials and review relevant DORA requirements within the agreed project scope.
             </p>
           </div>
 
@@ -319,27 +323,27 @@ function Page() {
               </h3>
               <div className="space-y-6">
                 <div>
-                  <h4 className="font-bold text-slate-900 mb-1 text-sm">Cyber Essentials & Cyber Essentials Plus</h4>
+                  <h4 className="font-bold text-slate-900 mb-1 text-sm">Cyber Essentials readiness</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    The NCSC's baseline certification, mandatory for UK government supply chain. We provide gap assessment, remediation, and certification support.
+                    Dastute holds basic Cyber Essentials certification. We help clients review their own scope, correct configuration gaps and prepare for assessment.
                   </p>
                 </div>
                 <div>
                   <h4 className="font-bold text-slate-900 mb-1 text-sm">NCSC Cyber Assessment Framework (CAF)</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    For critical national infrastructure operators (energy, water, transport, financial market infrastructure).
+                    Where relevant, we map client controls to NCSC CAF outcomes for critical infrastructure and regulated sectors.
                   </p>
                 </div>
                 <div>
                   <h4 className="font-bold text-slate-900 mb-1 text-sm">DORA (Digital Operational Resilience Act)</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Relevant for UK financial entities with EU operational ties post-Brexit. ICT risk management, incident reporting, and third-party risk requirements.
+                    We help clients prepare ICT risk, recovery and third-party evidence where DORA falls within the agreed project scope.
                   </p>
                 </div>
                 <div>
-                  <h4 className="font-bold text-slate-900 mb-1 text-sm">ISO 27001:2022, SOC 2 Type II, PCI-DSS, HIPAA</h4>
+                  <h4 className="font-bold text-slate-900 mb-1 text-sm">ISO 27001 control mapping and client readiness</h4>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Full gap analysis, controls implementation, and audit preparation across all major international security frameworks.
+                    We map controls to ISO 27001 themes and help clients prepare for PCI DSS assessments. Where requested, SOC 2 security, availability and confidentiality criteria inform the work.
                   </p>
                 </div>
               </div>
@@ -498,7 +502,7 @@ function Page() {
           <div className="mt-8 glass-card-dark border-b-2 border-b-emerald-500/50 rounded-xl p-6 text-center hover:border-b-emerald-500 transition-colors">
             <span className="text-[10px] font-bold uppercase tracking-widest text-emerald-500 block mb-2">Foundation - Applies to Both</span>
             <h4 className="font-bold text-white text-base mb-1">Governance - Risk - Compliance</h4>
-            <p className="text-xs text-slate-400">GDPR - HIPAA - SOC 2 - ISO 27001</p>
+            <p className="text-xs text-slate-400">Risk reviews, control mapping and evidence preparation</p>
           </div>
         </div>
       </section>
@@ -510,27 +514,50 @@ function Page() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900 mb-4">
               Tools & Frameworks We Use
             </h2>
-            <p className="text-muted-foreground">
-              Industry-standard offensive and defensive security tooling.
-            </p>
+            <p className="text-muted-foreground">Explore assessment tools, monitoring platforms and guidance for client projects.</p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "OWASP ZAP", "Burp Suite", "Nmap", "Metasploit", "Nessus", "Wireshark",
-              "OWASP", "ISO 27001", "HIPAA", "PCI-DSS", "SOC 2", "CrowdStrike", "Splunk",
-              "Datadog", "Cobalt Strike", "Sliver", "Empire", "BloodHound", "Impacket",
-              "Responder", "Microsoft Sentinel", "Splunk Enterprise Security", "IBM QRadar",
-              "CrowdStrike Falcon", "SentinelOne", "Microsoft Defender for Endpoint",
-              "MISP", "OpenCTI", "VirusTotal Enterprise", "Recorded Future",
-              "Microsoft Sentinel Playbooks", "Splunk SOAR (Phantom)", "Palo Alto XSOAR",
-              "Volatility", "Autopsy", "FTK Imager", "Velociraptor",
-              "UK Cyber Essentials Plus", "NCSC CAF", "DORA"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="cyber-security" items={[
+            ["OWASP ZAP", "Web application testing", ""],
+            ["Burp Suite", "Web security review", "burpsuite"],
+            ["Nmap", "Network inventory", ""],
+            ["Metasploit", "Security validation", "metasploit"],
+            ["Nessus", "Vulnerability assessment", ""],
+            ["Wireshark", "Network traffic analysis", "wireshark"],
+            ["OWASP", "Application security guidance", "owasp"],
+            ["ISO 27001 themes", "Security control mapping", ""],
+            ["NIST CSF 2.0", "Risk management", ""],
+            ["CIS Controls", "Security safeguards", ""],
+            ["SOC 2 criteria", "Client control reviews", ""],
+            ["CrowdStrike", "Endpoint protection", ""],
+            ["Splunk", "Log analysis", "splunk"],
+            ["Datadog", "Application monitoring", "datadog-icon"],
+            ["Cobalt Strike", "Adversary simulation", ""],
+            ["Sliver", "Security exercises", ""],
+            ["Empire", "Security exercises", ""],
+            ["BloodHound", "Identity risk analysis", ""],
+            ["Impacket", "Network protocol testing", ""],
+            ["Responder", "Authentication assessments", ""],
+            ["Microsoft Sentinel", "Security analytics", ""],
+            ["Splunk Enterprise Security", "Security monitoring", ""],
+            ["IBM QRadar", "Event correlation", ""],
+            ["CrowdStrike Falcon", "Endpoint monitoring", ""],
+            ["SentinelOne", "Endpoint protection", ""],
+            ["Microsoft Defender for Endpoint", "Device security", ""],
+            ["MISP", "Threat intelligence sharing", ""],
+            ["OpenCTI", "Threat intelligence analysis", ""],
+            ["VirusTotal Enterprise", "File reputation checks", "virustotal"],
+            ["Recorded Future", "Threat intelligence", ""],
+            ["Microsoft Sentinel Playbooks", "Incident workflows", ""],
+            ["Splunk SOAR (Phantom)", "Response automation", ""],
+            ["Palo Alto XSOAR", "Security orchestration", ""],
+            ["Volatility", "Memory analysis", ""],
+            ["Autopsy", "Digital forensics", ""],
+            ["FTK Imager", "Evidence collection", ""],
+            ["Velociraptor", "Endpoint investigation", ""],
+            ["Cyber Essentials", "Baseline security controls", ""],
+            ["NCSC CAF mapping", "Cyber resilience review", ""],
+            ["DORA readiness", "Operational resilience planning", ""],
+          ]} />
         </div>
       </section>
 

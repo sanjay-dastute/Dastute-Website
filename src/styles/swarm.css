@@ -1,0 +1,293 @@
+﻿.swarm {
+  --glow: 70 161 255;
+  position: relative;
+  isolation: isolate;
+  height: var(--height);
+  margin: auto;
+  max-width: 1200px;
+  color: #edf6ff;
+  background: radial-gradient(
+    ellipse at center,
+    rgb(var(--glow) / 0.14),
+    transparent 70%
+  );
+}
+.sw-cloud,
+.sw-network {
+  --glow: 37 201 255;
+}
+.sw-blockchain,
+.sw-mobile {
+  --glow: 158 138 255;
+}
+.sw-cyber-security,
+.sw-consulting {
+  --glow: 47 220 190;
+}
+.swarm:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(#89b7ff0e 1px, transparent 1px),
+    linear-gradient(90deg, #89b7ff0e 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse, black 40%, transparent 78%);
+  pointer-events: none;
+}
+.swarm .sw-map {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: rgb(var(--glow) / 0.19);
+  stroke-width: 1;
+  pointer-events: none;
+}
+.sw-map .lit {
+  stroke: rgb(var(--glow) / 0.85);
+}
+.sw-pulse {
+  stroke: rgb(var(--glow) / 0.94);
+  stroke-width: 2;
+  stroke-dasharray: 3 97;
+  stroke-linecap: round;
+  animation: sw-signal 5s linear infinite;
+}
+.sw-core {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 92px;
+  aspect-ratio: 1;
+  border-radius: 29%;
+  color: #effaff;
+  background: radial-gradient(
+    ellipse at top left,
+    rgb(var(--glow) / 0.8),
+    #132b51 80%
+  );
+  box-shadow:
+    inset 0 0 1px 1px #bde5ff90,
+    0 0 50px rgb(var(--glow) / 0.42),
+    0 8px 0 #10203b;
+  transform: rotate(-8deg);
+}
+.sw-core svg {
+  transform: rotate(8deg);
+}
+.sw-mobile .sw-core {
+  width: 66px;
+  height: 112px;
+}
+.swarm button.sw-node,
+.swarm button.sw-pause {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #e3ebfb;
+  cursor: pointer;
+  box-shadow: none;
+}
+.swarm button.sw-pause {
+  right: 0;
+  top: -38px;
+  color: #acbed3;
+  border: 1px solid #344257;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  z-index: 2;
+}
+.swarm button.sw-node {
+  width: 16%;
+  height: 114px;
+  translate: -50% -50%;
+  text-align: center;
+  line-height: 1.28;
+  border-radius: 12px;
+}
+.swarm.assembled .sw-node {
+  animation: sw-arrive 0.65s ease-out var(--delay) backwards;
+}
+.sw-float {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  height: 104px;
+}
+.sw-icon {
+  animation: sw-drift var(--speed) ease-in-out var(--phase) infinite alternate;
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  flex: none;
+  color: rgb(var(--glow));
+  background: radial-gradient(ellipse at top, #22364b, #101b2b);
+  border-radius: 18px;
+  box-shadow:
+    0 0 0 1px #8dc6ff38,
+    0 7px 18px #03081566,
+    inset 0 1px 1px #ffffff29;
+  transform: translate(var(--mx, 0), var(--my, 0));
+  transition:
+    transform 0.22s,
+    box-shadow 0.22s;
+}
+.sw-icon.sw-paper {
+  background: #eef5ff;
+}
+.swarm .sw-icon img {
+  display: block;
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+.sw-name {
+  max-width: 96%;
+  font-size: clamp(12px, 1vw, 14px);
+  font-weight: 600;
+  text-wrap: balance;
+  text-shadow: 0 1px 5px #050912;
+}
+.sw-detail {
+  position: absolute;
+  top: 94%;
+  pointer-events: none;
+  visibility: hidden;
+  max-width: 100%;
+  padding: 8px 12px;
+  background: #0d1d32;
+  color: #e7f2ff;
+  border: 1px solid rgb(var(--glow) / 0.5);
+  box-shadow: 0 6px 20px #0009;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.swarm .sw-node:is(:hover, :focus-visible, [aria-pressed="true"]) {
+  z-index: 5;
+}
+.swarm:not(.dismissed)
+  .sw-node:is(:hover, :focus-visible, [aria-pressed="true"])
+  .sw-detail {
+  visibility: visible;
+}
+.swarm .sw-node:is(:hover, :focus-visible, [aria-pressed="true"]) .sw-icon {
+  transform: translate(var(--mx, 0), var(--my, 0)) scale(1.13);
+  box-shadow:
+    0 0 28px rgb(var(--glow) / 0.45),
+    0 0 0 1px rgb(var(--glow));
+}
+.swarm:is(.paused, :not(.in-view)) :is(.sw-pulse, .sw-icon),
+.swarm .sw-node:is(:hover, :focus-visible, [aria-pressed="true"]) .sw-icon {
+  animation-play-state: paused;
+}
+.swarm button:focus-visible {
+  outline: 2px solid #66c3ff;
+  outline-offset: 2px;
+}
+@keyframes sw-signal {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+@keyframes sw-arrive {
+  from {
+    transform: translate(var(--dx), var(--dy)) scale(0.88);
+  }
+}
+@keyframes sw-drift {
+  from {
+    translate: -3px -5px;
+  }
+  to {
+    translate: 4px 5px;
+  }
+}
+@media (max-width: 1023px) {
+  .swarm {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 14px;
+    padding: 34px 0 10px;
+  }
+  .swarm .sw-map,
+  .swarm .sw-core {
+    display: none;
+  }
+  .swarm button.sw-node {
+    position: relative;
+    top: auto !important;
+    left: auto !important;
+    width: 25%;
+    height: 124px;
+    translate: none;
+    --dx: 0px !important;
+    --dy: 10px !important;
+  }
+  .swarm button.sw-pause {
+    top: -24px;
+  }
+  .swarm .sw-name {
+    overflow-wrap: anywhere;
+    padding: 0 4px;
+  }
+  .sw-detail {
+    font-size: 12px;
+    padding: 6px;
+  }
+}
+@media (max-width: 600px) {
+  .swarm button.sw-node {
+    width: 33.333%;
+  }
+  .swarm.sw-cyber-security button.sw-node {
+    width: 50%;
+  }
+  .sw-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+  }
+  .swarm .sw-icon img {
+    width: 33px;
+    height: 33px;
+  }
+}
+@media (max-width: 380px) {
+  .swarm button.sw-node {
+    width: 50%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .swarm * {
+    animation: none !important;
+    transform: none !important;
+    transition: none !important;
+  }
+  .swarm .sw-pause,
+  .swarm .sw-pulse {
+    display: none !important;
+  }
+}
+.swarm {
+  scroll-margin-top: 160px;
+}
+@media (hover: none) {
+  .swarm .sw-node[aria-pressed="false"]:hover .sw-detail {
+    visibility: hidden;
+  }
+}

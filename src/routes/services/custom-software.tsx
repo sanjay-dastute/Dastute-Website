@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +6,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Bespoke Software Development Company UK | Dastute";
+const pageDescription = "Commission custom business software, CRM systems, workflow automation and API integrations. Get help scoping and estimating your project.";
+
 export const Route = createFileRoute("/services/custom-software")({
   head: () => ({
     meta: [
-      { title: "Custom Software Development UK | Dastute Technologies" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Bespoke enterprise software development - SaaS platforms, process automation, legacy modernisation, and microservices. Dastute Technologies, UK.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "Custom Software Development UK | Dastute Technologies",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Bespoke enterprise software development - SaaS platforms, process automation, legacy modernisation, and microservices. Dastute Technologies, UK.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
@@ -42,12 +45,12 @@ export const Route = createFileRoute("/services/custom-software")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Custom Software Development UK | Dastute Technologies",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Bespoke enterprise software development - SaaS platforms, process automation, legacy modernisation, and microservices. Dastute Technologies, UK.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -72,7 +75,7 @@ export const Route = createFileRoute("/services/custom-software")({
           buildServiceJsonLd({
             name: "Custom Software Development",
             description:
-              "Bespoke enterprise software development including SaaS products, process automation, legacy modernisation, and microservices architecture from Dastute Technologies.",
+              pageDescription,
             path: "/services/custom-software",
           }),
         ),
@@ -108,11 +111,12 @@ function Page() {
             / Custom Software
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Custom software development UK. Built around the way your business works.
+            Bespoke software development for UK businesses
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            We provide fully customised solutions, whether extending existing products your clients currently use, or building highly bespoke software from scratch. Delivered globally by well-skilled developers across every major tech stack.
+            We build custom software when standard packages cannot handle your workflow. Our team maps the process, prototypes the critical steps and integrates the application with your current systems.
           </p>
+          <Link className="related-guide" to="/project-estimator">Request a software estimate ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -409,24 +413,36 @@ function Page() {
         <div className="max-w-7xl mx-auto p-6 py-16 md:py-24">
           <div className="text-center mb-12">
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900 mb-4">
-              We Use All Sorts of Tech Stacks
+              Software development stack
             </h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto">
-              Our skilled developers adapt to your environment. We support modern, legacy, and emerging technologies.
-            </p>
+            <p className="text-muted-foreground max-w-2xl mx-auto">Explore the languages, databases and platforms behind your software.</p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "React", "Next.js", "Vue.js", "Angular", "Node.js", "Python", "Django",
-              "Java", "Spring Boot", ".NET Core", "C#", "Go", "Ruby on Rails", 
-              "PHP", "Laravel", "GraphQL", "REST API", "PostgreSQL", "MongoDB", 
-              "AWS", "Azure", "GCP", "Docker", "Kubernetes"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="custom-software" items={[
+            ["React", "Interactive interfaces", "react"],
+            ["Next.js", "React applications", "nextjs-icon"],
+            ["Vue.js", "Web interfaces", "vue"],
+            ["Angular", "Web applications", "angular-icon"],
+            ["Node.js", "Server applications", "nodejs-icon"],
+            ["Python", "Automation and data", "python"],
+            ["Django", "Python web applications", "django-icon"],
+            ["Java", "Enterprise software", "java"],
+            ["Spring Boot", "Java services", "springboot"],
+            [".NET Core", "Cross-platform applications", "dotnet"],
+            ["C#", "Application development", "c-sharp"],
+            ["Go", "Concurrent services", "go"],
+            ["Ruby on Rails", "Web applications", "rails"],
+            ["PHP", "Server programming", "php"],
+            ["Laravel", "PHP applications", "laravel"],
+            ["GraphQL", "Data queries", "graphql"],
+            ["REST API", "System integration", ""],
+            ["PostgreSQL", "Relational database", "postgresql"],
+            ["MongoDB", "Document database", "mongodb-icon"],
+            ["AWS", "Cloud infrastructure", "aws"],
+            ["Azure", "Cloud hosting", "azure-icon"],
+            ["GCP", "Google cloud services", "google-cloud"],
+            ["Docker", "Application containers", "docker-icon"],
+            ["Kubernetes", "Container orchestration", "kubernetes"],
+          ]} />
         </div>
       </section>
 

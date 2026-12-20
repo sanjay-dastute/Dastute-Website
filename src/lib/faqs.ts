@@ -91,7 +91,7 @@ export const FAQS: Record<string, Faq[]> = {
     {
       question: "Which UK compliance standards do you support?",
       answer:
-        "We help businesses prepare for and maintain UK compliance including Cyber Essentials, ISO 27001 and UK GDPR, with gap analysis and a remediation roadmap.",
+        "We help clients prepare for Cyber Essentials, map controls to ISO 27001 themes and identify gaps in data protection processes.",
     },
     {
       question: "What happens after a penetration test?",

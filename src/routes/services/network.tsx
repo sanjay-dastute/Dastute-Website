@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +6,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Business Network & Managed WiFi Services UK | Dastute";
+const pageDescription = "Get help with office WiFi, network design, SD-WAN and connectivity across UK sites. Plan upgrades and ongoing network monitoring.";
+
 export const Route = createFileRoute("/services/network")({
   head: () => ({
     meta: [
-      { title: "Network Connectivity Services | Dastute Technologies Limited" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Enterprise SD-WAN, MPLS, LAN/WAN, wireless, and 24/7 network monitoring from Dastute Technologies. Reliable, secure connectivity across UK.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "Network Connectivity Services | Dastute Technologies Limited",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Enterprise SD-WAN, MPLS, LAN/WAN, wireless, and 24/7 network monitoring from Dastute Technologies. Reliable, secure connectivity across UK.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://dastute.co.uk/services/network" },
@@ -39,12 +42,12 @@ export const Route = createFileRoute("/services/network")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Network Connectivity Services | Dastute Technologies Limited",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Enterprise SD-WAN, MPLS, LAN/WAN, wireless, and 24/7 network monitoring from Dastute Technologies. Reliable, secure connectivity across UK.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -66,7 +69,7 @@ export const Route = createFileRoute("/services/network")({
           buildServiceJsonLd({
             name: "Network Connectivity Services",
             description:
-              "Enterprise network design, SD-WAN, MPLS, LAN/WAN, wireless infrastructure, and 24/7 network monitoring from Dastute Technologies.",
+              pageDescription,
             path: "/services/network",
           }),
         ),
@@ -99,11 +102,12 @@ function Page() {
             / Network Infrastructure
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Secure, High-Performance Network Infrastructure That Keeps You Connected
+            Business networks and managed WiFi
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Enterprise-grade LAN/WAN design, SD-WAN, MPLS, wireless infrastructure, and 24/7 network monitoring - built and managed by Cisco and Meraki certified engineers. We design networks that scale with your business and never let you down.
+            We survey coverage, design wired and wireless networks and connect branch offices. Our managed network services include monitoring and support for WiFi and SD-WAN.
           </p>
+          <Link className="related-guide" to="/services/managed-it">Explore ongoing IT support ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -373,21 +377,24 @@ function Page() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900 mb-4">
               Tools & Technologies
             </h2>
-            <p className="text-muted-foreground">
-              Certified across leading enterprise networking vendors.
-            </p>
+            <p className="text-muted-foreground">From branch connectivity to traffic monitoring, explore the network stack.</p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "Cisco", "Meraki", "Fortinet", "Palo Alto", "Juniper", 
-              "Aruba", "SD-WAN", "MPLS", "Wi-Fi 6", "VLAN", 
-              "BGP / OSPF", "SolarWinds", "PRTG", "Zabbix"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="network" items={[
+            ["Cisco", "Network infrastructure", "cisco"],
+            ["Meraki", "Cloud networking", ""],
+            ["Fortinet", "Network security", "fortinet"],
+            ["Palo Alto", "Firewall management", "paloaltonetworks"],
+            ["Juniper", "Network routing", "junipernetworks"],
+            ["Aruba", "Wireless networks", ""],
+            ["SD-WAN", "Branch connectivity", ""],
+            ["MPLS", "Private network links", ""],
+            ["Wi-Fi 6", "Wireless connectivity", ""],
+            ["VLAN", "Network segmentation", ""],
+            ["BGP / OSPF", "Routing protocols", ""],
+            ["SolarWinds", "Network monitoring", "solarwinds"],
+            ["PRTG", "Infrastructure monitoring", ""],
+            ["Zabbix", "System monitoring", "zabbix"],
+          ]} />
         </div>
       </section>
 

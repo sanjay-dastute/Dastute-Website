@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +6,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Web Development Company UK | Websites & Web Apps | Dastute";
+const pageDescription = "Build a business website, customer portal or web application. Explore UK web development services covering design, API integration, accessibility and support.";
+
 export const Route = createFileRoute("/services/web-development")({
   head: () => ({
     meta: [
-      { title: "Web Development Services | Dastute Technologies Limited" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "Custom web applications with React, Next.js, Node.js, and API development from Dastute Technologies. Enterprise-grade web solutions delivered on time.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "Web Development Services | Dastute Technologies Limited",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Custom web applications with React, Next.js, Node.js, and API development from Dastute Technologies. Enterprise-grade web solutions delivered on time.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
@@ -42,12 +45,12 @@ export const Route = createFileRoute("/services/web-development")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Web Development Services | Dastute Technologies Limited",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Custom web applications with React, Next.js, Node.js, and API development from Dastute Technologies. Enterprise-grade web solutions delivered on time.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -72,7 +75,7 @@ export const Route = createFileRoute("/services/web-development")({
           buildServiceJsonLd({
             name: "Web Development Services",
             description:
-              "Custom web applications, React, Next.js, Node.js and API development from Dastute Technologies. Enterprise-grade, performant, and beautifully designed web solutions delivered on time.",
+              pageDescription,
             path: "/services/web-development",
             areaServed: ["India", "Singapore", "United Kingdom"],
           }),
@@ -101,11 +104,12 @@ function Page() {
             / Web Development
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Web Applications Built for Performance, Scale and Conversion
+            Website and web application development
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            From corporate websites to enterprise web platforms - we build with React, Next.js, Node.js, and Python, delivering 10-100x performance gains over legacy alternatives with full CI/CD and automated testing.
+            We design websites and build web applications for UK businesses. Our teams connect customer portals to existing systems, review APIs and design with WCAG 2.2 AA guidance in mind.
           </p>
+          <Link className="related-guide" to="/marketing">Explore SEO and campaign management ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -379,17 +383,24 @@ function Page() {
               Modern full-stack frameworks and tooling for every project.
             </p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "React", "Next.js", "Vue.js", "TypeScript", "Node.js", 
-              "Python", "Django", "GraphQL", "REST", "PostgreSQL", 
-              "MongoDB", "Tailwind CSS", "Figma", "Storybook", "Vercel", "AWS"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="web-development" items={[
+            ["React", "Interactive interfaces", "react"],
+            ["Next.js", "React applications", "nextjs-icon"],
+            ["Vue.js", "Web interfaces", "vue"],
+            ["TypeScript", "Typed JavaScript", "typescript-icon"],
+            ["Node.js", "Server applications", "nodejs-icon"],
+            ["Python", "Automation and data", "python"],
+            ["Django", "Python web applications", "django-icon"],
+            ["GraphQL", "Data queries", "graphql"],
+            ["REST", "API integration", "rest"],
+            ["PostgreSQL", "Relational database", "postgresql"],
+            ["MongoDB", "Document database", "mongodb-icon"],
+            ["Tailwind CSS", "Interface styling", "tailwindcss-icon"],
+            ["Figma", "Interface design", "figma"],
+            ["Storybook", "Component testing", "storybook-icon"],
+            ["Vercel", "Web deployment", "vercel-icon"],
+            ["AWS", "Cloud infrastructure", "aws"],
+          ]} />
         </div>
       </section>
 

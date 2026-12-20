@@ -30,6 +30,7 @@ const menus = [
     "Company",
     [
       ["About Dastute", "/about"],
+      ["Trust Centre", "/trust-centre"],
       ["Team", "/team"],
       ["How we work", "/process"],
       ["Careers", "/careers"],

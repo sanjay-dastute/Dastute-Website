@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,32 +6,34 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Blockchain Development & Smart Contracts UK | Dastute";
+const pageDescription = "Evaluate blockchain for supply chain traceability and shared records. Plan smart contract development, integration and review with a UK technology team.";
+
 export const Route = createFileRoute("/services/blockchain")({
   head: () => ({
     meta: [
       {
         title:
-          "Blockchain Development Company UK | Dastute Technologies",
+          pageTitle,
       },
       {
         name: "description",
         content:
-          "Smart contract development, DeFi, NFT marketplaces, and security audits from Dastute Technologies. Scalable Web3 solutions for enterprise.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
         content:
-          "Blockchain Development Company UK | Dastute Technologies",
+          pageTitle,
       },
       {
         property: "og:description",
         content:
-          "Smart contract development, DeFi, NFT marketplaces, and security audits from Dastute Technologies. Scalable Web3 solutions for enterprise.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       {
@@ -47,12 +50,12 @@ export const Route = createFileRoute("/services/blockchain")({
       {
         name: "twitter:title",
         content:
-          "Blockchain Development Company UK | Dastute Technologies",
+          pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "Smart contract development, DeFi, NFT marketplaces, and security audits from Dastute Technologies. Scalable Web3 solutions for enterprise.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -74,7 +77,7 @@ export const Route = createFileRoute("/services/blockchain")({
           buildServiceJsonLd({
             name: "Blockchain & NFT Development",
             description:
-              "Smart contract development, DeFi protocols, NFT marketplaces, and rigorous security audits from Dastute Technologies. Secure, scalable Web3 solutions for enterprise and startups.",
+              pageDescription,
             path: "/services/blockchain",
           }),
         ),
@@ -110,11 +113,12 @@ function Page() {
             / Blockchain
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Blockchain Development Company UK. Web3 Engineering for Real-World Value.
+            Blockchain development and smart contracts
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Supply chain traceability, trade finance automation, tokenisation of real-world assets, smart contract development, and rigorous security audits. We build enterprise blockchain solutions that solve operational problems - not speculative ones. Web3 with the governance of Web2.
+            We help teams decide whether a shared ledger fits a business process. We design smart contracts and connect them to applications for tracking records across organisations.
           </p>
+          <Link className="related-guide" to="/resources/blockchain-supply-chain">Explore supply chain examples ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -384,21 +388,25 @@ function Page() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900 mb-4">
               Tools & Technologies
             </h2>
-            <p className="text-muted-foreground">
-              Full-stack Web3 engineering across all major blockchains.
-            </p>
+            <p className="text-muted-foreground">Explore the tools behind smart contracts and decentralised applications.</p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "Solidity", "Rust", "Hardhat", "Foundry", "OpenZeppelin", 
-              "Truffle", "Web3.js", "ethers.js", "IPFS", "The Graph", 
-              "Polygon", "Ethereum", "Solana", "MetaMask", "WalletConnect"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="blockchain" items={[
+            ["Solidity", "Smart contract language", "solidity"],
+            ["Rust", "Systems programming", "rust"],
+            ["Hardhat", "Contract development", "hardhat-icon"],
+            ["Foundry", "Contract testing", ""],
+            ["OpenZeppelin", "Reusable contract libraries", "openzeppelin"],
+            ["Truffle", "Contract deployment", "truffle-icon"],
+            ["Web3.js", "Blockchain connections", "web3js"],
+            ["ethers.js", "Ethereum application library", ""],
+            ["IPFS", "Distributed file storage", "ipfs"],
+            ["The Graph", "Blockchain data indexing", ""],
+            ["Polygon", "Ethereum scaling", "polygon"],
+            ["Ethereum", "Smart contract network", "ethereum-color"],
+            ["Solana", "Blockchain applications", "solana"],
+            ["MetaMask", "Digital wallet", "metamask-icon"],
+            ["WalletConnect", "Wallet connections", "walletconnect"],
+          ]} />
         </div>
       </section>
 

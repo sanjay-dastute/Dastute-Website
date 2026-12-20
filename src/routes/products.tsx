@@ -99,9 +99,9 @@ const MODULES = [
 export const Route = createFileRoute("/products")({
   head: () => ({
     ...buildStandardPageHead({
-      title: "Secure, Scalable Enterprise Software Platform | Dastute",
+      title: "ERP Software UK | CRM, HRMS & Warehouse Management | Dastute",
       description:
-        "A secure, enterprise-grade platform with ERP, HRMS, CRM, WMS, AI Agents and Hospitality modules, built to replace legacy systems and scale with your business.",
+        "Compare ERP software for UK businesses, CRM, HRMS, warehouse management, hospitality software and AI agents. Explore six modules and request a demo.",
       path: "/products",
     }),
     scripts: [
@@ -174,7 +174,7 @@ const FAQ_ITEMS = [
     question:
       "Is Dastute Enterprise Platform suitable for regulated industries?",
     answer:
-      "Yes, the Dastute Enterprise Platform is highly suitable for regulated industries like healthcare and finance. It is engineered with security-first principles, providing immutable audit trails, granular privacy controls, and policy-driven role-based access. This ensures compliance with stringent regulations like GDPR, HIPAA, and PCI-DSS while maintaining efficient operational workflows.",
+      "We scope requirements with each client. Role-based access and audit records can help healthcare and finance teams prepare evidence for their own assessments.",
   },
   {
     question: "Can businesses start with one module and expand later?",
@@ -201,12 +201,12 @@ function ProductsPage() {
           <div>
             <span className="ds-kicker">Enterprise software</span>
             <h1 className="ds-title">
-              <em>Six products.</em>
+              <em>ERP software</em> and business apps.
               <br />
               One platform.
             </h1>
             <p className="ds-intro">
-              Connect finance, people, sales and stock. Start with one module
+              Dastute ERP connects finance, purchasing and stock records. Start with one module
               and add AI workflows or hospitality tools as your business grows.
             </p>
             <div className="ds-actions">

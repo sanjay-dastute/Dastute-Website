@@ -1,3 +1,4 @@
+import { TechnologySwarm } from "@/components/TechnologySwarm";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { FaqSection } from "@/components/FaqSection";
@@ -5,28 +6,30 @@ import { FAQS } from "@/lib/faqs";
 import { buildBreadcrumbJsonLd, buildServiceJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import { Icon } from "@/components/Icon";
 
+const pageTitle = "Cloud Migration Services UK | AWS, Azure & Google Cloud | Dastute";
+const pageDescription = "Plan an AWS, Azure or Google Cloud migration. Assess workloads, estimate costs and test cutover and recovery before moving production systems.";
+
 export const Route = createFileRoute("/services/cloud")({
   head: () => ({
     meta: [
-      { title: "Cloud & AWS Migration Services UK | Dastute" },
+      { title: pageTitle },
       {
         name: "description",
         content:
-          "AWS, Azure, and Google Cloud migration, management, and optimisation. Kubernetes, CI/CD, and 99.99% uptime SLAs from Dastute Technologies.",
+          pageDescription,
       },
       { name: "author", content: "Dastute Technologies Limited" },
-      { name: "robots", content: "index, follow" },
       { name: "geo.region", content: "GB" },
       { name: "geo.placename", content: "United Kingdom" },
       { name: "theme-color", content: "#1a56db" },
       {
         property: "og:title",
-        content: "Cloud & AWS Migration Services UK | Dastute",
+        content: pageTitle,
       },
       {
         property: "og:description",
         content:
-          "AWS, Azure, and Google Cloud migration, management, and optimisation. Kubernetes, CI/CD, and 99.99% uptime SLAs from Dastute Technologies.",
+          pageDescription,
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://dastute.co.uk/services/cloud" },
@@ -39,12 +42,12 @@ export const Route = createFileRoute("/services/cloud")({
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:title",
-        content: "Cloud & AWS Migration Services UK | Dastute",
+        content: pageTitle,
       },
       {
         name: "twitter:description",
         content:
-          "AWS, Azure, and Google Cloud migration, management, and optimisation. Kubernetes, CI/CD, and 99.99% uptime SLAs from Dastute Technologies.",
+          pageDescription,
       },
       { name: "twitter:site", content: "@DastuteTech" },
       {
@@ -66,7 +69,7 @@ export const Route = createFileRoute("/services/cloud")({
           buildServiceJsonLd({
             name: "Cloud Services",
             description:
-              "AWS, Azure & Google Cloud migration, management and optimisation. Kubernetes, CI/CD, disaster recovery and 99.99% uptime SLAs from Dastute Technologies Limited.",
+              pageDescription,
             path: "/services/cloud",
           }),
         ),
@@ -99,11 +102,12 @@ function Page() {
             / Cloud Services
           </span>
           <h1 className="text-4xl sm:text-5xl md:text-7xl font-bold tracking-tight leading-[0.95] text-balance max-w-5xl text-white">
-            Cloud migration services UK & AWS infrastructure management.
+            Cloud migration and management for UK businesses
           </h1>
           <p className="mt-8 max-w-3xl text-lg text-slate-300 leading-relaxed">
-            Seamless cloud migration, Kubernetes orchestration, CI/CD pipelines, and multi-cloud management on AWS, Azure, and Google Cloud. We design systems handling 100K+ requests/sec with 99.99% uptime SLAs.
+            We assess which applications to move, estimate running costs and plan migration in stages. Our cloud engineers work with AWS, Microsoft Azure and Google Cloud and test recovery before cutover.
           </p>
+          <Link className="related-guide" to="/resources/cloud-migration-cost-guide">Estimate cloud migration costs ↗</Link>
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
               to="/contact"
@@ -264,7 +268,7 @@ function Page() {
             <div className="glass-card-strong p-8 rounded-3xl accent-top-amber">
               <h3 className="text-2xl font-bold text-slate-900 mb-4">Cloud Security & Compliance</h3>
               <p className="text-muted-foreground text-sm leading-relaxed mb-6">
-                Security is built into every cloud environment we design - not bolted on. We implement zero-trust networking, IAM least-privilege policies, CloudTrail/Security Hub alerting, and compliance controls for ISO 27001, PCI-DSS, HIPAA, and UK Cyber Essentials.
+                We apply least-privilege access, logging and configuration checks. We use AWS, Azure and Google Cloud Well-Architected guidance and relevant CIS Benchmarks to review cloud environments.
               </p>
               <ul className="space-y-2 text-sm text-slate-700">
                 <li className="flex items-center gap-2"><Icon name="fa-check" className="text-amber-500" /> Zero-trust architecture</li>
@@ -373,21 +377,24 @@ function Page() {
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight text-slate-900 mb-4">
               Tools & Technologies
             </h2>
-            <p className="text-muted-foreground">
-              Certified across all major cloud platforms and DevOps toolchains.
-            </p>
+            <p className="text-muted-foreground">Explore the tools behind cloud deployments, monitoring and delivery.</p>
           </div>
-          <div className="flex flex-wrap justify-center gap-3">
-            {[
-              "AWS", "Azure", "GCP", "Kubernetes", "Docker", 
-              "Terraform", "Helm", "GitHub Actions", "ArgoCD", "Istio", 
-              "Prometheus", "Grafana", "Datadog", "Cloudflare"
-            ].map(tool => (
-              <span key={tool} className="px-4 py-2 bg-white border border-border rounded-full text-sm font-medium text-slate-700 shadow-sm">
-                {tool}
-              </span>
-            ))}
-          </div>
+          <TechnologySwarm mode="cloud" items={[
+            ["AWS", "Cloud infrastructure", "aws"],
+            ["Azure", "Cloud hosting", "azure-icon"],
+            ["GCP", "Google cloud services", "google-cloud"],
+            ["Kubernetes", "Container orchestration", "kubernetes"],
+            ["Docker", "Application containers", "docker-icon"],
+            ["Terraform", "Infrastructure as code", "terraform-icon"],
+            ["Helm", "Kubernetes packages", "helm"],
+            ["GitHub Actions", "Build and release automation", "githubactions"],
+            ["ArgoCD", "Deployment from Git", "argo-icon"],
+            ["Istio", "Service networking", "istio"],
+            ["Prometheus", "Metrics collection", "prometheus"],
+            ["Grafana", "Monitoring dashboards", "grafana"],
+            ["Datadog", "Application monitoring", "datadog-icon"],
+            ["Cloudflare", "Edge delivery", "cloudflare-icon"],
+          ]} />
         </div>
       </section>
 

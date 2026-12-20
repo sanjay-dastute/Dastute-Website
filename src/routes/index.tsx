@@ -1,3 +1,4 @@
+import { Credentials } from "@/components/Credentials";
 import { IndustryScenes } from "@/components/ServiceScenes";
 ﻿import { createFileRoute, Link } from "@tanstack/react-router";
 import {
@@ -192,6 +193,7 @@ function Home() {
             <ServiceNetwork />
           </div>
         </section>
+      <Credentials />
         <IndustryScenes />
         <section className="ds-orbit">
           <div className="ds-wrap ds-horizon">

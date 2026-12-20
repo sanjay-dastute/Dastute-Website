@@ -135,7 +135,7 @@ function Page() {
               Beyond the obvious benefit of not suffering a catastrophic ransomware attack, penetration testing is commercially necessary:
             </p>
             <ul>
-              <li><strong>Compliance Frameworks:</strong> ISO 27001, PCI-DSS, and SOC 2 Type II all explicitly require regular penetration testing.</li>
+              <li><strong>Compliance Frameworks:</strong> Testing plans should reflect the risks, controls and assessment scope agreed with the client.</li>
               <li><strong>B2B Enterprise Sales:</strong> If you sell SaaS software to large corporations (like banks or healthcare providers), their procurement teams will demand a recent "Letter of Attestation" from an independent penetration testing firm before signing the contract.</li>
               <li><strong>Cyber Insurance:</strong> Insurers often require proof of testing before underwriting large cyber liability policies.</li>
             </ul>

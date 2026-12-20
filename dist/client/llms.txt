@@ -5,13 +5,27 @@
 ## Canonical
 - Website: https://dastute.co.uk
 
+## Company credentials
+- [Dastute Trust Centre](https://dastute.co.uk/trust-centre): Cyber Essentials certified at the basic level, ICO registered ZC180642, UK company 17019407. Framework mappings and client readiness services are separate from credentials.
+- [ICO registration](https://ico.org.uk/ESDWebPages/Entry/ZC180642)
+- [Companies House](https://find-and-update.company-information.service.gov.uk/company/17019407)
+
 ## Primary Capabilities & Services
 These pages detail Dastute's core technology and service offerings.
 - [Enterprise Software Products](https://dastute.co.uk/products): Dastute Enterprise Platform including Dastute ERP, HRMS, CRM, WMS, and AI Agents.
 - [Managed IT Services](https://dastute.co.uk/services/managed-it): 24/7 proactive IT support, network monitoring, and helpdesk.
-- [Cyber Security Services](https://dastute.co.uk/services/cyber-security): Penetration testing, SOC, ISO 27001 readiness, and Cyber Essentials Plus compliance.
+- [Cyber Security Services](https://dastute.co.uk/services/cyber-security): Penetration testing, SOC, ISO 27001 readiness, and Cyber Essentials readiness support.
 - [Cloud Services](https://dastute.co.uk/services/cloud): Cloud migration, architecture, and management on AWS, Azure, and Google Cloud.
 - [Custom Software Development](https://dastute.co.uk/services/custom-software): Secure, scalable engineering for web and mobile.
+
+- [Digital marketing agency in London](https://dastute.co.uk/marketing): Branding, SEO and marketing plans.
+- [ERP implementation and integration for UK businesses](https://dastute.co.uk/services/erp)
+- [IT consultancy and virtual CIO services in London](https://dastute.co.uk/services/consulting)
+- [Business networks and managed WiFi](https://dastute.co.uk/services/network)
+- [Website and web application development](https://dastute.co.uk/services/web-development)
+- [Mobile app development for iOS and Android](https://dastute.co.uk/services/mobile)
+- [Blockchain development and smart contracts](https://dastute.co.uk/services/blockchain)
+- [IT staffing and technology recruitment in London](https://dastute.co.uk/services/it-staffing)
 
 ## Buying guides and examples
 - [IT support costs](https://dastute.co.uk/pricing): Pricing models and hypothetical calculations. Contact Dastute for current rates.
