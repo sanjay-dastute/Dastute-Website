@@ -60,10 +60,6 @@ export const Route = createFileRoute("/services/custom-software")({
         rel: "canonical",
         href: "https://dastute.co.uk/services/custom-software",
       },
-      { rel: "icon", href: "/favicon-32x32.png", type: "image/png" },
-      { rel: "icon", href: "/favicon-16x16.png", type: "image/png" },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
-      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
     scripts: [
       {

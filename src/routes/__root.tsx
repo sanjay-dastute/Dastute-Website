@@ -140,10 +140,11 @@ export const Route = createRootRoute(
       ],
       links: [
         { rel: "preload", href: "/jakarta-latin.woff2", as: "font", type:"font/woff2", crossOrigin:"anonymous" },
-        { rel: "icon", href: "/favicon.ico" },
-        { rel: "icon", href: "/favicon-32x32.png", type: "image/png" },
-        { rel: "icon", href: "/favicon-16x16.png", type: "image/png" },
-        { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
+        { rel: "icon", href: "/favicon.ico?v=2", sizes: "16x16 32x32 48x48 64x64" },
+        { rel: "icon", href: "/favicon-16x16.png?v=2", sizes: "16x16", type: "image/png" },
+        { rel: "icon", href: "/favicon-32x32.png?v=2", sizes: "32x32", type: "image/png" },
+        { rel: "icon", href: "/favicon.svg", sizes: "any", type: "image/svg+xml" },
+        { rel: "apple-touch-icon", href: "/apple-touch-icon.png?v=2", sizes: "180x180" },
         { rel: "preconnect", href: "https://fonts.googleapis.com" },
         {
           rel: "preconnect",
