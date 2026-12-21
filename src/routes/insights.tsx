@@ -1,7 +1,6 @@
 ﻿import { createFileRoute, Link } from "@tanstack/react-router";
 import { SiteLayout } from "@/components/SiteLayout";
 import { buildStandardPageHead } from "@/lib/seo";
-import { ArticleDirectory } from "@/components/ArticleDirectory";
 
 export const Route = createFileRoute("/insights")({
   head: () =>
@@ -9,7 +8,7 @@ export const Route = createFileRoute("/insights")({
       path: "/insights",
       title: "IT Buying Guides and Business Technology Insights | Dastute",
       description:
-        "Compare IT support models, plan an ERP demonstration and prepare a marketing brief. Read recent articles from Dastute Technologies Limited.",
+        "Practical buying checklists for IT support, ERP and marketing. Define your requirements, compare proposals and agree how success will be measured.",
     }),
   component: () => (
     <SiteLayout>
@@ -48,7 +47,46 @@ export const Route = createFileRoute("/insights")({
           </li>
         </ul>
       </section>
-      <ArticleDirectory latest />
+      <section className="ds-wrap py-16" data-no-reveal>
+        <h2 className="text-3xl font-semibold">Before you request proposals</h2>
+        <ol className="mt-8 space-y-6 list-decimal pl-6 text-slate-300">
+          <li>
+            <h3 className="text-xl font-semibold text-white">
+              Define the problem and its impact
+            </h3>
+            <p>
+              List the people, systems and sites affected. Record what is
+              failing today and which work is delayed, repeated or put at risk.
+            </p>
+          </li>
+          <li>
+            <h3 className="text-xl font-semibold text-white">
+              Give each supplier the same brief
+            </h3>
+            <p>
+              Share your requirements, budget range, deadlines and constraints.
+              Ask each supplier to separate setup, recurring costs, licences and
+              exclusions.
+            </p>
+          </li>
+          <li>
+            <h3 className="text-xl font-semibold text-white">
+              Agree the acceptance checks
+            </h3>
+            <p>
+              Choose the checks that will demonstrate the work is complete, name
+              the person who signs it off and agree what happens if a check
+              fails.
+            </p>
+          </li>
+        </ol>
+        <div className="ds-actions mt-8">
+          <Link className="ds-button" to="/project-estimator">
+            Request a scoped quote ↗
+          </Link>
+          <Link to="/blog">Browse the Blog article library ↗</Link>
+        </div>
+      </section>
     </SiteLayout>
   ),
 });

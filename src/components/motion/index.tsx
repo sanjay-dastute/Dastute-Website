@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
 import {
   motion,
   useMotionValue,
@@ -102,14 +102,17 @@ export function SplitWords({ text, className, delay = 0 }: { text: string; class
   return (
     <span>
       {words.map((word, i) => (
-        <span key={i} className="word-unit">
-          <span className="split-word">
-            {/* Gradient classes go on each word: background-clip breaks across inline-blocks */}
-            <span className={className} style={{ animationDelay: `${delay + i * 0.06}s` }}>
-              {word}
+        <Fragment key={i}>
+          {i > 0 ? " " : null}
+          <span className="word-unit">
+            <span className="split-word">
+              {/* Gradient classes go on each word: background-clip breaks across inline-blocks */}
+              <span className={className} style={{ animationDelay: `${delay + i * 0.06}s` }}>
+                {word}
+              </span>
             </span>
-          </span>{i < words.length - 1 ? " " : null}
-        </span>
+          </span>
+        </Fragment>
       ))}
     </span>
   );

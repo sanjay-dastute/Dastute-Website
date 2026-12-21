@@ -1,6 +1,6 @@
 import { Credentials } from "@/components/Credentials";
 import { IndustryScenes } from "@/components/ServiceScenes";
-﻿import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -255,7 +255,7 @@ function Home() {
                 plan the move.
               </p>
               <Link className="ds-text" to="/case-studies">
-                More project examples <ArrowRight size={18} />
+                See client outcomes <ArrowRight size={18} />
               </Link>
               <a className="ds-text" href="mailto:contact@dastute.co.uk?subject=UK%20supplier%20reference%20request">Ask about UK client references <ArrowRight size={18} /></a>
             </div>

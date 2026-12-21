@@ -114,7 +114,7 @@ function MarketingPage() {
               / Creative Practice
             </span>
             <h1 className="text-5xl md:text-6xl font-bold tracking-tight leading-[1] text-balance max-w-4xl text-white">
-              <SplitWords text="Digital marketing agency" />
+              <SplitWords text="Digital marketing agency" />{" "}
               <br />
               <SplitWords className="text-gradient-primary" text="in London" delay={0.3} />
             </h1>

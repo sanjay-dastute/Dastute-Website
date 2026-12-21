@@ -36,7 +36,7 @@ function PrivacyPolicyPage() {
           Privacy Policy
         </h1>
         <p className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mb-16">
-          Last updated: 1 January 2026
+          Last updated: <time dateTime="2026-12-21">21 December 2026</time>
         </p>
       
         </div>
