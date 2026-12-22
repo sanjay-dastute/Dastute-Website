@@ -22,6 +22,7 @@ import {
   Bot,
   Handshake,
   Hotel,
+  ShoppingCart,
   PackageOpen,
   Users,
 } from "lucide-react";
@@ -32,76 +33,23 @@ import {
   buildSoftwareAppJsonLd,
   buildFaqJsonLd,
 } from "@/lib/seo";
+import { PRODUCTS as PRODUCT_LIST } from "@/lib/products";
 
-const MODULES = [
-  {
-    name: "Dastute ERP",
-    eyebrow: "Finance and inventory",
-    text: "Follow a purchase from requisition to payment. Check available stock before ordering, route approvals to the right person and match invoices to receipts.",
-    benefits: [
-      "Centralized financial and procurement workflows",
-      "Better inventory accuracy and supply-chain visibility",
-      "Improved traceability for regulated operations",
-    ],
-  },
-  {
-    name: "Dastute HRMS",
-    eyebrow: "People and payroll",
-    text: "Keep employee records, changes to pay and manager approvals together. Control who can access sensitive information and see what changed before payroll runs.",
-    benefits: [
-      "Centralized employee data with role-based access controls",
-      "Payroll integrity and accountable approval workflows",
-      "Better audit readiness for HR and compliance teams",
-    ],
-  },
-  {
-    name: "Dastute CRM",
-    eyebrow: "Sales and customer relationships",
-    text: "See a customer’s enquiries, conversations and next action in one record. Assign each opportunity to a colleague and track progress from first contact to renewal.",
-    benefits: [
-      "Unified customer records across sales and service functions",
-      "Consent-aware workflows and stronger privacy management",
-      "Better lifecycle visibility from lead to account growth",
-    ],
-  },
-  {
-    name: "Dastute WMS",
-    eyebrow: "Warehouse operations",
-    text: "Track stock from arrival through storage, picking and dispatch. Check discrepancies against movement records and help staff find the right items.",
-    benefits: [
-      "Multi-location inventory visibility and control",
-      "Traceable stock movements with auditable records",
-      "Better fulfilment coordination and warehouse execution",
-    ],
-  },
-  {
-    name: "Dastute AI Agents",
-    eyebrow: "AI workflow automation",
-    text: "Use AI agents to sort incoming requests, retrieve relevant records and prepare a response. Route exceptions to your team for review.",
-    benefits: [
-      "Controlled AI usage within enterprise-defined boundaries",
-      "Better governance for prompts, outputs, and access",
-      "Safer adoption of AI for regulated workflows",
-    ],
-  },
-  {
-    name: "Dastute Hospitality",
-    eyebrow: "Guest and hotel operations",
-    text: "Connect reservations, guest records and point of sale activity. Help reception and service teams coordinate a stay from check-in to the final bill.",
-    benefits: [
-      "Connected PMS and POS operations",
-      "Better guest profile visibility and service coordination",
-      "Secure revenue workflows and transaction oversight",
-    ],
-  },
-];
+const MODULES = PRODUCT_LIST.map((p) => ({
+  name: p.name,
+  eyebrow: p.headline,
+  summary: p.headline + ".",
+  text: p.intro,
+  benefits: [...p.benefits.slice(0, 3), `AI features: ${p.ai[0][0]} and more`],
+  href: "/products/" + p.slug,
+}));
 
 export const Route = createFileRoute("/products")({
   head: () => ({
     ...buildStandardPageHead({
       title: "ERP Software UK | CRM, HRMS & Warehouse Management | Dastute",
       description:
-        "Compare ERP software for UK businesses, CRM, HRMS, warehouse management, hospitality software and AI agents. Explore six modules and request a demo.",
+        "Compare ERP software for UK businesses, CRM, HRMS, warehouse management, hospitality software, e-commerce and AI agents. Explore seven modules and request a demo.",
       path: "/products",
     }),
     scripts: [
@@ -116,7 +64,7 @@ export const Route = createFileRoute("/products")({
             path: "/products",
             name: "Enterprise Software Products - Dastute Technologies",
             description:
-              "Security-first enterprise software modules including ERP, HRMS, CRM, WMS, AI Agents, and Hospitality.",
+              "Security-first enterprise software modules including ERP, HRMS, CRM, WMS, Commerce, AI Agents, and Hospitality.",
           }),
         ),
       },
@@ -136,7 +84,7 @@ export const Route = createFileRoute("/products")({
             name: mod.name,
             description: mod.text,
             applicationCategory: "BusinessApplication",
-            path: `/products#${mod.name.toLowerCase().replace(/\s+/g, "-")}`,
+            path: mod.href,
           }),
         ),
       })),
@@ -197,7 +145,7 @@ function ProductsPage() {
   return (
     <SiteLayout>
       <section className="section-hero-dark">
-        <div className="relative px-6 py-24 md:py-28 max-w-7xl mx-auto grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
+        <div className="relative max-w-7xl mx-auto grid gap-12 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
           <div>
             <span className="ds-kicker">Enterprise software</span>
             <h1 className="ds-title">
@@ -206,8 +154,9 @@ function ProductsPage() {
               One platform.
             </h1>
             <p className="ds-intro">
-              Dastute ERP connects finance, purchasing and stock records. Start with one module
-              and add AI workflows or hospitality tools as your business grows.
+              Start with one module. Add more when your business is ready. Built and customised
+              by Dastute for every business sector, with AI features in every module and no
+              per-user software licence lock-in.
             </p>
             <div className="ds-actions">
               <a className="ds-button" href="#modules">
@@ -228,10 +177,10 @@ function ProductsPage() {
         kind="modules"
         items={MODULES.map((item, i) => ({
           ...item,
-          icon: [BarChart3, Users, Handshake, PackageOpen, Bot, Hotel][i],
+          icon: [BarChart3, Users, Handshake, PackageOpen, ShoppingCart, Bot, Hotel][i],
         }))}
       />
-      <section className="px-6 py-20 max-w-7xl mx-auto">
+      <section className="py-20 max-w-7xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-6">
           Why use one platform?
         </h2>
@@ -296,7 +245,7 @@ function ProductsPage() {
         </div>
       </section>
 
-      <section className="section-dark px-6 py-20 sm:py-24">
+      <section className="section-dark py-20 sm:py-24">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
             <div>
@@ -316,7 +265,7 @@ function ProductsPage() {
         </div>
       </section>
 
-      <section className="px-6 py-20 sm:py-24">
+      <section className="py-20 sm:py-24">
         <div className="max-w-7xl mx-auto">
           <div className="mx-auto max-w-4xl text-center">
             <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-600">
@@ -346,7 +295,7 @@ function ProductsPage() {
         </div>
       </section>
 
-      <section className="future-section px-6 py-24 sm:py-32">
+      <section className="future-section py-24 sm:py-32">
         <div className="relative max-w-5xl mx-auto text-center">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-blue-300">
             / The road ahead
@@ -366,7 +315,7 @@ function ProductsPage() {
         </div>
       </section>
 
-      <section id="faq" className="px-6 py-20 sm:py-24 max-w-7xl mx-auto">
+      <section id="faq" className="py-20 sm:py-24 max-w-7xl mx-auto">
         <ProductFaq items={FAQ_ITEMS} />
       </section>
     </SiteLayout>

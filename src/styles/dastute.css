@@ -1408,7 +1408,7 @@
   ) {
   color: #dceafa;
 }
-.site-ambient main :is(.ab-phone, .ab-chip, .cr-role-desc, .ab-status.is-open) {
+.site-ambient main :is(.ab-phone, .cr-role-desc, .ab-status.is-open) {
   color: #82bdff;
 }
 .site-ambient main .text-rose-900 {

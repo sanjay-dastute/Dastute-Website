@@ -60,6 +60,13 @@ import { Route as ResourcesCloudMigrationCostGuideRouteImport } from './routes/r
 import { Route as ResourcesBlockchainSupplyChainRouteImport } from './routes/resources/blockchain-supply-chain'
 import { Route as ResourcesBcdrGuideRouteImport } from './routes/resources/bcdr-guide'
 import { Route as ResourcesAiAgentsEnterpriseGuideRouteImport } from './routes/resources/ai-agents-enterprise-guide'
+import { Route as ProductsWmsRouteImport } from './routes/products_.wms'
+import { Route as ProductsHrmsRouteImport } from './routes/products_.hrms'
+import { Route as ProductsHospitalityRouteImport } from './routes/products_.hospitality'
+import { Route as ProductsErpRouteImport } from './routes/products_.erp'
+import { Route as ProductsCrmRouteImport } from './routes/products_.crm'
+import { Route as ProductsCommerceRouteImport } from './routes/products_.commerce'
+import { Route as ProductsAiAgentsRouteImport } from './routes/products_.ai-agents'
 import { Route as IndustriesManufacturingRouteImport } from './routes/industries/manufacturing'
 import { Route as IndustriesHealthcareRouteImport } from './routes/industries/healthcare'
 import { Route as IndustriesFintechRouteImport } from './routes/industries/fintech'
@@ -333,6 +340,41 @@ const ResourcesAiAgentsEnterpriseGuideRoute =
     path: '/resources/ai-agents-enterprise-guide',
     getParentRoute: () => rootRouteImport,
   } as any)
+const ProductsWmsRoute = ProductsWmsRouteImport.update({
+  id: '/products_/wms',
+  path: '/products/wms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsHrmsRoute = ProductsHrmsRouteImport.update({
+  id: '/products_/hrms',
+  path: '/products/hrms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsHospitalityRoute = ProductsHospitalityRouteImport.update({
+  id: '/products_/hospitality',
+  path: '/products/hospitality',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsErpRoute = ProductsErpRouteImport.update({
+  id: '/products_/erp',
+  path: '/products/erp',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsCrmRoute = ProductsCrmRouteImport.update({
+  id: '/products_/crm',
+  path: '/products/crm',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsCommerceRoute = ProductsCommerceRouteImport.update({
+  id: '/products_/commerce',
+  path: '/products/commerce',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductsAiAgentsRoute = ProductsAiAgentsRouteImport.update({
+  id: '/products_/ai-agents',
+  path: '/products/ai-agents',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndustriesManufacturingRoute = IndustriesManufacturingRouteImport.update({
   id: '/industries/manufacturing',
   path: '/industries/manufacturing',
@@ -394,6 +436,13 @@ export interface FileRoutesByFullPath {
   '/industries/fintech': typeof IndustriesFintechRoute
   '/industries/healthcare': typeof IndustriesHealthcareRoute
   '/industries/manufacturing': typeof IndustriesManufacturingRoute
+  '/products/ai-agents': typeof ProductsAiAgentsRoute
+  '/products/commerce': typeof ProductsCommerceRoute
+  '/products/crm': typeof ProductsCrmRoute
+  '/products/erp': typeof ProductsErpRoute
+  '/products/hospitality': typeof ProductsHospitalityRoute
+  '/products/hrms': typeof ProductsHrmsRoute
+  '/products/wms': typeof ProductsWmsRoute
   '/resources/ai-agents-enterprise-guide': typeof ResourcesAiAgentsEnterpriseGuideRoute
   '/resources/bcdr-guide': typeof ResourcesBcdrGuideRoute
   '/resources/blockchain-supply-chain': typeof ResourcesBlockchainSupplyChainRoute
@@ -453,6 +502,13 @@ export interface FileRoutesByTo {
   '/industries/fintech': typeof IndustriesFintechRoute
   '/industries/healthcare': typeof IndustriesHealthcareRoute
   '/industries/manufacturing': typeof IndustriesManufacturingRoute
+  '/products/ai-agents': typeof ProductsAiAgentsRoute
+  '/products/commerce': typeof ProductsCommerceRoute
+  '/products/crm': typeof ProductsCrmRoute
+  '/products/erp': typeof ProductsErpRoute
+  '/products/hospitality': typeof ProductsHospitalityRoute
+  '/products/hrms': typeof ProductsHrmsRoute
+  '/products/wms': typeof ProductsWmsRoute
   '/resources/ai-agents-enterprise-guide': typeof ResourcesAiAgentsEnterpriseGuideRoute
   '/resources/bcdr-guide': typeof ResourcesBcdrGuideRoute
   '/resources/blockchain-supply-chain': typeof ResourcesBlockchainSupplyChainRoute
@@ -513,6 +569,13 @@ export interface FileRoutesById {
   '/industries/fintech': typeof IndustriesFintechRoute
   '/industries/healthcare': typeof IndustriesHealthcareRoute
   '/industries/manufacturing': typeof IndustriesManufacturingRoute
+  '/products_/ai-agents': typeof ProductsAiAgentsRoute
+  '/products_/commerce': typeof ProductsCommerceRoute
+  '/products_/crm': typeof ProductsCrmRoute
+  '/products_/erp': typeof ProductsErpRoute
+  '/products_/hospitality': typeof ProductsHospitalityRoute
+  '/products_/hrms': typeof ProductsHrmsRoute
+  '/products_/wms': typeof ProductsWmsRoute
   '/resources/ai-agents-enterprise-guide': typeof ResourcesAiAgentsEnterpriseGuideRoute
   '/resources/bcdr-guide': typeof ResourcesBcdrGuideRoute
   '/resources/blockchain-supply-chain': typeof ResourcesBlockchainSupplyChainRoute
@@ -574,6 +637,13 @@ export interface FileRouteTypes {
     | '/industries/fintech'
     | '/industries/healthcare'
     | '/industries/manufacturing'
+    | '/products/ai-agents'
+    | '/products/commerce'
+    | '/products/crm'
+    | '/products/erp'
+    | '/products/hospitality'
+    | '/products/hrms'
+    | '/products/wms'
     | '/resources/ai-agents-enterprise-guide'
     | '/resources/bcdr-guide'
     | '/resources/blockchain-supply-chain'
@@ -633,6 +703,13 @@ export interface FileRouteTypes {
     | '/industries/fintech'
     | '/industries/healthcare'
     | '/industries/manufacturing'
+    | '/products/ai-agents'
+    | '/products/commerce'
+    | '/products/crm'
+    | '/products/erp'
+    | '/products/hospitality'
+    | '/products/hrms'
+    | '/products/wms'
     | '/resources/ai-agents-enterprise-guide'
     | '/resources/bcdr-guide'
     | '/resources/blockchain-supply-chain'
@@ -692,6 +769,13 @@ export interface FileRouteTypes {
     | '/industries/fintech'
     | '/industries/healthcare'
     | '/industries/manufacturing'
+    | '/products_/ai-agents'
+    | '/products_/commerce'
+    | '/products_/crm'
+    | '/products_/erp'
+    | '/products_/hospitality'
+    | '/products_/hrms'
+    | '/products_/wms'
     | '/resources/ai-agents-enterprise-guide'
     | '/resources/bcdr-guide'
     | '/resources/blockchain-supply-chain'
@@ -752,6 +836,13 @@ export interface RootRouteChildren {
   IndustriesFintechRoute: typeof IndustriesFintechRoute
   IndustriesHealthcareRoute: typeof IndustriesHealthcareRoute
   IndustriesManufacturingRoute: typeof IndustriesManufacturingRoute
+  ProductsAiAgentsRoute: typeof ProductsAiAgentsRoute
+  ProductsCommerceRoute: typeof ProductsCommerceRoute
+  ProductsCrmRoute: typeof ProductsCrmRoute
+  ProductsErpRoute: typeof ProductsErpRoute
+  ProductsHospitalityRoute: typeof ProductsHospitalityRoute
+  ProductsHrmsRoute: typeof ProductsHrmsRoute
+  ProductsWmsRoute: typeof ProductsWmsRoute
   ResourcesAiAgentsEnterpriseGuideRoute: typeof ResourcesAiAgentsEnterpriseGuideRoute
   ResourcesBcdrGuideRoute: typeof ResourcesBcdrGuideRoute
   ResourcesBlockchainSupplyChainRoute: typeof ResourcesBlockchainSupplyChainRoute
@@ -1142,6 +1233,55 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResourcesAiAgentsEnterpriseGuideRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/products_/wms': {
+      id: '/products_/wms'
+      path: '/products/wms'
+      fullPath: '/products/wms'
+      preLoaderRoute: typeof ProductsWmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products_/hrms': {
+      id: '/products_/hrms'
+      path: '/products/hrms'
+      fullPath: '/products/hrms'
+      preLoaderRoute: typeof ProductsHrmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products_/hospitality': {
+      id: '/products_/hospitality'
+      path: '/products/hospitality'
+      fullPath: '/products/hospitality'
+      preLoaderRoute: typeof ProductsHospitalityRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products_/erp': {
+      id: '/products_/erp'
+      path: '/products/erp'
+      fullPath: '/products/erp'
+      preLoaderRoute: typeof ProductsErpRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products_/crm': {
+      id: '/products_/crm'
+      path: '/products/crm'
+      fullPath: '/products/crm'
+      preLoaderRoute: typeof ProductsCrmRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products_/commerce': {
+      id: '/products_/commerce'
+      path: '/products/commerce'
+      fullPath: '/products/commerce'
+      preLoaderRoute: typeof ProductsCommerceRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/products_/ai-agents': {
+      id: '/products_/ai-agents'
+      path: '/products/ai-agents'
+      fullPath: '/products/ai-agents'
+      preLoaderRoute: typeof ProductsAiAgentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/industries/manufacturing': {
       id: '/industries/manufacturing'
       path: '/industries/manufacturing'
@@ -1216,6 +1356,13 @@ const rootRouteChildren: RootRouteChildren = {
   IndustriesFintechRoute: IndustriesFintechRoute,
   IndustriesHealthcareRoute: IndustriesHealthcareRoute,
   IndustriesManufacturingRoute: IndustriesManufacturingRoute,
+  ProductsAiAgentsRoute: ProductsAiAgentsRoute,
+  ProductsCommerceRoute: ProductsCommerceRoute,
+  ProductsCrmRoute: ProductsCrmRoute,
+  ProductsErpRoute: ProductsErpRoute,
+  ProductsHospitalityRoute: ProductsHospitalityRoute,
+  ProductsHrmsRoute: ProductsHrmsRoute,
+  ProductsWmsRoute: ProductsWmsRoute,
   ResourcesAiAgentsEnterpriseGuideRoute: ResourcesAiAgentsEnterpriseGuideRoute,
   ResourcesBcdrGuideRoute: ResourcesBcdrGuideRoute,
   ResourcesBlockchainSupplyChainRoute: ResourcesBlockchainSupplyChainRoute,

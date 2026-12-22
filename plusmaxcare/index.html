@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="slides-format" content="viewport" />
-    <title>PlusMax Care - OS — Product Proposal</title>
+    <title>PlusMax Care - OS - Product Proposal</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -83,8 +83,9 @@
         position: relative;
         z-index: 2;
         width: 100%;
-        max-width: 1180px;
-        padding: clamp(1.5rem, 4vw, 3.5rem);
+        max-width: min(91.67%, 1320px);
+        margin: auto;
+        padding: clamp(2rem, 4vw, 3.5rem) 0 7rem;
       }
       .nav-controls {
         position: fixed;
@@ -325,16 +326,15 @@
           opacity: 1;
           transform: none;
         }
-        .slide + .slide {
+        .slide:not(.active) {
           display: none;
         }
-        .slide.active + .slide,
         .slide.active {
           display: block;
         }
         .slide > .content {
-          max-width: 100%;
-          padding: 1.25rem;
+          max-width: 88%;
+          padding: 2rem 0 6rem;
         }
 
         /* Nav controls - fixed at bottom */
@@ -508,6 +508,9 @@
         }
       }
 
+      @media (min-width: 769px) and (max-width: 1080px) {
+        .slide[data-slide="1"] .content > .grid { grid-template-columns: 1fr; }
+      }
       @media (max-width: 480px) {
         .slide .grid.grid-cols-5 {
           grid-template-columns: repeat(2, 1fr) !important;
@@ -522,9 +525,7 @@
           gap: 6px;
           padding: 6px 10px;
         }
-        .slide-dots {
-          gap: 5px;
-        }
+        .slide-dots { display: none; }
       }
     </style>
   </head>
@@ -886,7 +887,7 @@
           <div class="panel p-6 mt-8 reveal">
             <p class="text-xl text-center text-text-secondary">
               PlusMax Care - OS is purpose-engineered for multi-specialty,
-              multi-branch, AI-enabled healthcare operations—not retrofitted
+              multi-branch, AI-enabled healthcare operations - not retrofitted
               into them.
             </p>
           </div>
@@ -999,7 +1000,7 @@
           <div class="space-y-5 mt-10">
             <div class="panel p-6 reveal">
               <div class="text-sm tracking-[0.2em] uppercase text-accent-1">
-                Layer 4 — AI cognition
+                Layer 4 - AI cognition
               </div>
               <div class="text-2xl font-semibold mt-1">
                 PlusMind Intelligence Engine
@@ -1011,7 +1012,7 @@
             </div>
             <div class="panel p-6 reveal">
               <div class="text-sm tracking-[0.2em] uppercase text-[#c08020]">
-                Layer 3 — Clinical & academic core
+                Layer 3 - Clinical & academic core
               </div>
               <div class="text-2xl font-semibold mt-1">
                 EMR, IPD, Lab, Radiology, OT, Medical College LMS
@@ -1022,7 +1023,7 @@
             </div>
             <div class="panel p-6 reveal">
               <div class="text-sm tracking-[0.2em] uppercase text-[#2266bb]">
-                Layer 2 — Business operations
+                Layer 2 - Business operations
               </div>
               <div class="text-2xl font-semibold mt-1">
                 Billing, Pharmacy, HR, Payroll, Command Centre, Patient App
@@ -1033,7 +1034,7 @@
             </div>
             <div class="panel p-6 reveal">
               <div class="text-sm tracking-[0.2em] uppercase text-[#22aa66]">
-                Layer 1 — Secure cloud foundation
+                Layer 1 - Secure cloud foundation
               </div>
               <div class="text-2xl font-semibold mt-1">
                 AWS India, zero-trust security, offline mode, high availability
@@ -1225,17 +1226,17 @@
           <div class="grid grid-cols-3 gap-5 mt-10">
             <div class="metric p-6 reveal">
               <div class="text-xl font-semibold">Sepsis early warning</div>
-              <div class="kpi mt-3">4–6h</div>
+              <div class="kpi mt-3">4-6h</div>
               <div class="text-text-muted">Earlier detection window</div>
             </div>
             <div class="metric p-6 reveal">
               <div class="text-xl font-semibold">Bed demand forecast</div>
-              <div class="kpi mt-3">24–48h</div>
+              <div class="kpi mt-3">24-48h</div>
               <div class="text-text-muted">Ahead visibility</div>
             </div>
             <div class="metric p-6 reveal">
               <div class="text-xl font-semibold">Revenue leakage AI</div>
-              <div class="kpi mt-3">₹25–50L</div>
+              <div class="kpi mt-3">₹25-50L</div>
               <div class="text-text-muted">Recovered per quarter potential</div>
             </div>
             <div class="metric p-6 reveal">
@@ -1384,7 +1385,7 @@
               </div>
               <ul class="mt-4 space-y-3 text-text-secondary">
                 <li>Live bed board across the network</li>
-                <li>24–48 hour AI bed forecasting</li>
+                <li>24-48 hour AI bed forecasting</li>
                 <li>Specialized ICU dashboards</li>
                 <li>
                   Digital medication administration and discharge planning
@@ -1442,7 +1443,7 @@
           <div class="grid grid-cols-[1fr_1fr] gap-8 mt-10">
             <div>
               <div class="panel p-8 reveal">
-                <div class="kpi text-center">₹25–50L</div>
+                <div class="kpi text-center">₹25-50L</div>
                 <div class="text-center text-text-secondary text-xl mt-3">
                   Potential first-quarter recovery from revenue leakage AI alone
                 </div>
@@ -1598,7 +1599,7 @@
               <div class="timeline-line"></div>
               <div class="timeline-dot absolute left-[15px] top-7"></div>
               <div class="text-sm uppercase tracking-[0.2em] text-accent-1">
-                Month 1–2
+                Month 1-2
               </div>
               <div class="text-2xl font-semibold mt-1">
                 Foundation & discovery
@@ -1614,7 +1615,7 @@
                 class="timeline-dot absolute left-[15px] top-7 bg-orange-500"
               ></div>
               <div class="text-sm uppercase tracking-[0.2em] text-orange-400">
-                Month 3–5
+                Month 3-5
               </div>
               <div class="text-2xl font-semibold mt-1">
                 Pilot go-live at Salem
@@ -1630,7 +1631,7 @@
                 class="timeline-dot absolute left-[15px] top-7 bg-green-500"
               ></div>
               <div class="text-sm uppercase tracking-[0.2em] text-green-400">
-                Month 6–7
+                Month 6-7
               </div>
               <div class="text-2xl font-semibold mt-1">
                 Advanced modules activation
@@ -1645,7 +1646,7 @@
                 class="timeline-dot absolute left-[15px] top-7 bg-blue-500"
               ></div>
               <div class="text-sm uppercase tracking-[0.2em] text-blue-400">
-                Month 8–9
+                Month 8-9
               </div>
               <div class="text-2xl font-semibold mt-1">
                 Network expansion & intelligence
@@ -1692,13 +1693,13 @@
           <div class="grid grid-cols-[1fr_.8fr_1fr] gap-6 mt-10 items-center">
             <div class="grid gap-4">
               <div class="panel p-5 reveal">
-                <div class="text-3xl font-display text-accent-1">₹25–50L</div>
+                <div class="text-3xl font-display text-accent-1">₹25-50L</div>
                 <div class="text-text-muted mt-2">
                   Quarter-one revenue leakage recovery potential
                 </div>
               </div>
               <div class="panel p-5 reveal">
-                <div class="text-3xl font-display text-accent-1">₹15–30L</div>
+                <div class="text-3xl font-display text-accent-1">₹15-30L</div>
                 <div class="text-text-muted mt-2">
                   Annual pharmacy waste savings potential
                 </div>
@@ -2032,6 +2033,8 @@
         if (prev) prev.classList.remove("active");
         if (next) {
           next.classList.add("active");
+          next.scrollTop = 0;
+          window.scrollTo(0, 0);
           animateSlide(next);
         }
         current = n;

@@ -248,7 +248,7 @@ export function SiteLayout({ children }: { children: ReactNode }) {
       <MotionRoot />
       <ScrollProgress />
       <SiteNav />
-      <main id="main" tabIndex={-1} className="overflow-x-clip">
+      <main id="main" tabIndex={-1} className="overflow-x-clip" data-products={pathname === "/products" ? "overview" : pathname.startsWith("/products/") ? "detail" : undefined}>
         {children}
         {pathname.startsWith("/services/") && (
           <section className="ds-wrap map-related" data-no-reveal>

@@ -9,7 +9,7 @@ const PILLARS = [
     name: "Synthetic Media",
     tag: "Deepfakes · Voice Clones · Generated Images",
     blurb:
-      "Forensic-grade analysis across video, image, and audio — including live streams, not just uploaded files.",
+      "Forensic-grade analysis across video, image, and audio - including live streams, not just uploaded files.",
     signals: [
       "Face-swap forensics",
       "Voice-clone forensics",
@@ -51,7 +51,7 @@ const PILLARS = [
     name: "Criminal Signals",
     tag: "Trafficking · Fraud · Radicalisation",
     blurb:
-      "Signal-fusion layer that surfaces organised criminal activity hidden within ordinary platform traffic — ethically reviewed before any escalation.",
+      "Signal-fusion layer that surfaces organised criminal activity hidden within ordinary platform traffic - ethically reviewed before any escalation.",
     signals: [
       "Trafficking lexicons",
       "Romance & investment fraud",
@@ -98,22 +98,22 @@ const MOAT = [
   {
     k: "02",
     t: "Compound Threat Scoring",
-    d: "Single-signal alerts mean noise. DeepShield escalates only when the graph shows convergence across multiple pillars — dramatically higher signal, dramatically fewer false positives.",
+    d: "Single-signal alerts mean noise. DeepShield escalates only when the graph shows convergence across multiple pillars - dramatically higher signal, dramatically fewer false positives.",
   },
   {
     k: "03",
     t: "Model Attribution",
-    d: "We don't just say content is synthetic. We identify the family of the generator that produced it — linking separate incidents back to shared adversary infrastructure.",
+    d: "We don't just say content is synthetic. We identify the family of the generator that produced it - linking separate incidents back to shared adversary infrastructure.",
   },
   {
     k: "04",
     t: "Forensic Evidence by Default",
-    d: "Every decision is cryptographically anchored the moment it is made. Our output is admissible evidence — not a dashboard screenshot.",
+    d: "Every decision is cryptographically anchored the moment it is made. Our output is admissible evidence - not a dashboard screenshot.",
   },
   {
     k: "05",
     t: "Native-Language at Core",
-    d: "40+ languages modelled natively, not machine-translated. Non-English manipulation is not a footnote — it is where most of the action is.",
+    d: "40+ languages modelled natively, not machine-translated. Non-English manipulation is not a footnote - it is where most of the action is.",
   },
   {
     k: "06",
@@ -138,7 +138,7 @@ const METRICS = [
   { v: "6", u: "regulatory regimes", l: "evidence-package ready" },
 ];
 
-/* Scan subjects — each has a synthetic SVG face + ground truth */
+/* Scan subjects - each has a synthetic SVG face + ground truth */
 const SUBJECTS = [
   {
     id: "SBJ-A41",
@@ -225,7 +225,7 @@ function SyntheticFace({ variant = "f1", hue = 200 }) {
       </defs>
     </>
   );
-  // 6 variants — different head/hair/jaw
+  // 6 variants - different head/hair/jaw
   const V = {
     f1: (
       <>
@@ -519,7 +519,7 @@ function FaceScanner() {
       </div>
 
       <div className="scanner-grid">
-        {/* LEFT — face stage */}
+        {/* LEFT - face stage */}
         <div
           style={{
             position: "relative",
@@ -734,7 +734,7 @@ function FaceScanner() {
           </div>
         </div>
 
-        {/* RIGHT — telemetry */}
+        {/* RIGHT - telemetry */}
         <div
           style={{
             padding: "18px 20px",
@@ -1009,9 +1009,9 @@ function OrbitCore({ onSelect, selected }) {
   return (
     <div
       ref={wrapRef}
+      className="orbit-stage"
       style={{
         position: "relative",
-        width: "100%",
         aspectRatio: "1 / 1",
         perspective: "1400px",
         perspectiveOrigin: "50% 50%",
@@ -1397,7 +1397,7 @@ function ThreatGraph() {
     const lines = [
       ["P1+P2", "face-swap + synth identity cluster flagged"],
       ["P3+P2", "LLM narrative injected via bot ring"],
-      ["P1+P5", "deepfake pornography — hash match"],
+      ["P1+P5", "deepfake pornography - hash match"],
       ["P4+P2", "romance-fraud ring · 41 nodes"],
       ["P3", "novel narrative emerged · cross-lang"],
       ["P1", "live-stream deepfake · confidence 0.94"],
@@ -1601,7 +1601,7 @@ function Hero({ selected, setSelected }) {
     >
       <div
         className="hero-grid"
-        style={{ maxWidth: 1280, margin: "0 auto", padding: "0 28px" }}
+        style={{ width: "var(--page-width)", margin: "0 auto" }}
       >
         <div>
           <div className="chip" style={{ marginBottom: 24 }}>
@@ -1641,9 +1641,9 @@ function Hero({ selected, setSelected }) {
               textWrap: "pretty",
             }}
           >
-            DeepShield unifies six intelligence pillars — deepfake forensics,
+            DeepShield unifies six intelligence pillars - deepfake forensics,
             synthetic identity, language, criminal signals, illegal content, and
-            live operations — into a single continuously-updated threat graph.
+            live operations - into a single continuously-updated threat graph.
             One platform. One data model. Evidence-grade output.
           </p>
           <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
@@ -1737,8 +1737,7 @@ function Hero({ selected, setSelected }) {
         DASTUTE TECHNOLOGIES LIMITED · DIGITAL TRUTH OS
       </div>
       <div
-        className="mono hud-tick"
-        style={{ position: "absolute", right: 20, top: 140 }}
+        className="mono hud-tick hero-coordinates"
       >
         LAT: 12.9716°N · LON: 77.5946°E
       </div>
@@ -1752,11 +1751,11 @@ function Pillars({ selected, setSelected }) {
       id="pillars"
       style={{
         position: "relative",
-        padding: "120px 28px",
+        padding: "clamp(64px, 7vw, 100px) 0",
         borderTop: "1px solid var(--line)",
       }}
     >
-      <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div className="pillars-header">
           <div>
             <div className="mono hud-tick" style={{ marginBottom: 10 }}>
@@ -1777,7 +1776,7 @@ function Pillars({ selected, setSelected }) {
             </h2>
           </div>
           <p style={{ maxWidth: 360, color: "var(--ink-2)", fontSize: 15 }}>
-            Every signal writes to a single threat graph — so a fake account,
+            Every signal writes to a single threat graph - so a fake account,
             posting a deepfake, with AI-written copy, inside an illegal
             campaign, resolves as <em>one</em> operation.
           </p>
@@ -1898,14 +1897,14 @@ function ScanSection() {
     <section
       id="scan"
       style={{
-        padding: "120px 28px",
+        padding: "clamp(64px, 7vw, 100px) 0",
         borderTop: "1px solid var(--line)",
         position: "relative",
         background:
           "linear-gradient(180deg, rgba(95,227,255,0.03), transparent 60%)",
       }}
     >
-      <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div className="section-header-grid" style={{ alignItems: "end" }}>
           <div>
             <div className="mono hud-tick" style={{ marginBottom: 10 }}>
@@ -1936,7 +1935,7 @@ function ScanSection() {
             A continuous scan of rotating subjects. The pipeline locks geometry,
             probes spectral residuals, measures the physiological pulse the
             generator forgot, checks temporal coherence, and issues a verdict.
-            What you see below is the operator view — not a marketing loop.
+            What you see below is the operator view - not a marketing loop.
           </div>
         </div>
         <FaceScanner />
@@ -1957,7 +1956,7 @@ function ScanSection() {
             },
             {
               h: "Temporal coherence",
-              d: "Frame-to-frame consistency scoring — blinks, micro-expressions, lip-audio sync.",
+              d: "Frame-to-frame consistency scoring - blinks, micro-expressions, lip-audio sync.",
             },
           ].map((c) => (
             <div
@@ -1994,13 +1993,13 @@ function GraphSection() {
       id="graph"
       style={{
         position: "relative",
-        padding: "120px 28px",
+        padding: "clamp(64px, 7vw, 100px) 0",
         borderTop: "1px solid var(--line)",
         background:
           "linear-gradient(180deg, transparent, rgba(95,227,255,0.025), transparent)",
       }}
     >
-      <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div className="section-header-grid" style={{ alignItems: "start" }}>
           <div>
             <div className="mono hud-tick" style={{ marginBottom: 10 }}>
@@ -2028,7 +2027,7 @@ function GraphSection() {
             }}
           >
             Single-pillar alerts are noise. Convergence across multiple pillars
-            is certainty. Below is a simulated view of what operators see —
+            is certainty. Below is a simulated view of what operators see -
             accounts, content, and infrastructure binding themselves to pillar
             signatures in real time.
           </div>
@@ -2044,12 +2043,12 @@ function MoatSection() {
     <section
       id="moat"
       style={{
-        padding: "120px 28px",
+        padding: "clamp(64px, 7vw, 100px) 0",
         borderTop: "1px solid var(--line)",
         position: "relative",
       }}
     >
-      <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div className="moat-header">
           <div>
             <div className="mono hud-tick" style={{ marginBottom: 10 }}>
@@ -2182,9 +2181,9 @@ function WhoItsFor() {
   return (
     <section
       id="audience"
-      style={{ padding: "120px 28px", borderTop: "1px solid var(--line)" }}
+      style={{ padding: "clamp(64px, 7vw, 100px) 0", borderTop: "1px solid var(--line)" }}
     >
-      <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div className="mono hud-tick" style={{ marginBottom: 10 }}>
           § 06 · WHO IT IS FOR
         </div>
@@ -2264,7 +2263,7 @@ function HowItWorks() {
     {
       n: "02",
       t: "Decompose",
-      d: "The asset is broken into analysable signals — frames, tokens, voiceprints, network vectors.",
+      d: "The asset is broken into analysable signals - frames, tokens, voiceprints, network vectors.",
     },
     {
       n: "03",
@@ -2291,13 +2290,13 @@ function HowItWorks() {
     <section
       id="howitworks"
       style={{
-        padding: "120px 28px",
+        padding: "clamp(64px, 7vw, 100px) 0",
         borderTop: "1px solid var(--line)",
         background:
           "linear-gradient(180deg, transparent, rgba(95,227,255,0.02))",
       }}
     >
-      <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div className="mono hud-tick" style={{ marginBottom: 10 }}>
           § 07 · HOW IT WORKS
         </div>
@@ -2378,9 +2377,9 @@ function DeploymentSection() {
   return (
     <section
       id="deployment"
-      style={{ padding: "120px 28px", borderTop: "1px solid var(--line)" }}
+      style={{ padding: "clamp(64px, 7vw, 100px) 0", borderTop: "1px solid var(--line)" }}
     >
-      <div style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div className="mono hud-tick" style={{ marginBottom: 10 }}>
           § 08 · DEPLOYMENT
         </div>
@@ -2515,10 +2514,10 @@ function DeploymentSection() {
             >
               {[
                 "Human review before any law-enforcement referral",
-                "No surveillance-as-a-service — ever",
+                "No surveillance-as-a-service - ever",
                 "Quarterly bias audits across protected characteristics",
                 "Minimum-necessary data retention with deletion proofs",
-                "Illegal content never stored — only cryptographic evidence",
+                "Illegal content never stored - only cryptographic evidence",
               ].map((x) => (
                 <li
                   key={x}
@@ -2555,7 +2554,7 @@ function Contact() {
     <section
       id="contact"
       style={{
-        padding: "120px 28px",
+        padding: "clamp(64px, 7vw, 100px) 0",
         borderTop: "1px solid var(--line)",
         background:
           "linear-gradient(180deg, transparent, rgba(95,227,255,0.04))",
@@ -2563,7 +2562,7 @@ function Contact() {
     >
       <div
         className="contact-grid"
-        style={{ maxWidth: 1280, margin: "0 auto" }}
+        style={{ width: "var(--page-width)", margin: "0 auto" }}
       >
         <div>
           <div className="mono hud-tick" style={{ marginBottom: 10 }}>
@@ -2648,11 +2647,11 @@ function Footer() {
     <footer
       style={{
         borderTop: "1px solid var(--line)",
-        padding: "60px 28px 40px",
+        padding: "60px 0 40px",
         marginTop: 60,
       }}
     >
-      <div className="footer-grid" style={{ maxWidth: 1280, margin: "0 auto" }}>
+      <div className="footer-grid" style={{ width: "var(--page-width)", margin: "0 auto" }}>
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none">

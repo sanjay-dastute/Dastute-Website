@@ -3,6 +3,7 @@
 @import "tw-animate-css";
 @import "./styles/responsive.css";
 @import "./styles/dastute.css";
+@import "./styles/products.css";
 
 @custom-variant dark (&:is(.dark *));
 
@@ -2974,15 +2975,15 @@ html.motion-ready .ab-secure.is-in li:nth-child(5) { transition-delay: 0.4s; }
 /* About: capability chips */
 .ab-chip {
   border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--hue) 30%, transparent);
-  background: color-mix(in srgb, var(--hue) 7%, white);
+  border: 1px solid color-mix(in srgb, var(--hue) 40%, #242934);
+  background: color-mix(in srgb, var(--hue) 13%, #12151c);
   padding: 0.45rem 0.9rem;
   font-size: 0.85rem;
   font-weight: 500;
-  color: #1e293b;
+  color: color-mix(in srgb, var(--hue) 44%, white);
   transition: background 0.3s ease, color 0.3s ease, translate 0.3s ease, opacity 0.5s ease var(--d, 0s), transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) var(--d, 0s);
 }
-.ab-chip:hover { background: var(--hue); color: #fff; translate: 0 -2px; }
+.ab-chip:hover { background: color-mix(in srgb, var(--hue) 24%, #12151c); color: #fff; translate: 0 -2px; }
 html.motion-ready [data-reveal]:not(.is-in) .ab-chip { opacity: 0; transform: translate3d(0, 10px, 0) scale(0.95); }
 
 /* Blog: hero article stack */

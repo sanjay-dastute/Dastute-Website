@@ -44,7 +44,7 @@ const products: Offering[] = [
   { label: "WMS", icon: Warehouse },
   { label: "AI agents", icon: Bot },
   { label: "Hospitality", icon: Hotel },
-].map((item, i) => ({ ...item, to: "/products", hash: "module-panel-" + i }));
+].map((item) => ({ ...item, to: "/products/" + item.label.toLowerCase().replace(" ", "-") }));
 
 const colours = [
   "#1265d5",
