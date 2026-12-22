@@ -21,7 +21,7 @@ const COLUMNS: { title: string; links: [string, string][] }[] = [
       ["/trust-centre", "Trust Centre"],
       ["/team", "Team"],
       ["/careers", "Careers"],
-      ["/case-studies", "Project examples"],
+      ["/case-studies", "Client outcomes"],
       ["/contact", "Contact"],
     ],
   },
@@ -129,6 +129,7 @@ export function SiteFooter() {
             <Link to="/privacy-policy" className="ft-legal">Privacy Policy</Link>
             <Link to="/terms" className="ft-legal">Terms of Service</Link>
             <Link to="/cookie-policy" className="ft-legal">Cookie Policy</Link>
+            <button type="button" className="ft-legal" onClick={() => window.dispatchEvent(new Event("dastute:preferences"))}>Cookie preferences</button>
           </div>
         </div>
       </div>

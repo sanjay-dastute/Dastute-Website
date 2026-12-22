@@ -1,5 +1,5 @@
 import {Phone} from "lucide-react";
-﻿import { Link, useRouterState } from "@tanstack/react-router";
+import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Globe2, Menu, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { countries, setCountry, useCountry } from "@/lib/region";
@@ -22,7 +22,7 @@ const menus = [
       ["Guides", "/resources"],
       ["Insights", "/insights"],
       ["Blog", "/blog"],
-      ["Project examples", "/case-studies"],
+      ["Client outcomes", "/case-studies"],
       ["Project estimator", "/project-estimator"],
       ["Request an audit", "/request-audit"],
     ],

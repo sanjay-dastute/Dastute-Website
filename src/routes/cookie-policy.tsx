@@ -35,10 +35,10 @@ const COOKIE_TABLE = [
         type: "First-party",
       },
       {
-        name: "cookie_consent",
-        purpose: "Records your cookie consent preferences.",
-        duration: "12 months",
-        type: "First-party",
+        name: "dastute_cookie_consent",
+        purpose: "Records whether you accepted or rejected optional cookies, using browser local storage rather than a cookie.",
+        duration: "Until you change your choice or clear browser storage",
+        type: "First-party local storage",
       },
     ],
   },
@@ -115,7 +115,7 @@ function CookiePolicyPage() {
           Cookie Policy
         </h1>
         <p className="font-mono text-[10px] uppercase tracking-widest text-muted-foreground mb-16">
-          Last updated: 1 January 2026
+          Last updated: <time dateTime="2026-12-21">21 December 2026</time>
         </p>
       
         </div>
